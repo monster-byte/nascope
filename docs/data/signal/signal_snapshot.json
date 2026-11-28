@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:01:24.001482+00:00",
+  "generated_at": "2026-11-28T20:15:55.927056+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 55.26,
+      "score": 54.18,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.105,
+        "avg_compound": 0.084,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Inflation is squeezing Americans so hard that rising grocery bills are now a top reason Black Friday shoppers are cutting back",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-27T20:12:08Z",
+            "sentiment": "Neutral",
+            "compound": -0.145
+          },
+          {
+            "title": "Federal Bank Regulators Trade Strict Rulebooks for Loose Guardrails",
+            "source": "pymnts.com",
+            "publishedAt": "2026-11-27T20:02:02Z",
+            "sentiment": "Negative",
+            "compound": -0.318
+          },
           {
             "title": "The Real Banking History Behind George Bailey’s Building and Loan in ‘It’s a Wonderful Life’",
             "source": "Mental Floss",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-27T19:52:38Z",
             "sentiment": "Negative",
             "compound": -0.402
-          },
-          {
-            "title": "Shop Amazon Kindle Black Friday sales for lowest-price-ever e-readers",
-            "source": "New York Post",
-            "publishedAt": "2026-11-27T19:44:31Z",
-            "sentiment": "Neutral",
-            "compound": 0.178
-          },
-          {
-            "title": "Your Money Is Stuck in a Non-Traded REIT That Limits Withdrawals at 70. These 3 ETFs Own Real Estate You Can Sell Any Trading Day",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-27T19:41:42Z",
-            "sentiment": "Negative",
-            "compound": -0.25
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 63.23,
-  "trade_probability": 57.94,
+  "confirmation_score": 63.13,
+  "trade_probability": 57.88,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
