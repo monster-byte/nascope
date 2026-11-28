@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:31:07.525610+00:00",
+  "generated_at": "2026-11-28T21:45:52.869276+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.08,
+      "score": 52.22,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.022,
+        "avg_compound": 0.044,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Anthropic faces its first major share unlock as 303 million shares become sellable December 15",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-27T21:41:58Z",
+            "sentiment": "Positive",
+            "compound": 0.571
+          },
           {
             "title": "NYC grocery prices jump nearly one-third since 2019, with weekly grocer bill of $180 for families: ‘Highway robbery’",
             "source": "New York Post",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-27T21:00:00Z",
             "sentiment": "Negative",
             "compound": -0.889
-          },
-          {
-            "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
-            "source": "New York Post",
-            "publishedAt": "2026-11-27T20:53:19Z",
-            "sentiment": "Positive",
-            "compound": 0.637
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.85,
-  "trade_probability": 57.71,
+  "confirmation_score": 62.95,
+  "trade_probability": 57.77,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
