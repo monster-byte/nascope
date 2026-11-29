@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:01:23.193376+00:00",
+  "generated_at": "2026-11-29T08:15:54.142160+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.53,
+      "score": 50.02,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.031,
+        "avg_compound": 0.0,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+            "source": "Business Standard",
+            "publishedAt": "2026-11-28T08:14:19Z",
+            "sentiment": "Negative",
+            "compound": -0.421
+          },
           {
             "title": "Boris Vujčić: Interview with Kurier",
             "source": "Europa.eu",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-28T07:22:02Z",
             "sentiment": "Negative",
             "compound": -0.292
-          },
-          {
-            "title": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC",
-            "source": "BusinessLine",
-            "publishedAt": "2026-11-28T07:07:29Z",
-            "sentiment": "Positive",
-            "compound": 0.382
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.89,
-  "trade_probability": 57.73,
+  "confirmation_score": 62.76,
+  "trade_probability": 57.66,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
