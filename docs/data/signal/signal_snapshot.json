@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:31:19.270098+00:00",
+  "generated_at": "2026-11-29T11:45:55.199398+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 55.91,
+      "score": 54.77,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.118,
+        "avg_compound": 0.095,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Keel Infrastructure sells entire Bitcoin treasury worth $192M",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-28T11:37:01Z",
+            "sentiment": "Positive",
+            "compound": 0.402
+          },
+          {
+            "title": "The warnings behind this week’s stock-market rally - MarketWatch",
+            "source": "Slashdot.org",
+            "publishedAt": "2026-11-28T11:32:15Z",
+            "sentiment": "Negative",
+            "compound": -0.296
+          },
           {
             "title": "NBFCs navigate rising interest rates, rural stress; diversified players to outperform",
             "source": "Rediff.com",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-28T10:46:27Z",
             "sentiment": "Negative",
             "compound": -0.477
-          },
-          {
-            "title": "The Internet Is in an Uproar Over a Haughty Ham Sandwich. We’ve Got the Story of What Really Went Down.",
-            "source": "Slate Magazine",
-            "publishedAt": "2026-11-28T10:45:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Upendra Paudyal receives Lifetime Achievement Award from Nepal Bankers’ Association",
-            "source": "Peoplesreview.com.np",
-            "publishedAt": "2026-11-28T10:43:59Z",
-            "sentiment": "Positive",
-            "compound": 0.542
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 63.29,
-  "trade_probability": 57.97,
+  "confirmation_score": 63.18,
+  "trade_probability": 57.91,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
