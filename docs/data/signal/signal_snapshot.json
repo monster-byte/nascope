@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:15:54.416555+00:00",
+  "generated_at": "2026-11-29T23:31:11.174361+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 48.63,
+      "score": 48.37,
       "status": "yellow",
       "details": {
-        "current_dxy": 103.99,
-        "change_5d_pct": 0.171
+        "current_dxy": 104.02,
+        "change_5d_pct": 0.203
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.02,
+      "score": 46.81,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.02,
+        "avg_compound": -0.064,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Restaurant Shrinkflation: Would Guests Rather Pay More or Get Less?",
+            "source": "Toasttab.com",
+            "publishedAt": "2026-11-28T23:30:09Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
+          },
+          {
+            "title": "CBN eyes $18bn annual remittances, plans repo, swap launch",
+            "source": "The Punch",
+            "publishedAt": "2026-11-28T23:24:33Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Finance ministry says inflation to face upside risks in coming month",
             "source": "The Times of India",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-28T23:00:01Z",
             "sentiment": "Negative",
             "compound": -0.67
-          },
-          {
-            "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-11-28T22:52:21Z",
-            "sentiment": "Positive",
-            "compound": 0.318
-          },
-          {
-            "title": "What smart people are saying about Leopold Aschenbrenner's leaked investor letter",
-            "source": "Business Insider",
-            "publishedAt": "2026-11-28T22:42:03Z",
-            "sentiment": "Neutral",
-            "compound": 0.103
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.62,
-  "trade_probability": 57.57,
+  "confirmation_score": 62.4,
+  "trade_probability": 57.44,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
