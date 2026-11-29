@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:15:54.142160+00:00",
+  "generated_at": "2026-11-29T08:31:09.586814+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.02,
+      "score": 51.65,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.0,
+        "avg_compound": 0.033,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Saudi oil shows why the next OPEC+ production increase could deliver less than markets expect",
+            "source": "CryptoSlate",
+            "publishedAt": "2026-11-28T08:30:05Z",
+            "sentiment": "Positive",
+            "compound": 0.318
+          },
+          {
+            "title": "Walmart's Chris Nicholas likely to visit India on 30 November as Flipkart's Krishnamurthy steps down | What we know",
+            "source": "Livemint",
+            "publishedAt": "2026-11-28T08:25:07Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+            "source": "Livemint",
+            "publishedAt": "2026-11-28T08:24:46Z",
+            "sentiment": "Negative",
+            "compound": -0.392
+          },
           {
             "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
             "source": "Business Standard",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-28T07:48:06Z",
             "sentiment": "Positive",
             "compound": 0.202
-          },
-          {
-            "title": "How marching bands tried to stay for the rescheduled Macy’s Thanksgiving Day Parade",
-            "source": "CNN",
-            "publishedAt": "2026-11-28T07:40:34Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Indian markets rebound in November after months of underperformance: HSBC",
-            "source": "Business Standard",
-            "publishedAt": "2026-11-28T07:24:49Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year",
-            "source": "Livemint",
-            "publishedAt": "2026-11-28T07:22:02Z",
-            "sentiment": "Negative",
-            "compound": -0.292
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.76,
-  "trade_probability": 57.66,
+  "confirmation_score": 62.9,
+  "trade_probability": 57.74,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
