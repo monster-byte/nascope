@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:31:17.830159+00:00",
+  "generated_at": "2026-11-30T17:45:55.294969+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.6948,
+          "change_pct": -1.4638,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.116,
+          "change_pct": -1.0827,
           "up": false
         },
         "NVDA": {
-          "change_pct": 1.3284,
+          "change_pct": 1.3418,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.4783,
+          "change_pct": 0.6352,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27048.25,
-        "sma50": 28957.87,
-        "sma200": 28110.41
+        "last_price": 27073.22,
+        "sma50": 28958.37,
+        "sma200": 28110.53
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 40.23,
+      "score": 41.53,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.972,
-        "change_5d_pct": 1.221
+        "current_yield_pct": 4.964,
+        "change_5d_pct": 1.059
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.47,
+      "score": 44.44,
       "status": "yellow",
       "details": {
         "current_dxy": 104.53,
-        "change_5d_pct": 0.691
+        "change_5d_pct": 0.696
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.15,
+      "score": 49.14,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.003,
+        "avg_compound": -0.017,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T17:39:14Z",
+            "sentiment": "Positive",
+            "compound": 0.44
+          },
+          {
+            "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
+            "source": "The Times of India",
+            "publishedAt": "2026-11-29T17:35:52Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Transcript: Kevin Hassett on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
             "source": "CBS News",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T17:08:13Z",
             "sentiment": "Negative",
             "compound": -0.382
-          },
-          {
-            "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-            "source": "Decrypt",
-            "publishedAt": "2026-11-29T17:01:02Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Show HN: Aegis, a local-first checker for invented citations in manuscripts",
-            "source": "Github.com",
-            "publishedAt": "2026-11-29T16:58:39Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.05,
-  "trade_probability": 47.03,
+  "confirmation_score": 45.13,
+  "trade_probability": 47.08,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
