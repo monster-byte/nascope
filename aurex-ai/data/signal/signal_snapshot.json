@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:01:34.453089+00:00",
+  "generated_at": "2026-11-30T13:16:00.464536+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.33,
+      "score": 45.88,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.29,
-        "change_5d_pct": 0.459
+        "current_dxy": 104.35,
+        "change_5d_pct": 0.515
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.35,
+      "score": 47.13,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.033,
+        "avg_compound": -0.057,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Discipline matters more than timing, say experts",
+            "source": "Livemint",
+            "publishedAt": "2026-11-29T13:11:04Z",
+            "sentiment": "Neutral",
+            "compound": 0.026
+          },
           {
             "title": "Maureen Dowd: US president Donald Trump lost my brother Kevin",
             "source": "The Irish Times",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T12:21:28Z",
             "sentiment": "Positive",
             "compound": 0.637
-          },
-          {
-            "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
-            "source": "Business Standard",
-            "publishedAt": "2026-11-29T12:01:05Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 42.1,
-  "trade_probability": 45.26,
+  "confirmation_score": 41.95,
+  "trade_probability": 45.17,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
