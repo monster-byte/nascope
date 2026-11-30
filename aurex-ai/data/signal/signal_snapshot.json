@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:45:56.983290+00:00",
+  "generated_at": "2026-11-30T17:01:31.082187+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.8535,
+          "change_pct": -1.8841,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.1926,
+          "change_pct": -1.2349,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.1836,
+          "change_pct": 1.028,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.4372,
+          "change_pct": 0.6254,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26941.37,
-        "sma50": 28955.74,
-        "sma200": 28109.87
+        "last_price": 27018.74,
+        "sma50": 28957.28,
+        "sma200": 28110.26
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 40.23,
-      "status": "yellow",
+      "score": 39.9,
+      "status": "red",
       "details": {
-        "current_yield_pct": 4.972,
-        "change_5d_pct": 1.221
+        "current_yield_pct": 4.974,
+        "change_5d_pct": 1.262
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.05,
+      "score": 44.25,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.58,
-        "change_5d_pct": 0.744
+        "current_dxy": 104.56,
+        "change_5d_pct": 0.719
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.5,
+      "score": 51.65,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.03,
+        "avg_compound": 0.033,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+            "source": "Decrypt",
+            "publishedAt": "2026-11-29T17:01:02Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Show HN: Aegis, a local-first checker for invented citations in manuscripts",
+            "source": "Github.com",
+            "publishedAt": "2026-11-29T16:58:39Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Nvidia Stock Forms Death Cross Ahead of GTC, Jensen Huang Testimony",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T16:50:52Z",
+            "sentiment": "Negative",
+            "compound": -0.599
+          },
+          {
+            "title": "Fox Business reporter dishes brutal assessment of Trump as MAGA infighting reaches fever pitch: 'He's fully lost his touch'",
+            "source": "Dailymail.com",
+            "publishedAt": "2026-11-29T16:49:38Z",
+            "sentiment": "Negative",
+            "compound": -0.757
+          },
           {
             "title": "House Republican says Trump intervening to get Huang reinstated not appropriate",
             "source": "Abcnews.com",
@@ -103,34 +131,6 @@
             "title": "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
             "source": "Biztoc.com",
             "publishedAt": "2026-11-29T16:24:13Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
-            "source": "CleanTechnica",
-            "publishedAt": "2026-11-29T16:22:20Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T16:22:00Z",
-            "sentiment": "Positive",
-            "compound": 0.296
-          },
-          {
-            "title": "Franklin Templeton to add Hyperliquid’s HYPE to its EZPZ ETF on Dec. 1",
-            "source": "ValueWalk",
-            "publishedAt": "2026-11-29T16:07:28Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "4 big things we're watching in the stock market in the week ahead",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T16:05:26Z",
             "sentiment": "Neutral",
             "compound": 0.0
           }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.13,
-  "trade_probability": 47.08,
+  "confirmation_score": 45.12,
+  "trade_probability": 47.07,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
