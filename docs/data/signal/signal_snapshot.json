@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:16:08.022166+00:00",
+  "generated_at": "2026-11-30T15:31:24.805027+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.7374,
+          "change_pct": -0.9601,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.8589,
+          "change_pct": -0.503,
           "up": false
         },
         "NVDA": {
-          "change_pct": -1.1482,
+          "change_pct": -1.0281,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.4195,
+          "change_pct": 1.0135,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26890.58,
-        "sma50": 28954.72,
-        "sma200": 28109.62
+        "last_price": 26907.3,
+        "sma50": 28955.05,
+        "sma200": 28109.7
       }
     },
     "vxn": {
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.97,
+      "score": 45.35,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.46,
-        "change_5d_pct": 0.629
+        "current_dxy": 104.41,
+        "change_5d_pct": 0.581
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.37,
+      "score": 47.86,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.033,
+        "avg_compound": -0.043,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
+            "source": "BusinessLine",
+            "publishedAt": "2026-11-29T15:27:54Z",
+            "sentiment": "Positive",
+            "compound": 0.361
+          },
           {
             "title": "SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime",
             "source": "Business Insider",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T15:03:42Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Sharemarket correction: What investors should do after S&P 500 sell-off",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-11-29T15:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,7 +146,7 @@
       }
     }
   },
-  "confirmation_score": 38.09,
+  "confirmation_score": 38.08,
   "trade_probability": 42.85,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
