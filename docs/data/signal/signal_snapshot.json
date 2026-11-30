@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:45:58.084751+00:00",
+  "generated_at": "2026-11-30T22:01:24.084899+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.17,
+      "score": 45.18,
       "status": "yellow",
       "details": {
         "current_dxy": 104.44,
-        "change_5d_pct": 0.604
+        "change_5d_pct": 0.603
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.04,
+      "score": 50.24,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.021,
+        "avg_compound": 0.005,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+            "source": "OilPrice.com",
+            "publishedAt": "2026-11-29T22:00:00Z",
+            "sentiment": "Neutral",
+            "compound": -0.128
+          },
           {
             "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
             "source": "Biztoc.com",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T20:49:28Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "RTX 5090 prices finally drop, but other GPUs climb another 7 % worldwide",
-            "source": "Notebookcheck.net",
-            "publishedAt": "2026-11-29T20:46:00Z",
-            "sentiment": "Neutral",
-            "compound": -0.141
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.27,
-  "trade_probability": 47.76,
+  "confirmation_score": 46.2,
+  "trade_probability": 47.72,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
