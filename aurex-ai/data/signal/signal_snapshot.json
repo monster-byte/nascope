@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:45:58.019012+00:00",
+  "generated_at": "2026-11-30T16:01:31.373207+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.9072,
+          "change_pct": -1.269,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.2924,
+          "change_pct": -0.6956,
           "up": false
         },
         "NVDA": {
-          "change_pct": -0.741,
+          "change_pct": -0.5674,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.9974,
+          "change_pct": 0.8547,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26967.77,
-        "sma50": 28956.26,
-        "sma200": 28110.01
+        "last_price": 26948.03,
+        "sma50": 28955.87,
+        "sma200": 28109.91
       }
     },
     "vxn": {
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.27,
+      "score": 44.67,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.42,
-        "change_5d_pct": 0.591
+        "current_dxy": 104.5,
+        "change_5d_pct": 0.666
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.86,
+      "score": 50.83,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.043,
+        "avg_compound": 0.017,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Another anti-Israel ad, this one broadcast by NBC",
+            "source": "Whyevolutionistrue.com",
+            "publishedAt": "2026-11-29T16:00:47Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Data Analysis: Techniques, Tools, and Processes",
+            "source": "Ixdf.org",
+            "publishedAt": "2026-11-29T16:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata & every shareholder - Top discussion points",
+            "source": "Livemint",
+            "publishedAt": "2026-11-29T15:58:47Z",
+            "sentiment": "Positive",
+            "compound": 0.226
+          },
+          {
+            "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during hearings",
+            "source": "NBC News",
+            "publishedAt": "2026-11-29T15:50:11Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Louis Vuitton plans China leadership change amid sales slump; Daniel DiCicco may exit role",
             "source": "Livemint",
@@ -105,34 +133,6 @@
             "publishedAt": "2026-11-29T15:40:13Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "SpaceX gives retail investors a far bigger slice of its record IPO",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T15:34:51Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
-            "source": "BusinessLine",
-            "publishedAt": "2026-11-29T15:27:54Z",
-            "sentiment": "Positive",
-            "compound": 0.361
-          },
-          {
-            "title": "SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime",
-            "source": "Business Insider",
-            "publishedAt": "2026-11-29T15:10:01Z",
-            "sentiment": "Positive",
-            "compound": 0.599
-          },
-          {
-            "title": "NICE beats Q3 2026 estimates with $790.7 million in revenue, cuts about 5% of staff",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T15:09:08Z",
-            "sentiment": "Positive",
-            "compound": 0.325
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 38.08,
-  "trade_probability": 42.85,
+  "confirmation_score": 38.29,
+  "trade_probability": 42.97,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
