@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:15:56.476794+00:00",
+  "generated_at": "2026-11-30T19:31:16.853624+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.1465,
+          "change_pct": -1.1131,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.6372,
+          "change_pct": -1.6412,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.5874,
+          "change_pct": 0.8411,
           "up": true
         },
         "AMZN": {
-          "change_pct": 1.0959,
+          "change_pct": 1.3252,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27096.31,
-        "sma50": 28958.83,
-        "sma200": 28110.65
+        "last_price": 27104.99,
+        "sma50": 28959.01,
+        "sma200": 28110.69
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 46.74,
+      "score": 46.42,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.932,
-        "change_5d_pct": 0.407
+        "current_yield_pct": 4.934,
+        "change_5d_pct": 0.448
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.53,
+      "score": 45.49,
       "status": "yellow",
       "details": {
         "current_dxy": 104.39,
-        "change_5d_pct": 0.559
+        "change_5d_pct": 0.564
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.69,
+      "score": 48.74,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.026,
-        "articles_analyzed": 24,
+        "avg_compound": -0.025,
+        "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Nebius, CoreWeave face risk of removal from Nasdaq-100",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-29T19:21:44Z",
+            "sentiment": "Negative",
+            "compound": -0.273
+          },
+          {
+            "title": "Fidelity’s Matthew Horn warns asset managers that delaying onchain moves could cost them",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-29T19:21:03Z",
+            "sentiment": "Positive",
+            "compound": 0.273
+          },
           {
             "title": "Khanna: Dems Will Work with Trump on TrumpCare",
             "source": "Breitbart News",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T18:56:18Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Belarusian Independent Media Archive, Historical German Lute Music, Library of Virginia, More: Sunday ResearchBuzz, November 29, 2026",
-            "source": "Researchbuzz.me",
-            "publishedAt": "2026-11-29T18:52:36Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Ahmedabad: Five investors cheated of Rs 42.8L in Ponzi scheme",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-29T18:39:39Z",
-            "sentiment": "Negative",
-            "compound": -0.511
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.89,
-  "trade_probability": 47.53,
+  "confirmation_score": 45.85,
+  "trade_probability": 47.51,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
