@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:15:50.817819+00:00",
+  "generated_at": "2026-11-30T10:31:19.585614+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.1,
+      "score": 46.07,
       "status": "yellow",
       "details": {
         "current_dxy": 104.32,
-        "change_5d_pct": 0.487
+        "change_5d_pct": 0.491
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 56.46,
+      "score": 56.73,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.129,
-        "articles_analyzed": 25,
+        "avg_compound": 0.135,
+        "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Türkiye faces packed December economic calendar",
+            "source": "Hurriyet Daily News",
+            "publishedAt": "2026-11-29T10:30:26Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Donald Trump interferes in business and politics - and in Israel, they are still applauding",
             "source": "The Jerusalem Post",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T09:22:53Z",
             "sentiment": "Negative",
             "compound": -0.572
-          },
-          {
-            "title": "US long-term unemployment hits highest level since 2016 as jobless Americans take nearly seven months to find work",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-29T09:19:15Z",
-            "sentiment": "Negative",
-            "compound": -0.44
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 42.81,
-  "trade_probability": 45.69,
+  "confirmation_score": 42.83,
+  "trade_probability": 45.7,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
