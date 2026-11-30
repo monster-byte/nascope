@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:45:55.294969+00:00",
+  "generated_at": "2026-11-30T18:01:27.436707+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.4638,
+          "change_pct": -1.3024,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.0827,
+          "change_pct": -0.9053,
           "up": false
         },
         "NVDA": {
-          "change_pct": 1.3418,
+          "change_pct": 1.1834,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.6352,
+          "change_pct": 0.7371,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27073.22,
-        "sma50": 28958.37,
-        "sma200": 28110.53
+        "last_price": 27149.52,
+        "sma50": 28959.9,
+        "sma200": 28110.91
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 41.53,
+      "score": 42.18,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.964,
-        "change_5d_pct": 1.059
+        "current_yield_pct": 4.96,
+        "change_5d_pct": 0.977
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.44,
+      "score": 44.39,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.53,
-        "change_5d_pct": 0.696
+        "current_dxy": 104.54,
+        "change_5d_pct": 0.701
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.14,
+      "score": 47.72,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.017,
+        "avg_compound": -0.046,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "‘Blade Runner’ Episode 8 recap: More human than human",
+            "source": "Decider",
+            "publishedAt": "2026-11-29T18:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "How much do you really need to retire?",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-11-29T18:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Demand-supply gaps cloud G-Sec outlook as borrowing pressures mount: FinMin",
+            "source": "Business Standard",
+            "publishedAt": "2026-11-29T17:53:57Z",
+            "sentiment": "Negative",
+            "compound": -0.318
+          },
           {
             "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason",
             "source": "Biztoc.com",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-29T17:30:31Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Nvidia’s Jensen Huang returns as CEO, sparking a sharp market rebound",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T17:29:15Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Gold and silver's spectacular rally turned into a nightmare — 7 lessons for investors from an expert",
-            "source": "Livemint",
-            "publishedAt": "2026-11-29T17:27:22Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Why the 2026 Hormuz oil shock has not triggered a global inflation surge",
-            "source": "Business Standard",
-            "publishedAt": "2026-11-29T17:08:13Z",
-            "sentiment": "Negative",
-            "compound": -0.382
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.13,
-  "trade_probability": 47.08,
+  "confirmation_score": 45.08,
+  "trade_probability": 47.05,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
