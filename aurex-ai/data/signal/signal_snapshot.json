@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:45:53.299793+00:00",
+  "generated_at": "2026-11-30T06:01:22.111984+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.5,
+      "score": 47.46,
       "status": "yellow",
       "details": {
         "current_dxy": 104.14,
-        "change_5d_pct": 0.313
+        "change_5d_pct": 0.318
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 55.84,
+      "score": 55.44,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.117,
+        "avg_compound": 0.109,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Minister says 4.5 mln tons of rice stock secures self-sufficiency",
+            "source": "Antaranews.com",
+            "publishedAt": "2026-11-29T05:54:14Z",
+            "sentiment": "Positive",
+            "compound": 0.318
+          },
+          {
+            "title": "AAP vows to scrap Goa TCP Act's section 39A if voted to power in 2027 polls",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-11-29T05:47:26Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "US Bitcoin CPI falls 5.98% month-on-month in October",
             "source": "Crypto Briefing",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T05:23:45Z",
             "sentiment": "Negative",
             "compound": -0.586
-          },
-          {
-            "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-11-29T05:10:09Z",
-            "sentiment": "Positive",
-            "compound": 0.382
-          },
-          {
-            "title": "Pick of BL commodities - November 29, 2026",
-            "source": "BusinessLine",
-            "publishedAt": "2026-11-29T05:03:25Z",
-            "sentiment": "Positive",
-            "compound": 0.617
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 63.13,
-  "trade_probability": 57.88,
+  "confirmation_score": 63.09,
+  "trade_probability": 57.85,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
