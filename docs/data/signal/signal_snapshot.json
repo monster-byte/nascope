@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:16:00.201414+00:00",
+  "generated_at": "2026-11-30T18:31:13.234473+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.308,
+          "change_pct": -1.1994,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.1996,
+          "change_pct": -1.4436,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.8659,
+          "change_pct": 0.9613,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.7508,
+          "change_pct": 0.9528,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27101.83,
-        "sma50": 28958.95,
-        "sma200": 28110.68
+        "last_price": 27123.08,
+        "sma50": 28959.37,
+        "sma200": 28110.78
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 43.49,
+      "score": 43.97,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.952,
-        "change_5d_pct": 0.814
+        "current_yield_pct": 4.949,
+        "change_5d_pct": 0.753
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.7,
+      "score": 45.18,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.5,
-        "change_5d_pct": 0.663
+        "current_dxy": 104.44,
+        "change_5d_pct": 0.603
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.31,
+      "score": 49.14,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.034,
+        "avg_compound": -0.017,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-29T18:30:10Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "3 Great Dividend Stocks To Own In November 2026",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T18:24:11Z",
+            "sentiment": "Positive",
+            "compound": 0.625
+          },
           {
             "title": "Invest in the Water Bill You Pay Every Month for Passive Income: $90,000 Across These 3 Water Utilities Pays More Than $2,400 a Year",
             "source": "Biztoc.com",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T18:00:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Demand-supply gaps cloud G-Sec outlook as borrowing pressures mount: FinMin",
-            "source": "Business Standard",
-            "publishedAt": "2026-11-29T17:53:57Z",
-            "sentiment": "Negative",
-            "compound": -0.318
-          },
-          {
-            "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T17:39:14Z",
-            "sentiment": "Positive",
-            "compound": 0.44
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.34,
-  "trade_probability": 47.2,
+  "confirmation_score": 45.52,
+  "trade_probability": 47.31,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
