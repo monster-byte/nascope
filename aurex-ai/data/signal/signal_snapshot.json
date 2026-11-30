@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:45:56.588723+00:00",
+  "generated_at": "2026-11-30T21:01:22.180626+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -0.7819,
+          "change_pct": -1.9214,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.6654,
+          "change_pct": -1.99,
           "up": false
         },
         "NVDA": {
-          "change_pct": 1.048,
+          "change_pct": 1.7156,
           "up": true
         },
         "AMZN": {
-          "change_pct": 1.6271,
+          "change_pct": 1.2743,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27132.98,
-        "sma50": 28959.57,
-        "sma200": 28110.83
+        "last_price": 27065.43,
+        "sma50": 28958.22,
+        "sma200": 28110.49
       }
     },
     "vxn": {
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.3,
+      "score": 45.18,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.42,
-        "change_5d_pct": 0.588
+        "current_dxy": 104.44,
+        "change_5d_pct": 0.603
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.4,
+      "score": 49.61,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.008,
+        "avg_compound": -0.008,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "pcapmbo added to PyPI",
+            "source": "Pypi.org",
+            "publishedAt": "2026-11-29T20:49:28Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "RTX 5090 prices finally drop, but other GPUs climb another 7 % worldwide",
+            "source": "Notebookcheck.net",
+            "publishedAt": "2026-11-29T20:46:00Z",
+            "sentiment": "Neutral",
+            "compound": -0.141
+          },
+          {
+            "title": "RTX 5090 prices finally drop, but prices of other GPUs rise another 7 % worldwide",
+            "source": "Notebookcheck.net",
+            "publishedAt": "2026-11-29T20:46:00Z",
+            "sentiment": "Neutral",
+            "compound": -0.141
+          },
+          {
+            "title": "GPU prices soar another 7 % worldwide — but the RTX 5090 bucks the trend",
+            "source": "Notebookcheck.net",
+            "publishedAt": "2026-11-29T20:46:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Why Airbnb Has Been Such a Disappointment the Past 5 Years",
             "source": "Biztoc.com",
@@ -105,34 +133,6 @@
             "publishedAt": "2026-11-29T20:24:35Z",
             "sentiment": "Positive",
             "compound": 0.802
-          },
-          {
-            "title": "Turkish economy faces busy year-end with budget, wage talks, key data",
-            "source": "Daily Sabah",
-            "publishedAt": "2026-11-29T20:22:54Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "tradytics-mcp 0.1.2",
-            "source": "Pypi.org",
-            "publishedAt": "2026-11-29T20:20:57Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Trump Economic Adviser Insists Inflation Is ‘Way Down’ As Nancy Cordes Presses Him On Tariffs",
-            "source": "The Daily Caller",
-            "publishedAt": "2026-11-29T20:19:27Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Democrat Jared Polis Urges Parents to Take Advantage of Trump's Child Savings Program — as Michael Dell Reveals Millions of Accounts Remain Unclaimed",
-            "source": "Radaronline.com",
-            "publishedAt": "2026-11-29T20:18:49Z",
-            "sentiment": "Positive",
-            "compound": 0.25
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.22,
-  "trade_probability": 47.73,
+  "confirmation_score": 46.14,
+  "trade_probability": 47.68,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
