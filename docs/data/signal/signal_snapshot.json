@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:15:57.954765+00:00",
+  "generated_at": "2026-11-30T02:31:11.806130+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.64,
+      "score": 47.01,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.25,
-        "change_5d_pct": 0.42
+        "current_dxy": 104.2,
+        "change_5d_pct": 0.374
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.31,
+      "score": 48.21,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.034,
+        "avg_compound": -0.036,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Tribes Push Back as Congress Moves to Fast-Track Energy Projects",
+            "source": "The Good Men Project",
+            "publishedAt": "2026-11-29T02:30:28Z",
+            "sentiment": "Positive",
+            "compound": 0.273
+          },
           {
             "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
             "source": "Biztoc.com",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T01:53:50Z",
             "sentiment": "Negative",
             "compound": -0.727
-          },
-          {
-            "title": "Black Friday shoppers aren't just buying gifts. They're stocking up on essentials.",
-            "source": "Livenowfox.com",
-            "publishedAt": "2026-11-29T01:51:01Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.38,
-  "trade_probability": 57.43,
+  "confirmation_score": 62.4,
+  "trade_probability": 57.44,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
