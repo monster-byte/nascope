@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:31:14.367473+00:00",
+  "generated_at": "2026-11-30T13:45:57.567260+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 68.37,
-      "status": "green",
+      "score": 45.6,
+      "status": "yellow",
       "details": {
-        "current_yield_pct": 4.936,
-        "change_5d_pct": -2.296
+        "current_yield_pct": 4.939,
+        "change_5d_pct": 0.55
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.95,
+      "score": 45.86,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.34,
-        "change_5d_pct": 0.507
+        "current_dxy": 104.35,
+        "change_5d_pct": 0.517
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.13,
+      "score": 46.55,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.057,
-        "articles_analyzed": 23,
+        "avg_compound": -0.069,
+        "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+            "source": "Al Jazeera English",
+            "publishedAt": "2026-11-29T13:45:06Z",
+            "sentiment": "Negative",
+            "compound": -0.572
+          },
+          {
+            "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-11-29T13:37:25Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Doctor Who Tender: \"Netflix Tax\" Imposes BBC License Fee on Everyone",
+            "source": "Bleeding Cool News",
+            "publishedAt": "2026-11-29T13:37:08Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
+          },
+          {
+            "title": "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T13:33:44Z",
+            "sentiment": "Neutral",
+            "compound": 0.128
+          },
+          {
+            "title": "What's behind the recent stock market swings, and what's coming next?",
+            "source": "NPR",
+            "publishedAt": "2026-11-29T13:31:17Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Discipline matters more than timing, say experts",
             "source": "Livemint",
             "publishedAt": "2026-11-29T13:11:04Z",
             "sentiment": "Neutral",
             "compound": 0.026
-          },
-          {
-            "title": "Maureen Dowd: US president Donald Trump lost my brother Kevin",
-            "source": "The Irish Times",
-            "publishedAt": "2026-11-29T13:00:00Z",
-            "sentiment": "Negative",
-            "compound": -0.318
-          },
-          {
-            "title": "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
-            "source": "Fortune",
-            "publishedAt": "2026-11-29T12:50:54Z",
-            "sentiment": "Neutral",
-            "compound": 0.128
-          },
-          {
-            "title": "Black Friday online shopping rises to $13.1 billion in the US",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-11-29T12:37:11Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T12:35:14Z",
-            "sentiment": "Positive",
-            "compound": 0.527
-          },
-          {
-            "title": "The best Cyber Monday deals you can already shop",
-            "source": "The Verge",
-            "publishedAt": "2026-11-29T12:21:28Z",
-            "sentiment": "Positive",
-            "compound": 0.637
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 41.96,
-  "trade_probability": 45.18,
+  "confirmation_score": 38.82,
+  "trade_probability": 43.29,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
