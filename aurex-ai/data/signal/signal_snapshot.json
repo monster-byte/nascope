@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:01:28.297432+00:00",
+  "generated_at": "2026-11-30T19:15:56.476794+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.1424,
+          "change_pct": -1.1465,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.5706,
+          "change_pct": -1.6372,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.5207,
+          "change_pct": 0.5874,
           "up": true
         },
         "AMZN": {
-          "change_pct": 1.0704,
+          "change_pct": 1.0959,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27085.24,
-        "sma50": 28958.61,
-        "sma200": 28110.59
+        "last_price": 27096.31,
+        "sma50": 28958.83,
+        "sma200": 28110.65
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 45.77,
+      "score": 46.74,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.938,
-        "change_5d_pct": 0.529
+        "current_yield_pct": 4.932,
+        "change_5d_pct": 0.407
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.18,
+      "score": 45.53,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.43,
-        "change_5d_pct": 0.602
+        "current_dxy": 104.39,
+        "change_5d_pct": 0.559
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.84,
+      "score": 48.69,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.063,
+        "avg_compound": -0.026,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Khanna: Dems Will Work with Trump on TrumpCare",
+            "source": "Breitbart News",
+            "publishedAt": "2026-11-29T19:11:39Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Proposed changes will give super funds more flexibility. What does it mean for your super?",
+            "source": "The Conversation Africa",
+            "publishedAt": "2026-11-29T19:08:12Z",
+            "sentiment": "Positive",
+            "compound": 0.888
+          },
           {
             "title": "My China comments were careless, but I was actually pointing out serious flaws in MMP – Wayne Brown",
             "source": "New Zealand Herald",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T18:39:39Z",
             "sentiment": "Negative",
             "compound": -0.511
-          },
-          {
-            "title": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T18:30:10Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "3 Great Dividend Stocks To Own In November 2026",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T18:24:11Z",
-            "sentiment": "Positive",
-            "compound": 0.625
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.56,
-  "trade_probability": 47.34,
+  "confirmation_score": 45.89,
+  "trade_probability": 47.53,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
