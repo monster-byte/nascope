@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:15:57.628343+00:00",
+  "generated_at": "2026-11-30T06:31:11.693421+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.16,
+      "score": 47.12,
       "status": "yellow",
       "details": {
         "current_dxy": 104.18,
-        "change_5d_pct": 0.354
+        "change_5d_pct": 0.36
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 55.44,
+      "score": 55.21,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.109,
+        "avg_compound": 0.104,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "8th Pay Commission: ₹2.4-3 lakh crore expenditure — Here's how much 8th CPC could cost the Indian government",
+            "source": "Livemint",
+            "publishedAt": "2026-11-29T06:29:30Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
+          },
+          {
+            "title": "The Gambia’s presidential election: who’s running and what’s shaping the vote?",
+            "source": "The Conversation Africa",
+            "publishedAt": "2026-11-29T06:29:28Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "India stands as world's most vibrant capital market after the United States: Jefferies",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-11-29T06:16:50Z",
+            "sentiment": "Positive",
+            "compound": 0.757
+          },
           {
             "title": "Minister says 4.5 mln tons of rice stock secures self-sufficiency",
             "source": "Antaranews.com",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-29T05:33:28Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Eurozone Bitcoin CPI falls 8.25% in October as BTC buys more groceries",
-            "source": "Crypto Briefing",
-            "publishedAt": "2026-11-29T05:32:26Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T05:30:22Z",
-            "sentiment": "Positive",
-            "compound": 0.637
-          },
-          {
-            "title": "Lessons from a 35% drop in gold, 65% crash in silver",
-            "source": "BusinessLine",
-            "publishedAt": "2026-11-29T05:23:45Z",
-            "sentiment": "Negative",
-            "compound": -0.586
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 63.06,
-  "trade_probability": 57.84,
+  "confirmation_score": 63.04,
+  "trade_probability": 57.82,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
