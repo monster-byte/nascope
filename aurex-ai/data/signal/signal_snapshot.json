@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:45:59.305872+00:00",
+  "generated_at": "2026-11-30T15:01:29.802911+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.3255,
+          "change_pct": -0.5955,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.4617,
+          "change_pct": -0.3127,
           "up": false
         },
         "NVDA": {
-          "change_pct": -0.5741,
+          "change_pct": -0.7443,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.7548,
+          "change_pct": 0.7802,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26966.81,
-        "sma50": 28956.24,
-        "sma200": 28110.0
+        "last_price": 26954.23,
+        "sma50": 28955.99,
+        "sma200": 28109.94
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 44.3,
+      "score": 43.0,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.947,
-        "change_5d_pct": 0.713
+        "current_yield_pct": 4.955,
+        "change_5d_pct": 0.875
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.21,
+      "score": 45.33,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.43,
-        "change_5d_pct": 0.599
+        "current_dxy": 104.42,
+        "change_5d_pct": 0.584
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 44.58,
+      "score": 44.17,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.108,
+        "avg_compound": -0.117,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Sharemarket correction: What investors should do after S&P 500 sell-off",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-11-29T15:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Why Did Banks Invent the Christmas Club?",
+            "source": "Mental Floss",
+            "publishedAt": "2026-11-29T15:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Iran's annual inflation rate up to 74.5% in November",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T14:49:41Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Steady demand trends seen by FMCG players in H1, inflationary pressures, weak monsoon remain a risk: Analysts",
+            "source": "BusinessLine",
+            "publishedAt": "2026-11-29T14:48:18Z",
+            "sentiment": "Negative",
+            "compound": -0.778
+          },
           {
             "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
             "source": "The Times of India",
@@ -105,34 +133,6 @@
             "publishedAt": "2026-11-29T14:38:06Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Letters to Editor",
-            "source": "BusinessLine",
-            "publishedAt": "2026-11-29T14:34:28Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T14:22:47Z",
-            "sentiment": "Negative",
-            "compound": -0.477
-          },
-          {
-            "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T14:22:43Z",
-            "sentiment": "Positive",
-            "compound": 0.477
-          },
-          {
-            "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T14:21:12Z",
-            "sentiment": "Negative",
-            "compound": -0.351
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 38.41,
-  "trade_probability": 43.05,
+  "confirmation_score": 38.21,
+  "trade_probability": 42.93,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
