@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:45:55.546173+00:00",
+  "generated_at": "2026-11-30T23:01:27.130841+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.28,
+      "score": 45.24,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.42,
-        "change_5d_pct": 0.59
+        "current_dxy": 104.43,
+        "change_5d_pct": 0.595
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.48,
+      "score": 53.93,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.07,
+        "avg_compound": 0.079,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T22:55:42Z",
+            "sentiment": "Positive",
+            "compound": 0.226
+          },
+          {
+            "title": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
+            "source": "pymnts.com",
+            "publishedAt": "2026-11-29T22:47:54Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Iran’s currency collapses as US sanctions, inflation bite",
             "source": "Biztoc.com",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T22:17:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "With loonie testing two-year lows against U.S. dollar, analysts see upside",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T22:09:33Z",
-            "sentiment": "Negative",
-            "compound": -0.202
-          },
-          {
-            "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-            "source": "CNA",
-            "publishedAt": "2026-11-29T22:04:03Z",
-            "sentiment": "Neutral",
-            "compound": 0.026
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.5,
-  "trade_probability": 47.9,
+  "confirmation_score": 46.53,
+  "trade_probability": 47.92,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
