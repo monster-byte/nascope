@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:15:54.808032+00:00",
+  "generated_at": "2026-11-30T12:31:15.780493+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.44,
+      "score": 46.32,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.27,
-        "change_5d_pct": 0.445
+        "current_dxy": 104.29,
+        "change_5d_pct": 0.46
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.14,
+      "score": 48.59,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.057,
+        "avg_compound": -0.028,
         "articles_analyzed": 22,
         "top_headlines": [
+          {
+            "title": "The best Cyber Monday deals you can already shop",
+            "source": "The Verge",
+            "publishedAt": "2026-11-29T12:21:28Z",
+            "sentiment": "Positive",
+            "compound": 0.637
+          },
           {
             "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
             "source": "Business Standard",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-29T11:50:07Z",
             "sentiment": "Negative",
             "compound": -0.757
-          },
-          {
-            "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T11:50:06Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 42.0,
-  "trade_probability": 45.2,
+  "confirmation_score": 42.12,
+  "trade_probability": 45.27,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
