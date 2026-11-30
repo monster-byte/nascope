@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:01:27.436707+00:00",
+  "generated_at": "2026-11-30T18:16:00.201414+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.3024,
+          "change_pct": -1.308,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.9053,
+          "change_pct": -1.1996,
           "up": false
         },
         "NVDA": {
-          "change_pct": 1.1834,
+          "change_pct": 0.8659,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.7371,
+          "change_pct": 0.7508,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27149.52,
-        "sma50": 28959.9,
-        "sma200": 28110.91
+        "last_price": 27101.83,
+        "sma50": 28958.95,
+        "sma200": 28110.68
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 42.18,
+      "score": 43.49,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.96,
-        "change_5d_pct": 0.977
+        "current_yield_pct": 4.952,
+        "change_5d_pct": 0.814
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.39,
+      "score": 44.7,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.54,
-        "change_5d_pct": 0.701
+        "current_dxy": 104.5,
+        "change_5d_pct": 0.663
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.72,
+      "score": 48.31,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.046,
+        "avg_compound": -0.034,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Invest in the Water Bill You Pay Every Month for Passive Income: $90,000 Across These 3 Water Utilities Pays More Than $2,400 a Year",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T18:06:43Z",
+            "sentiment": "Neutral",
+            "compound": 0.103
+          },
+          {
+            "title": "Perfect storm’ for property developers threatens housing supply, analysts warn",
+            "source": "The Sydney Morning Herald",
+            "publishedAt": "2026-11-29T18:03:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.178
+          },
           {
             "title": "‘Blade Runner’ Episode 8 recap: More human than human",
             "source": "Decider",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T17:39:14Z",
             "sentiment": "Positive",
             "compound": 0.44
-          },
-          {
-            "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-29T17:35:52Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Transcript: Kevin Hassett on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-            "source": "CBS News",
-            "publishedAt": "2026-11-29T17:30:31Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.08,
-  "trade_probability": 47.05,
+  "confirmation_score": 45.34,
+  "trade_probability": 47.2,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
