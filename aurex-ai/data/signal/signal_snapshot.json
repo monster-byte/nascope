@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:45:59.093269+00:00",
+  "generated_at": "2026-11-30T19:01:28.297432+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.1883,
+          "change_pct": -1.1424,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.8186,
+          "change_pct": -1.5706,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.9012,
+          "change_pct": 0.5207,
           "up": true
         },
         "AMZN": {
-          "change_pct": 1.137,
+          "change_pct": 1.0704,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27108.26,
-        "sma50": 28959.07,
-        "sma200": 28110.71
+        "last_price": 27085.24,
+        "sma50": 28958.61,
+        "sma200": 28110.59
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 43.97,
+      "score": 45.77,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.949,
-        "change_5d_pct": 0.753
+        "current_yield_pct": 4.938,
+        "change_5d_pct": 0.529
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.13,
+      "score": 45.18,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.44,
-        "change_5d_pct": 0.609
+        "current_dxy": 104.43,
+        "change_5d_pct": 0.602
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.07,
+      "score": 46.84,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.039,
+        "avg_compound": -0.063,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "My China comments were careless, but I was actually pointing out serious flaws in MMP – Wayne Brown",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-11-29T19:00:00Z",
+            "sentiment": "Negative",
+            "compound": -0.296
+          },
+          {
+            "title": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
+            "source": "Variety",
+            "publishedAt": "2026-11-29T18:56:18Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Belarusian Independent Media Archive, Historical German Lute Music, Library of Virginia, More: Sunday ResearchBuzz, November 29, 2026",
+            "source": "Researchbuzz.me",
+            "publishedAt": "2026-11-29T18:52:36Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Ahmedabad: Five investors cheated of Rs 42.8L in Ponzi scheme",
             "source": "The Times of India",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-29T18:24:11Z",
             "sentiment": "Positive",
             "compound": 0.625
-          },
-          {
-            "title": "Invest in the Water Bill You Pay Every Month for Passive Income: $90,000 Across These 3 Water Utilities Pays More Than $2,400 a Year",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T18:06:43Z",
-            "sentiment": "Neutral",
-            "compound": 0.103
-          },
-          {
-            "title": "Perfect storm’ for property developers threatens housing supply, analysts warn",
-            "source": "The Sydney Morning Herald",
-            "publishedAt": "2026-11-29T18:03:49Z",
-            "sentiment": "Neutral",
-            "compound": 0.178
-          },
-          {
-            "title": "‘Blade Runner’ Episode 8 recap: More human than human",
-            "source": "Decider",
-            "publishedAt": "2026-11-29T18:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.42,
-  "trade_probability": 47.25,
+  "confirmation_score": 45.56,
+  "trade_probability": 47.34,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
