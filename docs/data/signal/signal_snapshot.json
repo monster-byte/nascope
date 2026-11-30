@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:01:31.373207+00:00",
+  "generated_at": "2026-11-30T16:16:00.684404+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -1.269,
+          "change_pct": -1.23,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.6956,
+          "change_pct": -0.6109,
           "up": false
         },
         "NVDA": {
-          "change_pct": -0.5674,
+          "change_pct": -0.0341,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.8547,
+          "change_pct": 0.7998,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26948.03,
-        "sma50": 28955.87,
-        "sma200": 28109.91
+        "last_price": 27025.56,
+        "sma50": 28957.42,
+        "sma200": 28110.29
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 39.58,
+      "score": 38.93,
       "status": "red",
       "details": {
-        "current_yield_pct": 4.976,
-        "change_5d_pct": 1.303
+        "current_yield_pct": 4.98,
+        "change_5d_pct": 1.384
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.67,
+      "score": 44.61,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.5,
-        "change_5d_pct": 0.666
+        "current_dxy": 104.51,
+        "change_5d_pct": 0.673
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.83,
+      "score": 50.15,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.017,
+        "avg_compound": 0.003,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Franklin Templeton to add Hyperliquid’s HYPE to its EZPZ ETF on Dec. 1",
+            "source": "ValueWalk",
+            "publishedAt": "2026-11-29T16:07:28Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "4 big things we're watching in the stock market in the week ahead",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-29T16:05:26Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Another anti-Israel ad, this one broadcast by NBC",
             "source": "Whyevolutionistrue.com",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-29T15:50:11Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Louis Vuitton plans China leadership change amid sales slump; Daniel DiCicco may exit role",
-            "source": "Livemint",
-            "publishedAt": "2026-11-29T15:42:18Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "OakNorth CEO Rishi Khosla’s Bid to Become America’s Business Banker",
-            "source": "Observer",
-            "publishedAt": "2026-11-29T15:40:13Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 38.29,
-  "trade_probability": 42.97,
+  "confirmation_score": 38.13,
+  "trade_probability": 42.88,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
