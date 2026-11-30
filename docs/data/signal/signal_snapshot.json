@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:16:01.299016+00:00",
+  "generated_at": "2026-11-30T17:31:17.830159+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -1.5946,
+          "change_pct": -1.6948,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.8891,
+          "change_pct": -1.116,
           "up": false
         },
         "NVDA": {
-          "change_pct": 1.3151,
+          "change_pct": 1.3284,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.9528,
+          "change_pct": 0.4783,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27088.42,
-        "sma50": 28958.68,
-        "sma200": 28110.61
+        "last_price": 27048.25,
+        "sma50": 28957.87,
+        "sma200": 28110.41
       }
     },
     "vxn": {
@@ -56,20 +56,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 40.55,
+      "score": 40.23,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.97,
-        "change_5d_pct": 1.181
+        "current_yield_pct": 4.972,
+        "change_5d_pct": 1.221
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.04,
+      "score": 44.47,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.58,
-        "change_5d_pct": 0.745
+        "current_dxy": 104.53,
+        "change_5d_pct": 0.691
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.85,
+      "score": 50.15,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.017,
+        "avg_compound": 0.003,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Transcript: Kevin Hassett on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+            "source": "CBS News",
+            "publishedAt": "2026-11-29T17:30:31Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Nvidia’s Jensen Huang returns as CEO, sparking a sharp market rebound",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-29T17:29:15Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Gold and silver's spectacular rally turned into a nightmare — 7 lessons for investors from an expert",
+            "source": "Livemint",
+            "publishedAt": "2026-11-29T17:27:22Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Why the 2026 Hormuz oil shock has not triggered a global inflation surge",
             "source": "Business Standard",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-29T16:58:39Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Nvidia Stock Forms Death Cross Ahead of GTC, Jensen Huang Testimony",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-29T16:50:52Z",
-            "sentiment": "Negative",
-            "compound": -0.599
-          },
-          {
-            "title": "Fox Business reporter dishes brutal assessment of Trump as MAGA infighting reaches fever pitch: 'He's fully lost his touch'",
-            "source": "Dailymail.com",
-            "publishedAt": "2026-11-29T16:49:38Z",
-            "sentiment": "Negative",
-            "compound": -0.757
-          },
-          {
-            "title": "House Republican says Trump intervening to get Huang reinstated not appropriate",
-            "source": "Abcnews.com",
-            "publishedAt": "2026-11-29T16:32:21Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 45.11,
-  "trade_probability": 47.07,
+  "confirmation_score": 45.05,
+  "trade_probability": 47.03,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
