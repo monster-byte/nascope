@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:31:11.610893+00:00",
+  "generated_at": "2026-12-01T23:45:56.242085+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.69,
+      "score": 50.28,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.014,
+        "avg_compound": 0.006,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
+            "source": "PBS",
+            "publishedAt": "2026-11-30T23:40:42Z",
+            "sentiment": "Negative",
+            "compound": -0.273
+          },
+          {
+            "title": "Balchem Corporation Announces Conference Call on December 1, 2026 to discuss the signing of a definitive agreement to acquire Everwell Health, and the acquisition of the Nutraceutical Ingredients...",
+            "source": "Business Insider",
+            "publishedAt": "2026-11-30T23:31:30Z",
+            "sentiment": "Positive",
+            "compound": 0.494
+          },
           {
             "title": "The Man Who Lost Big Betting on A.I.",
             "source": "The New Yorker",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-11-30T23:29:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-            "source": "CNBC",
-            "publishedAt": "2026-11-30T23:27:29Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Anthropic delays the training of its latest AI model over safety concerns",
-            "source": "Abcnews.com",
-            "publishedAt": "2026-11-30T23:26:37Z",
-            "sentiment": "Positive",
-            "compound": 0.421
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.79,
-  "trade_probability": 48.07,
+  "confirmation_score": 46.76,
+  "trade_probability": 48.06,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
