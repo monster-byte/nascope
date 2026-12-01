@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:45:56.707394+00:00",
+  "generated_at": "2026-12-01T20:01:26.234891+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.7994,
+          "change_pct": -0.7797,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.8791,
+          "change_pct": -2.0785,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.0799,
+          "change_pct": 3.1848,
           "up": true
         },
         "AMZN": {
-          "change_pct": -0.2493,
+          "change_pct": -0.2455,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27516.79,
-        "sma50": 28898.91,
-        "sma200": 28124.41
+        "last_price": 27533.28,
+        "sma50": 28899.24,
+        "sma200": 28124.5
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 28.53,
+      "score": 27.55,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.05,
-        "change_5d_pct": 2.684
+        "current_yield_pct": 5.056,
+        "change_5d_pct": 2.806
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.96,
+      "score": 46.83,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.72,
-        "change_5d_pct": 0.38
+        "current_dxy": 104.73,
+        "change_5d_pct": 0.396
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.2,
+      "score": 44.18,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.076,
+        "avg_compound": -0.116,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "There’s never a good time to leave, Lagarde tells MEPs",
+            "source": "POLITICO.eu",
+            "publishedAt": "2026-11-30T20:01:04Z",
+            "sentiment": "Negative",
+            "compound": -0.383
+          },
+          {
+            "title": "Fears SoFi Stadium tickets will skyrocket as city passes new tax",
+            "source": "New York Post",
+            "publishedAt": "2026-11-30T19:59:01Z",
+            "sentiment": "Negative",
+            "compound": -0.421
+          },
           {
             "title": "Economy grows 7.9% in Q2, powered by mfg & services",
             "source": "The Times of India",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-11-30T19:30:38Z",
             "sentiment": "Negative",
             "compound": -0.765
-          },
-          {
-            "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T19:30:32Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Cable worth Rs20L stolen from irrigation project area in Yavatmal",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-30T19:30:31Z",
-            "sentiment": "Negative",
-            "compound": -0.318
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.74,
-  "trade_probability": 43.84,
+  "confirmation_score": 39.41,
+  "trade_probability": 43.65,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
