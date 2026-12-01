@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:31:12.905053+00:00",
+  "generated_at": "2026-12-01T04:45:51.079247+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.86,
+      "score": 45.68,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.35,
-        "change_5d_pct": 0.517
+        "current_dxy": 104.37,
+        "change_5d_pct": 0.54
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 60.88,
+      "score": 59.2,
       "status": "yellow",
       "details": {
-        "overall_sentiment": "BULLISH",
-        "avg_compound": 0.218,
+        "overall_sentiment": "NEUTRAL",
+        "avg_compound": 0.184,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "‘Instead of trying to predict market-cap shifts, stick to diversified portfolios'",
+            "source": "Livemint",
+            "publishedAt": "2026-11-30T04:44:34Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Second Amendment Roundup II: Machineguns are not at issue in Khaya (previously Viramontes)",
+            "source": "Reason",
+            "publishedAt": "2026-11-30T04:39:58Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Spain swings right as Vox comes within reach of power",
+            "source": "Al Jazeera English",
+            "publishedAt": "2026-11-30T04:34:32Z",
+            "sentiment": "Neutral",
+            "compound": 0.026
+          },
           {
             "title": "Bitcoin climbs back above $60,000 as AI stocks rebound",
             "source": "Crypto Briefing",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-30T04:15:48Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T04:14:21Z",
-            "sentiment": "Positive",
-            "compound": 0.823
-          },
-          {
-            "title": "Labor senator breaks ranks to slam Anthony Albanese in furious rant",
-            "source": "Dailymail.com",
-            "publishedAt": "2026-11-30T04:13:38Z",
-            "sentiment": "Negative",
-            "compound": -0.827
-          },
-          {
-            "title": "華爾街將迎23小時交易 玉山證券祭手續費優惠 搶攻複委託商機",
-            "source": "Yahoo Entertainment",
-            "publishedAt": "2026-11-30T04:11:50Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 47.21,
-  "trade_probability": 48.33,
+  "confirmation_score": 47.05,
+  "trade_probability": 48.23,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
