@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:31:12.633310+00:00",
+  "generated_at": "2026-12-01T19:45:56.707394+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.839,
+          "change_pct": -0.7994,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.9038,
+          "change_pct": -1.8791,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.0242,
+          "change_pct": 3.0799,
           "up": true
         },
         "AMZN": {
-          "change_pct": -0.6559,
+          "change_pct": -0.2493,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27503.8,
-        "sma50": 28898.65,
-        "sma200": 28124.35
+        "last_price": 27516.79,
+        "sma50": 28898.91,
+        "sma200": 28124.41
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.94,
+      "score": 46.96,
       "status": "yellow",
       "details": {
         "current_dxy": 104.72,
-        "change_5d_pct": 0.382
+        "change_5d_pct": 0.38
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 45.84,
+      "score": 46.2,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.083,
+        "avg_compound": -0.076,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Economy grows 7.9% in Q2, powered by mfg & services",
+            "source": "The Times of India",
+            "publishedAt": "2026-11-30T19:43:31Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T19:41:30Z",
+            "sentiment": "Neutral",
+            "compound": 0.178
+          },
+          {
+            "title": "Newly Elected Democrats Eager To Settle In And Make Things Worse",
+            "source": "Babylonbee.com",
+            "publishedAt": "2026-11-30T19:33:40Z",
+            "sentiment": "Neutral",
+            "compound": -0.153
+          },
           {
             "title": "Man kills wife, tries to pass it off as accident",
             "source": "The Times of India",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-11-30T19:30:31Z",
             "sentiment": "Negative",
             "compound": -0.318
-          },
-          {
-            "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
-            "source": "CryptoSlate",
-            "publishedAt": "2026-11-30T19:30:04Z",
-            "sentiment": "Negative",
-            "compound": -0.586
-          },
-          {
-            "title": "Why Fidelity isn't participating in a huge stock market change coming on Dec. 6",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T19:29:43Z",
-            "sentiment": "Positive",
-            "compound": 0.318
-          },
-          {
-            "title": "Why Anthropic Stock Is Up Today",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T19:29:39Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.7,
-  "trade_probability": 43.82,
+  "confirmation_score": 39.74,
+  "trade_probability": 43.84,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
