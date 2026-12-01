@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:16:02.137095+00:00",
+  "generated_at": "2026-12-01T16:31:20.516920+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.8814,
+          "change_pct": -0.935,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.618,
+          "change_pct": -1.8853,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.796,
+          "change_pct": 3.116,
           "up": true
         },
         "AMZN": {
-          "change_pct": -1.4116,
+          "change_pct": -1.6763,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27439.17,
-        "sma50": 28897.35,
-        "sma200": 28124.03
+        "last_price": 27402.66,
+        "sma50": 28896.62,
+        "sma200": 28123.84
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 28.85,
+      "score": 28.2,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.048,
-        "change_5d_pct": 2.643
+        "current_yield_pct": 5.052,
+        "change_5d_pct": 2.725
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.94,
+      "score": 47.52,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.59,
-        "change_5d_pct": 0.257
+        "current_dxy": 104.64,
+        "change_5d_pct": 0.311
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.91,
+      "score": 48.71,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.018,
+        "avg_compound": -0.026,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels - The New York Times",
-            "source": "Slashdot.org",
-            "publishedAt": "2026-11-30T16:13:07Z",
+            "title": "Intuitive Surgical to invest ₹820cr in TN",
+            "source": "The Times of India",
+            "publishedAt": "2026-11-30T16:30:13Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "The Buildout Of The Century: Raoul Thomas On AI Infrastructure",
+            "source": "Bitrebels.com",
+            "publishedAt": "2026-11-30T16:29:32Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Worst CEOs Of 2026: Rivian’s RJ Scaringe",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T16:28:00Z",
             "sentiment": "Negative",
-            "compound": -0.382
+            "compound": -0.625
           },
           {
-            "title": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:13:00Z",
+            "title": "Billionaire investor Bill Ackman predicts a ‘bull run’ in the stock market to end 2026",
+            "source": "New York Post",
+            "publishedAt": "2026-11-30T16:27:42Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "If the Stock Market Crashes, This Is the Very First Investing Move I'm Making Without Hesitation",
+            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
             "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:12:58Z",
+            "publishedAt": "2026-11-30T16:27:40Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Two Social Security checks up to $5,181 going out this week — find out who gets paid",
+            "source": "New York Post",
+            "publishedAt": "2026-11-30T16:26:07Z",
             "sentiment": "Positive",
-            "compound": 0.206
-          },
-          {
-            "title": "Can Qualcomm Keep Paying More Than It Brings In?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:12:55Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Nebius and CoreWeave Gain 6% Despite Nasdaq-100 Removal Risk; IREN Surges 9%",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:12:29Z",
-            "sentiment": "Positive",
-            "compound": 0.639
-          },
-          {
-            "title": "How Far Did Shopify Stock Outrun Its Software Peers?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:12:27Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
+            "compound": 0.34
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 40.29,
-  "trade_probability": 44.17,
+  "confirmation_score": 39.97,
+  "trade_probability": 43.98,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
