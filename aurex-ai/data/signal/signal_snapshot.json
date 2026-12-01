@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:31:13.220865+00:00",
+  "generated_at": "2026-12-01T08:45:59.560112+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 50.77,
+      "score": 51.01,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.22,
-        "change_5d_pct": -0.097
+        "current_dxy": 104.19,
+        "change_5d_pct": -0.127
       }
     },
     "macro": {
@@ -85,13 +85,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.02,
+      "score": 54.22,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.06,
+        "avg_compound": 0.084,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "New York asks Fed to let some stablecoin issuers return to state oversight",
+            "source": "CryptoSlate",
+            "publishedAt": "2026-11-30T08:40:30Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
             "source": "The Times of India",
@@ -126,13 +133,6 @@
             "publishedAt": "2026-11-30T08:20:37Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Americans love trains. Imagine if we had good ones.",
-            "source": "Vox",
-            "publishedAt": "2026-11-30T08:19:02Z",
-            "sentiment": "Positive",
-            "compound": 0.796
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.95,
-  "trade_probability": 48.17,
+  "confirmation_score": 47.08,
+  "trade_probability": 48.25,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
