@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:31:14.439823+00:00",
+  "generated_at": "2026-12-01T20:45:59.588611+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -0.904,
+          "change_pct": -0.7937,
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.06,
+          "change_pct": -2.0539,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.0865,
+          "change_pct": 3.1058,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.0299,
+          "change_pct": 0.234,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27543.87,
-        "sma50": 28899.45,
-        "sma200": 28124.55
+        "last_price": 27562.32,
+        "sma50": 28899.82,
+        "sma200": 28124.64
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.06,
+      "score": 47.09,
       "status": "yellow",
       "details": {
         "current_dxy": 104.7,
-        "change_5d_pct": 0.368
+        "change_5d_pct": 0.363
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 44.46,
+      "score": 46.25,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.111,
+        "avg_compound": -0.075,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "These identical twins are making history, with one replacing the other in Congress",
+            "source": "NPR",
+            "publishedAt": "2026-11-30T20:45:23Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "apiverve-globalstockmarket 1.2.7",
+            "source": "Pypi.org",
+            "publishedAt": "2026-11-30T20:45:12Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Speculators shift to net long in Treasury bond futures amid high yields",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-30T20:36:33Z",
+            "sentiment": "Positive",
+            "compound": 0.202
+          },
           {
             "title": "Xi Jinping saw India's stock market outperforming China's in 2024 as \"failure of narrative\": Report",
             "source": "Economictimes.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-11-30T20:26:02Z",
             "sentiment": "Negative",
             "compound": -0.625
-          },
-          {
-            "title": "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T20:14:51Z",
-            "sentiment": "Positive",
-            "compound": 0.273
-          },
-          {
-            "title": "73 pc of consumers increase festive spending through credit cards: Survey",
-            "source": "Thefederal.com",
-            "publishedAt": "2026-11-30T20:14:17Z",
-            "sentiment": "Positive",
-            "compound": 0.784
-          },
-          {
-            "title": "AST SpaceMobile Stock Soars: What's Going On?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T20:12:29Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.25,
-  "trade_probability": 47.75,
+  "confirmation_score": 46.41,
+  "trade_probability": 47.85,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
