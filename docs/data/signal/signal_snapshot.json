@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:15:54.375135+00:00",
+  "generated_at": "2026-12-01T07:31:13.893623+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 49.46,
+      "score": 49.49,
       "status": "yellow",
       "details": {
         "current_dxy": 104.39,
-        "change_5d_pct": 0.068
+        "change_5d_pct": 0.064
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.79,
+      "score": 53.27,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.076,
+        "avg_compound": 0.065,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Building a corpus is half the battle, says PFRDA's Randip Jagpal",
+            "source": "Livemint",
+            "publishedAt": "2026-11-30T07:25:32Z",
+            "sentiment": "Negative",
+            "compound": -0.382
+          },
+          {
+            "title": "India's IPO Market Defies Stock Market Slump, Raises ₹1.63 Lakh Crore In 10 Months",
+            "source": "Free Press Journal",
+            "publishedAt": "2026-11-30T07:23:36Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Godfrey Phillips shares rally 9% on Lalit Modi-Bina Modi reconciliation",
+            "source": "Business Standard",
+            "publishedAt": "2026-11-30T07:19:02Z",
+            "sentiment": "Positive",
+            "compound": 0.296
+          },
+          {
+            "title": "Europe up in premarket ahead of data",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T07:16:12Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "vfinance 0.1.0",
             "source": "Pypi.org",
@@ -105,34 +133,6 @@
             "publishedAt": "2026-11-30T07:06:48Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "₹1.5 lakh monthly pension: Is a ₹1.5 crore retirement corpus enough for 20 years?",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-11-30T07:02:43Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "The Falklands War",
-            "source": "Everything-everywhere.com",
-            "publishedAt": "2026-11-30T07:01:56Z",
-            "sentiment": "Negative",
-            "compound": -0.599
-          },
-          {
-            "title": "Gold prices to recover 30% YoY to around ₹4,25,891 per 28 grams by Q4 of 2027 feels JP Morgan strategist — Here's why",
-            "source": "Livemint",
-            "publishedAt": "2026-11-30T06:54:09Z",
-            "sentiment": "Positive",
-            "compound": 0.368
-          },
-          {
-            "title": "Stocks to buy: What's the outlook for Nifty for November 30-December 4 week? Top stock recommendations",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-30T06:47:35Z",
-            "sentiment": "Positive",
-            "compound": 0.542
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.9,
-  "trade_probability": 48.14,
+  "confirmation_score": 46.86,
+  "trade_probability": 48.12,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
