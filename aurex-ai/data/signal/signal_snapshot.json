@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:01:26.234891+00:00",
+  "generated_at": "2026-12-01T20:15:58.110281+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.7797,
+          "change_pct": -0.839,
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.0785,
+          "change_pct": -2.0263,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.1848,
+          "change_pct": 2.8716,
           "up": true
         },
         "AMZN": {
-          "change_pct": -0.2455,
+          "change_pct": -0.0882,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27533.28,
-        "sma50": 28899.24,
-        "sma200": 28124.5
+        "last_price": 27517.33,
+        "sma50": 28898.92,
+        "sma200": 28124.42
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 27.55,
+      "score": 27.88,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.056,
-        "change_5d_pct": 2.806
+        "current_yield_pct": 5.054,
+        "change_5d_pct": 2.765
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.83,
+      "score": 47.1,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.73,
-        "change_5d_pct": 0.396
+        "current_dxy": 104.7,
+        "change_5d_pct": 0.362
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 44.18,
+      "score": 47.65,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.116,
+        "avg_compound": -0.047,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T20:14:51Z",
+            "sentiment": "Positive",
+            "compound": 0.273
+          },
+          {
+            "title": "73 pc of consumers increase festive spending through credit cards: Survey",
+            "source": "Thefederal.com",
+            "publishedAt": "2026-11-30T20:14:17Z",
+            "sentiment": "Positive",
+            "compound": 0.784
+          },
+          {
+            "title": "AST SpaceMobile Stock Soars: What's Going On?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T20:12:29Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-30T20:09:11Z",
+            "sentiment": "Positive",
+            "compound": 0.296
+          },
           {
             "title": "There’s never a good time to leave, Lagarde tells MEPs",
             "source": "POLITICO.eu",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-11-30T19:59:01Z",
             "sentiment": "Negative",
             "compound": -0.421
-          },
-          {
-            "title": "Economy grows 7.9% in Q2, powered by mfg & services",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-30T19:43:31Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T19:41:30Z",
-            "sentiment": "Neutral",
-            "compound": 0.178
-          },
-          {
-            "title": "Newly Elected Democrats Eager To Settle In And Make Things Worse",
-            "source": "Babylonbee.com",
-            "publishedAt": "2026-11-30T19:33:40Z",
-            "sentiment": "Neutral",
-            "compound": -0.153
-          },
-          {
-            "title": "Man kills wife, tries to pass it off as accident",
-            "source": "The Times of India",
-            "publishedAt": "2026-11-30T19:30:38Z",
-            "sentiment": "Negative",
-            "compound": -0.765
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.41,
-  "trade_probability": 43.65,
+  "confirmation_score": 39.79,
+  "trade_probability": 43.87,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
