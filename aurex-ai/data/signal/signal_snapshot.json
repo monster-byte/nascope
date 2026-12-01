@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:01:25.840441+00:00",
+  "generated_at": "2026-12-01T07:15:54.375135+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 49.39,
+      "score": 49.46,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.4,
-        "change_5d_pct": 0.076
+        "current_dxy": 104.39,
+        "change_5d_pct": 0.068
       }
     },
     "macro": {
@@ -85,13 +85,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.64,
+      "score": 53.79,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.073,
+        "avg_compound": 0.076,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "vfinance 0.1.0",
+            "source": "Pypi.org",
+            "publishedAt": "2026-11-30T07:06:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "vfinance added to PyPI",
+            "source": "Pypi.org",
+            "publishedAt": "2026-11-30T07:06:48Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "₹1.5 lakh monthly pension: Is a ₹1.5 crore retirement corpus enough for 20 years?",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-11-30T07:02:43Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "The Falklands War",
+            "source": "Everything-everywhere.com",
+            "publishedAt": "2026-11-30T07:01:56Z",
+            "sentiment": "Negative",
+            "compound": -0.599
+          },
           {
             "title": "Gold prices to recover 30% YoY to around ₹4,25,891 per 28 grams by Q4 of 2027 feels JP Morgan strategist — Here's why",
             "source": "Livemint",
@@ -105,34 +133,6 @@
             "publishedAt": "2026-11-30T06:47:35Z",
             "sentiment": "Positive",
             "compound": 0.542
-          },
-          {
-            "title": "SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T06:47:08Z",
-            "sentiment": "Positive",
-            "compound": 0.84
-          },
-          {
-            "title": "Bosch soars 9%, hits new high; stock rallies 87% in 8 months; here's why",
-            "source": "Business Standard",
-            "publishedAt": "2026-11-30T06:40:29Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-11-30T06:36:10Z",
-            "sentiment": "Negative",
-            "compound": -0.402
-          },
-          {
-            "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-11-30T06:36:10Z",
-            "sentiment": "Negative",
-            "compound": -0.402
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.88,
-  "trade_probability": 48.13,
+  "confirmation_score": 46.9,
+  "trade_probability": 48.14,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
