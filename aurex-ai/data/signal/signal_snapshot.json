@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:01:37.433449+00:00",
+  "generated_at": "2026-12-01T18:15:54.288476+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -1.1299,
+          "change_pct": -1.2203,
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.3838,
+          "change_pct": -2.1854,
           "up": false
         },
         "NVDA": {
-          "change_pct": 2.8408,
+          "change_pct": 2.7359,
           "up": true
         },
         "AMZN": {
-          "change_pct": -0.2839,
+          "change_pct": -0.6214,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27431.16,
-        "sma50": 28897.19,
-        "sma200": 28123.99
+        "last_price": 27435.62,
+        "sma50": 28897.28,
+        "sma200": 28124.01
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 28.53,
+      "score": 28.2,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.05,
-        "change_5d_pct": 2.684
+        "current_yield_pct": 5.052,
+        "change_5d_pct": 2.725
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.17,
+      "score": 47.1,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.69,
-        "change_5d_pct": 0.354
+        "current_dxy": 104.7,
+        "change_5d_pct": 0.362
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.54,
+      "score": 51.81,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.071,
+        "avg_compound": 0.036,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "What's Going On With Arm Stock on Monday?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T18:10:17Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Sens. Warren and Van Hollen Press SEC to Drop Crypto Exemptions",
+            "source": "pymnts.com",
+            "publishedAt": "2026-11-30T18:05:01Z",
+            "sentiment": "Negative",
+            "compound": -0.273
+          },
+          {
+            "title": "Investors urged to consider Broadcom, TSMC over Nvidia for AI growth potential",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-30T18:02:37Z",
+            "sentiment": "Positive",
+            "compound": 0.382
+          },
+          {
+            "title": "25 bps rate hike seen on higher prices, growth: Business Standard Poll",
+            "source": "Business Standard",
+            "publishedAt": "2026-11-30T18:02:29Z",
+            "sentiment": "Positive",
+            "compound": 0.382
+          },
           {
             "title": "Silver’s Cyber Monday Sale",
             "source": "Dailyreckoning.com",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-11-30T18:00:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Discontent being driven by a stark decline in living standards",
-            "source": "ABC News (AU)",
-            "publishedAt": "2026-11-30T18:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Rising Protein Prices Threaten India's Nutrition and Economy",
-            "source": "Thesecretariat.in",
-            "publishedAt": "2026-11-30T17:57:12Z",
-            "sentiment": "Negative",
-            "compound": -0.382
-          },
-          {
-            "title": "Show HN: Tickerhood – I mapped stock market returns based on where you live",
-            "source": "Adityakarad.com",
-            "publishedAt": "2026-11-30T17:55:04Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Global shares on the up as confidence tentatively returns to tech companies",
-            "source": "The Irish Times",
-            "publishedAt": "2026-11-30T17:54:47Z",
-            "sentiment": "Positive",
-            "compound": 0.67
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 40.42,
-  "trade_probability": 44.25,
+  "confirmation_score": 40.21,
+  "trade_probability": 44.13,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
