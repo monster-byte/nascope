@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:45:53.241910+00:00",
+  "generated_at": "2026-12-01T07:01:25.840441+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 49.52,
+      "score": 49.39,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.38,
-        "change_5d_pct": 0.06
+        "current_dxy": 104.4,
+        "change_5d_pct": 0.076
       }
     },
     "macro": {
@@ -85,13 +85,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.77,
+      "score": 53.64,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.035,
-        "articles_analyzed": 25,
+        "avg_compound": 0.073,
+        "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Gold prices to recover 30% YoY to around ₹4,25,891 per 28 grams by Q4 of 2027 feels JP Morgan strategist — Here's why",
+            "source": "Livemint",
+            "publishedAt": "2026-11-30T06:54:09Z",
+            "sentiment": "Positive",
+            "compound": 0.368
+          },
+          {
+            "title": "Stocks to buy: What's the outlook for Nifty for November 30-December 4 week? Top stock recommendations",
+            "source": "The Times of India",
+            "publishedAt": "2026-11-30T06:47:35Z",
+            "sentiment": "Positive",
+            "compound": 0.542
+          },
+          {
+            "title": "SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T06:47:08Z",
+            "sentiment": "Positive",
+            "compound": 0.84
+          },
           {
             "title": "Bosch soars 9%, hits new high; stock rallies 87% in 8 months; here's why",
             "source": "Business Standard",
@@ -112,27 +133,6 @@
             "publishedAt": "2026-11-30T06:36:10Z",
             "sentiment": "Negative",
             "compound": -0.402
-          },
-          {
-            "title": "Through The Economic Lens: Sweets For Banks, Bitter Pills For Borrowers",
-            "source": "Free Press Journal",
-            "publishedAt": "2026-11-30T06:34:07Z",
-            "sentiment": "Neutral",
-            "compound": 0.103
-          },
-          {
-            "title": "Emmer: 'The Arsonists, in Effect, Have Been Elected to Come Back and Put Out the Fire that They Started'",
-            "source": "Breitbart News",
-            "publishedAt": "2026-11-30T06:31:56Z",
-            "sentiment": "Negative",
-            "compound": -0.34
-          },
-          {
-            "title": "Cyber Monday’s best clothing deals start at 80% off: Macy’s, Aerie, Garage, more",
-            "source": "New York Post",
-            "publishedAt": "2026-11-30T06:30:00Z",
-            "sentiment": "Positive",
-            "compound": 0.637
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 46.72,
-  "trade_probability": 48.03,
+  "confirmation_score": 46.88,
+  "trade_probability": 48.13,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
