@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:31:20.516920+00:00",
+  "generated_at": "2026-12-01T16:46:06.331659+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.935,
+          "change_pct": -0.9548,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.8853,
+          "change_pct": -2.3921,
           "up": false
         },
         "NVDA": {
-          "change_pct": 3.116,
+          "change_pct": 3.4502,
           "up": true
         },
         "AMZN": {
-          "change_pct": -1.6763,
+          "change_pct": -1.9448,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27402.66,
-        "sma50": 28896.62,
-        "sma200": 28123.84
+        "last_price": 27406.29,
+        "sma50": 28896.7,
+        "sma200": 28123.86
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.52,
+      "score": 47.55,
       "status": "yellow",
       "details": {
         "current_dxy": 104.64,
-        "change_5d_pct": 0.311
+        "change_5d_pct": 0.306
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.71,
+      "score": 50.24,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.026,
+        "avg_compound": 0.005,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Europe closes mixed after data",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T16:41:20Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Dolomite’s $105 million USD1 pool is running on fumes",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-30T16:40:55Z",
+            "sentiment": "Neutral",
+            "compound": -0.026
+          },
+          {
+            "title": "Former employee takes Anthropic to court; alleges: First company 'shrank' my job, then fired me; all in weeks after my heart …",
+            "source": "The Times of India",
+            "publishedAt": "2026-11-30T16:40:55Z",
+            "sentiment": "Neutral",
+            "compound": 0.153
+          },
+          {
+            "title": "LayerZero lines up more than 10 trading venues for Zero’s November 30 debut",
+            "source": "Crypto Briefing",
+            "publishedAt": "2026-11-30T16:39:28Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Something To Be Thankful For",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-11-30T16:39:12Z",
+            "sentiment": "Positive",
+            "compound": 0.572
+          },
           {
             "title": "Intuitive Surgical to invest ₹820cr in TN",
             "source": "The Times of India",
             "publishedAt": "2026-11-30T16:30:13Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "The Buildout Of The Century: Raoul Thomas On AI Infrastructure",
-            "source": "Bitrebels.com",
-            "publishedAt": "2026-11-30T16:29:32Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Worst CEOs Of 2026: Rivian’s RJ Scaringe",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:28:00Z",
-            "sentiment": "Negative",
-            "compound": -0.625
-          },
-          {
-            "title": "Billionaire investor Bill Ackman predicts a ‘bull run’ in the stock market to end 2026",
-            "source": "New York Post",
-            "publishedAt": "2026-11-30T16:27:42Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-11-30T16:27:40Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Two Social Security checks up to $5,181 going out this week — find out who gets paid",
-            "source": "New York Post",
-            "publishedAt": "2026-11-30T16:26:07Z",
-            "sentiment": "Positive",
-            "compound": 0.34
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.97,
-  "trade_probability": 43.98,
+  "confirmation_score": 40.11,
+  "trade_probability": 44.07,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
