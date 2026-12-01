@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:16:02.145489+00:00",
+  "generated_at": "2026-12-01T12:31:19.452949+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 51.1,
+      "score": 50.87,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.18,
-        "change_5d_pct": -0.138
+        "current_dxy": 104.21,
+        "change_5d_pct": -0.109
       }
     },
     "macro": {
@@ -85,13 +85,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.24,
+      "score": 51.17,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.045,
+        "avg_compound": 0.023,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "India retains world's fastest-growing major economy status with 7.9% Q2 growth",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-11-30T12:24:47Z",
+            "sentiment": "Positive",
+            "compound": 0.382
+          },
+          {
+            "title": "Transcript: Angry Trump’s Delusions about GOP Losses Rattle Even Fox",
+            "source": "The New Republic",
+            "publishedAt": "2026-11-30T12:18:10Z",
+            "sentiment": "Negative",
+            "compound": -0.718
+          },
           {
             "title": "Anthropic raises record $119.5 billion in IPO and concurrent private placement",
             "source": "Crypto Briefing",
@@ -119,20 +133,6 @@
             "publishedAt": "2026-11-30T12:02:54Z",
             "sentiment": "Negative",
             "compound": -0.402
-          },
-          {
-            "title": "Where to Eat in December",
-            "source": "Grub Street",
-            "publishedAt": "2026-11-30T12:00:51Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "What diesel prices can tell Bitcoin traders before the Fed meets",
-            "source": "CryptoSlate",
-            "publishedAt": "2026-11-30T12:00:12Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 40.16,
-  "trade_probability": 44.1,
+  "confirmation_score": 40.04,
+  "trade_probability": 44.02,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
