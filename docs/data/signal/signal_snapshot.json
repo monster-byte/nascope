@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:01:34.614491+00:00",
+  "generated_at": "2026-12-02T15:16:01.764500+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.3322,
+          "change_pct": -0.23,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.6243,
+          "change_pct": -0.3216,
           "up": false
         },
         "NVDA": {
-          "change_pct": -3.8277,
+          "change_pct": -3.3033,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.6453,
+          "change_pct": 0.714,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27366.1,
-        "sma50": 28831.72,
-        "sma200": 28137.77
+        "last_price": 27362.25,
+        "sma50": 28831.64,
+        "sma200": 28137.75
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.92,
+      "score": 43.03,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.73,
-        "change_5d_pct": 0.885
+        "current_dxy": 104.71,
+        "change_5d_pct": 0.872
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.64,
+      "score": 50.74,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.007,
+        "avg_compound": 0.015,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-01T15:07:29Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Agility Robotics Stock Rallies for Fourth Day as BTIG Calls Humanoid Maker a Buy After Plunge to Record Low",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-01T15:05:11Z",
+            "sentiment": "Negative",
+            "compound": -0.273
+          },
+          {
+            "title": "Worst CEOs Of 2026: Nvidia’s Jensen Huang",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T15:03:29Z",
+            "sentiment": "Negative",
+            "compound": -0.625
+          },
+          {
+            "title": "US Stocks Mixed; Copart Shares Fall After Q1 Results - Copart (NASDAQ:CPRT), 707 Cayman Holdings (NASDAQ:JEM)",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T15:02:40Z",
+            "sentiment": "Positive",
+            "compound": 0.296
+          },
+          {
+            "title": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T15:02:34Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "3 keys will unlock the next level in how the Universe began",
             "source": "Medium",
             "publishedAt": "2026-12-01T15:01:05Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Thom Hartmann: How to Revive the Middle Class",
-            "source": "Dianeravitch.net",
-            "publishedAt": "2026-12-01T15:00:00Z",
-            "sentiment": "Positive",
-            "compound": 0.34
-          },
-          {
-            "title": "Oxford Dictionary raises eyebrows with bizarre word of the year: ‘First time I’m hearing it’",
-            "source": "New York Post",
-            "publishedAt": "2026-12-01T14:58:02Z",
-            "sentiment": "Negative",
-            "compound": -0.318
-          },
-          {
-            "title": "Is Iran's out-of-control inflation leading to a nutrition crisis ?",
-            "source": "DW (English)",
-            "publishedAt": "2026-12-01T14:58:00Z",
-            "sentiment": "Negative",
-            "compound": -0.625
-          },
-          {
-            "title": "Bitcoin climbs above $61,000, but market still under heavy pressure",
-            "source": "The Jerusalem Post",
-            "publishedAt": "2026-12-01T14:52:37Z",
-            "sentiment": "Negative",
-            "compound": -0.421
-          },
-          {
-            "title": "Vaxcyte Stock Crashes On Comparison To Pfizer. Why It Might Be A Rash Move.",
-            "source": "Investor's Business Daily",
-            "publishedAt": "2026-12-01T14:51:57Z",
-            "sentiment": "Negative",
-            "compound": -0.402
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 38.79,
-  "trade_probability": 43.27,
+  "confirmation_score": 38.9,
+  "trade_probability": 43.34,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
