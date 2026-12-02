@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:15:55.220366+00:00",
+  "generated_at": "2026-12-02T01:31:13.047866+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2286,
+          "change_pct": -2.2245,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.69,
+      "score": 46.76,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.75,
-        "change_5d_pct": 0.414
+        "current_dxy": 104.74,
+        "change_5d_pct": 0.405
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.09,
+      "score": 53.04,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.022,
+        "avg_compound": 0.061,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Sensex tops 85,000, Nifty crosses 26,000 as November rally hits 6-year high",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-01T01:30:04Z",
+            "sentiment": "Positive",
+            "compound": 0.718
+          },
+          {
+            "title": "Venezuela turns to digital dollars as monthly crypto trades top $1 billion",
+            "source": "Digital Journal",
+            "publishedAt": "2026-12-01T01:25:09Z",
+            "sentiment": "Positive",
+            "compound": 0.202
+          },
           {
             "title": "Gold loans emerge as biggest driver of bank, NBFC credit growth",
             "source": "Economictimes.com",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T01:07:18Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Anthropic finally reveals bombshell AI cybersecurity news — here’s what it means",
-            "source": "New York Post",
-            "publishedAt": "2026-12-01T01:05:44Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since 2020",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T01:01:56Z",
-            "sentiment": "Positive",
-            "compound": 0.852
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.81,
-  "trade_probability": 48.09,
+  "confirmation_score": 47.0,
+  "trade_probability": 48.2,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
