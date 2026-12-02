@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:45:57.168391+00:00",
+  "generated_at": "2026-12-02T16:01:34.355859+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.3862,
+          "change_pct": -0.2939,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.908,
+          "change_pct": -0.6285,
           "up": false
         },
         "NVDA": {
-          "change_pct": -3.5234,
+          "change_pct": -3.1132,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.3551,
+          "change_pct": 0.2959,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27279.14,
-        "sma50": 28829.98,
-        "sma200": 28137.34
+        "last_price": 27337.21,
+        "sma50": 28831.14,
+        "sma200": 28137.63
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.57,
+      "score": 23.25,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.066,
-        "change_5d_pct": 3.303
+        "current_yield_pct": 5.068,
+        "change_5d_pct": 3.344
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.69,
+      "score": 42.87,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.76,
-        "change_5d_pct": 0.913
+        "current_dxy": 104.74,
+        "change_5d_pct": 0.891
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.54,
+      "score": 52.0,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.011,
+        "avg_compound": 0.04,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Today’s News in a Nutshell",
-            "source": "Khabarhub.com",
-            "publishedAt": "2026-12-01T15:45:28Z",
+            "title": "What Trump Knows About Gold & Why It Matters Now",
+            "source": "Thegatewaypundit.com",
+            "publishedAt": "2026-12-01T16:00:30Z",
+            "sentiment": "Neutral",
+            "compound": 0.026
+          },
+          {
+            "title": "Why is pop culture dying?",
+            "source": "Worksinprogress.co",
+            "publishedAt": "2026-12-01T16:00:01Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Happy Holidays, Trump Approval Just Hit Yet Another All-Time Low",
-            "source": "Jezebel",
-            "publishedAt": "2026-12-01T15:45:23Z",
+            "title": "Election eruptions and political volatility – Editorial",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T16:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Election 2026: Nicola Willis on tax cut regrets, leadership and whether she talked to Bishop about Luxon coup",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T16:00:00Z",
+            "sentiment": "Negative",
+            "compound": -0.557
+          },
+          {
+            "title": "Insurance premiums rise twice as fast as wages in five years",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T16:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "How the New Zealand dream could cost close to $5m over a lifetime – Greg Smith",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T16:00:00Z",
             "sentiment": "Positive",
-            "compound": 0.807
-          },
-          {
-            "title": "AI stocks rebound, yields rise ahead of jobs data",
-            "source": "CNA",
-            "publishedAt": "2026-12-01T15:43:29Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T15:35:11Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Job openings rose in October to highest level in more than two years",
-            "source": "CNBC",
-            "publishedAt": "2026-12-01T15:35:07Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Strong demand keeps US manufacturing PMI near four-year high in November",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T15:35:00Z",
-            "sentiment": "Positive",
-            "compound": 0.421
+            "compound": 0.25
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.07,
-  "trade_probability": 43.44,
+  "confirmation_score": 39.18,
+  "trade_probability": 43.51,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
