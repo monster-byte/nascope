@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:31:17.529511+00:00",
+  "generated_at": "2026-12-02T16:46:04.348259+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
+      "score": 25.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.1036,
+          "change_pct": -0.2726,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.0804,
+          "change_pct": -0.9585,
           "up": false
         },
         "NVDA": {
-          "change_pct": -3.123,
+          "change_pct": -2.87,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.042,
-          "up": false
+          "change_pct": 0.2215,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27306.43,
-        "sma50": 28830.53,
-        "sma200": 28137.47
+        "last_price": 27351.37,
+        "sma50": 28831.42,
+        "sma200": 28137.7
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 21.29,
+      "score": 23.9,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.08,
-        "change_5d_pct": 3.589
+        "current_yield_pct": 5.064,
+        "change_5d_pct": 3.263
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.12,
+      "score": 42.4,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.83,
-        "change_5d_pct": 0.984
+        "current_dxy": 104.8,
+        "change_5d_pct": 0.95
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.88,
+      "score": 53.62,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.058,
+        "avg_compound": 0.072,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "New SVB Report Says Finance Risks Can’t Be Handled at Meetings Speed",
+            "source": "pymnts.com",
+            "publishedAt": "2026-12-01T16:43:56Z",
+            "sentiment": "Negative",
+            "compound": -0.273
+          },
+          {
+            "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:36:51Z",
+            "sentiment": "Positive",
+            "compound": 0.202
+          },
+          {
+            "title": "Rising coffee bean prices pushes Insomnia's profits down",
+            "source": "RTE",
+            "publishedAt": "2026-12-01T16:36:17Z",
+            "sentiment": "Positive",
+            "compound": 0.44
+          },
           {
             "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
             "source": "Livemint",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T16:22:25Z",
             "sentiment": "Positive",
             "compound": 0.44
-          },
-          {
-            "title": "Nasdaq Correction: 3 Tech Stocks I'd Buy if the Sell-Off Deepens",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:21:59Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Tech Companies Pay Dividends Too. This ETF Collects Them and Rose 14.62% Over the Past Year",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:21:58Z",
-            "sentiment": "Neutral",
-            "compound": -0.103
-          },
-          {
-            "title": "Anthropic expected to join Nasdaq 100, JP Morgan says",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T16:19:41Z",
-            "sentiment": "Positive",
-            "compound": 0.577
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.17,
-  "trade_probability": 39.3,
+  "confirmation_score": 39.37,
+  "trade_probability": 43.62,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
