@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:16:00.753229+00:00",
+  "generated_at": "2026-12-02T12:31:19.868764+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.1272,
+          "change_pct": -0.1314,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.18,
+      "score": 42.72,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.69,
-        "change_5d_pct": 0.853
+        "current_dxy": 104.75,
+        "change_5d_pct": 0.91
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.03,
+      "score": 50.92,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.021,
-        "articles_analyzed": 24,
+        "avg_compound": 0.018,
+        "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Why Is NeoGenomics Stock Gaining Tuesday?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T12:29:15Z",
+            "sentiment": "Positive",
+            "compound": 0.421
+          },
+          {
+            "title": "Shockingly, Jensen Huang Says He “Didn’t Believe” the Woman He Was Sleeping with Was a Spy",
+            "source": "Jezebel",
+            "publishedAt": "2026-12-01T12:24:29Z",
+            "sentiment": "Neutral",
+            "compound": -0.178
+          },
+          {
+            "title": "Investors await Huang's hearing with stock futures cautiously higher",
+            "source": "CNBC",
+            "publishedAt": "2026-12-01T12:22:21Z",
+            "sentiment": "Neutral",
+            "compound": 0.103
+          },
           {
             "title": "How herd behaviour and market narratives influence stock prices",
             "source": "Livemint",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T12:14:01Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
-            "source": "Adweek",
-            "publishedAt": "2026-12-01T12:07:19Z",
-            "sentiment": "Neutral",
-            "compound": -0.052
-          },
-          {
-            "title": "Euro zone inflation eases but December rate hike still likely",
-            "source": "The Irish Times",
-            "publishedAt": "2026-12-01T12:03:55Z",
-            "sentiment": "Neutral",
-            "compound": 0.166
-          },
-          {
-            "title": "Giving Tuesday should start with your own people",
-            "source": "Fortune",
-            "publishedAt": "2026-12-01T12:00:00Z",
-            "sentiment": "Positive",
-            "compound": 0.34
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.99,
-  "trade_probability": 39.79,
+  "confirmation_score": 32.94,
+  "trade_probability": 39.76,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
