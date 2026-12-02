@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:45:56.940760+00:00",
+  "generated_at": "2026-12-02T21:01:30.315731+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
-      "status": "red",
+      "score": 50.0,
+      "status": "yellow",
       "details": {
         "AAPL": {
-          "change_pct": -0.0823,
+          "change_pct": -0.3209,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.2522,
+          "change_pct": 0.206,
           "up": true
         },
         "NVDA": {
-          "change_pct": -2.0948,
+          "change_pct": -2.7354,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.1527,
-          "up": false
+          "change_pct": 0.2597,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27457.89,
-        "sma50": 28833.56,
-        "sma200": 28138.23
+        "last_price": 27367.55,
+        "sma50": 28831.75,
+        "sma200": 28137.78
       }
     },
     "vxn": {
@@ -68,7 +68,7 @@
       "status": "yellow",
       "details": {
         "current_dxy": 104.83,
-        "change_5d_pct": 0.982
+        "change_5d_pct": 0.981
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 43.8,
+      "score": 45.81,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.124,
+        "avg_compound": -0.084,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
+            "source": "OilPrice.com",
+            "publishedAt": "2026-12-01T21:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+            "source": "Federalreserve.gov",
+            "publishedAt": "2026-12-01T21:00:00Z",
+            "sentiment": "Positive",
+            "compound": 0.542
+          },
+          {
+            "title": "Thomas J. Sargent’s UC Berkeley Graduation Speech",
+            "source": "Deeshaa.org",
+            "publishedAt": "2026-12-01T20:52:44Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Gas prices fall below $3.50 for the first time since early days of Iran war",
             "source": "NBC News",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T20:38:45Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "‘The Fed Isn’t Controlling Inflation, It’s Creating It’: Grant Cardone Takes Aim at Kevin Warsh’s Central…",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T20:36:45Z",
-            "sentiment": "Positive",
-            "compound": 0.572
-          },
-          {
-            "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T20:35:40Z",
-            "sentiment": "Positive",
-            "compound": 0.44
-          },
-          {
-            "title": "Whose development? At what cost? Pushing India towards financial bankruptcy",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-01T20:35:14Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 38.2,
-  "trade_probability": 42.92,
+  "confirmation_score": 45.13,
+  "trade_probability": 47.08,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
