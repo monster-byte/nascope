@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:15:57.927269+00:00",
+  "generated_at": "2026-12-02T16:31:17.529511+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
+      "score": 0.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.088,
+          "change_pct": -0.1036,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.6852,
+          "change_pct": -1.0804,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.4472,
+          "change_pct": -3.123,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.464,
-          "up": true
+          "change_pct": -0.042,
+          "up": false
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27386.26,
-        "sma50": 28832.12,
-        "sma200": 28137.87
+        "last_price": 27306.43,
+        "sma50": 28830.53,
+        "sma200": 28137.47
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.25,
+      "score": 21.29,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.068,
-        "change_5d_pct": 3.344
+        "current_yield_pct": 5.08,
+        "change_5d_pct": 3.589
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.58,
+      "score": 42.12,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.77,
-        "change_5d_pct": 0.928
+        "current_dxy": 104.83,
+        "change_5d_pct": 0.984
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.4,
+      "score": 52.88,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.048,
+        "avg_compound": 0.058,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:15:50Z",
+            "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
+            "source": "Livemint",
+            "publishedAt": "2026-12-01T16:31:03Z",
             "sentiment": "Positive",
-            "compound": 0.511
+            "compound": 0.649
           },
           {
-            "title": "MS NOW Host Accuses Dem Lawmaker Of Saying 'Exact Same Thing Trump Says'",
-            "source": "HuffPost",
-            "publishedAt": "2026-12-01T16:07:54Z",
-            "sentiment": "Negative",
-            "compound": -0.34
+            "title": "Gas Stations Put a Price on Pay by Bank",
+            "source": "pymnts.com",
+            "publishedAt": "2026-12-01T16:28:30Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
           },
           {
-            "title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan",
+            "title": "Market Framework Launches Live Tool Showing Whether Profitable Prop Traders Are Long or Short Nasdaq Futures",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:05:14Z",
+            "publishedAt": "2026-12-01T16:22:25Z",
             "sentiment": "Positive",
-            "compound": 0.318
+            "compound": 0.44
           },
           {
-            "title": "Webull Stock Rises Tuesday: What's Happening?",
+            "title": "Nasdaq Correction: 3 Tech Stocks I'd Buy if the Sell-Off Deepens",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:04:16Z",
+            "publishedAt": "2026-12-01T16:21:59Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-            "source": "CNBC",
-            "publishedAt": "2026-12-01T16:04:12Z",
-            "sentiment": "Positive",
-            "compound": 0.511
+            "title": "Tech Companies Pay Dividends Too. This ETF Collects Them and Rose 14.62% Over the Past Year",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:21:58Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
           },
           {
-            "title": "What Trump Knows About Gold & Why It Matters Now",
-            "source": "Thegatewaypundit.com",
-            "publishedAt": "2026-12-01T16:00:30Z",
-            "sentiment": "Neutral",
-            "compound": 0.026
+            "title": "Anthropic expected to join Nasdaq 100, JP Morgan says",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-01T16:19:41Z",
+            "sentiment": "Positive",
+            "compound": 0.577
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.19,
-  "trade_probability": 43.51,
+  "confirmation_score": 32.17,
+  "trade_probability": 39.3,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
