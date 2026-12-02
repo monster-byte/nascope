@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:45:55.178661+00:00",
+  "generated_at": "2026-12-02T02:01:26.205432+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2245,
+          "change_pct": -2.2286,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.84,
+      "score": 46.58,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.73,
-        "change_5d_pct": 0.395
+        "current_dxy": 104.77,
+        "change_5d_pct": 0.428
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 54.36,
+      "score": 53.55,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.087,
+        "avg_compound": 0.071,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Russia’s Central Bank Clears Exchange to Open Bitcoin and Crypto Trading on Nov. 22",
+            "source": "Activistpost.com",
+            "publishedAt": "2026-12-01T02:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.077
+          },
+          {
+            "title": "Air New Zealand’s $600m earnings plan questioned as fuel costs continue to bite",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T02:00:00Z",
+            "sentiment": "Neutral",
+            "compound": -0.103
+          },
+          {
+            "title": "How Much Would It Cost To Buy A Tesla In 2008 Vs. 2026?",
+            "source": "BGR",
+            "publishedAt": "2026-12-01T01:47:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
             "source": "Economictimes.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T01:35:27Z",
             "sentiment": "Neutral",
             "compound": 0.128
-          },
-          {
-            "title": "CBN to introduce quarterly fiscal reporting for states, LGs",
-            "source": "The Punch",
-            "publishedAt": "2026-12-01T01:33:18Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Sensex tops 85,000, Nifty crosses 26,000 as November rally hits 6-year high",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T01:30:04Z",
-            "sentiment": "Positive",
-            "compound": 0.718
-          },
-          {
-            "title": "Venezuela turns to digital dollars as monthly crypto trades top $1 billion",
-            "source": "Digital Journal",
-            "publishedAt": "2026-12-01T01:25:09Z",
-            "sentiment": "Positive",
-            "compound": 0.202
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 47.12,
-  "trade_probability": 48.27,
+  "confirmation_score": 47.03,
+  "trade_probability": 48.22,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
