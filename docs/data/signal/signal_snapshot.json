@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:31:15.484407+00:00",
+  "generated_at": "2026-12-02T09:45:59.867237+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.1314,
+          "change_pct": -0.1272,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.98,
+      "score": 42.95,
       "status": "yellow",
       "details": {
         "current_dxy": 104.72,
-        "change_5d_pct": 0.878
+        "change_5d_pct": 0.881
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.37,
+      "score": 47.19,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.053,
+        "avg_compound": -0.056,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Even with aid, community college now costs $16K a year. A $15M MacKenzie Scott gift is changing the math for one school’s students",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T09:41:00Z",
+            "sentiment": "Positive",
+            "compound": 0.44
+          },
+          {
+            "title": "SpiceJet told to submit new flight schedule",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-01T09:36:06Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Which Inflation Index Is Right?",
             "source": "Realinvestmentadvice.com",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T08:56:44Z",
             "sentiment": "Positive",
             "compound": 0.296
-          },
-          {
-            "title": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:52:31Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Nasdaq Gains Over 1% But Records Monthly Loss: Greed Index In ‘Fear’ Zone",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:50:57Z",
-            "sentiment": "Negative",
-            "compound": -0.7
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.65,
-  "trade_probability": 39.59,
+  "confirmation_score": 32.63,
+  "trade_probability": 39.58,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
