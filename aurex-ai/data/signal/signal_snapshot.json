@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:01:27.924359+00:00",
+  "generated_at": "2026-12-02T04:15:55.861490+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2245,
+          "change_pct": -2.2286,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.75,
+      "score": 46.8,
       "status": "yellow",
       "details": {
         "current_dxy": 104.74,
-        "change_5d_pct": 0.406
+        "change_5d_pct": 0.4
       }
     },
     "macro": {
@@ -84,13 +84,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 58.45,
+      "score": 58.19,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.169,
+        "avg_compound": 0.164,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Tata Group stocks rise on reports of Tata Sons moving ahead with listing plan",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-01T04:04:15Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "The Chained CPI Con",
             "source": "Lewrockwell.com",
@@ -125,13 +132,6 @@
             "publishedAt": "2026-12-01T03:49:26Z",
             "sentiment": "Positive",
             "compound": 0.649
-          },
-          {
-            "title": "pandas-holiday-calendars 0.2.1",
-            "source": "Pypi.org",
-            "publishedAt": "2026-12-01T03:48:36Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 47.48,
-  "trade_probability": 48.49,
+  "confirmation_score": 47.46,
+  "trade_probability": 48.48,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
