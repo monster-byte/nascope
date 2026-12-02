@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:16:01.317576+00:00",
+  "generated_at": "2026-12-02T18:31:21.186103+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
+      "score": 0.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2911,
+          "change_pct": -0.2726,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.2775,
+          "change_pct": -0.4414,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.5082,
+          "change_pct": -2.2197,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.0293,
-          "up": true
+          "change_pct": -0.1222,
+          "up": false
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27439.76,
-        "sma50": 28833.19,
-        "sma200": 28138.14
+        "last_price": 27427.83,
+        "sma50": 28832.95,
+        "sma200": 28138.08
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.26,
+      "score": 42.24,
       "status": "yellow",
       "details": {
         "current_dxy": 104.82,
-        "change_5d_pct": 0.968
+        "change_5d_pct": 0.97
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.25,
+      "score": 52.71,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.005,
-        "articles_analyzed": 25,
+        "avg_compound": 0.054,
+        "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T18:25:34Z",
+            "sentiment": "Positive",
+            "compound": 0.527
+          },
+          {
+            "title": "Tuesday assorted links",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T18:18:25Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Black Friday and Cyber Monday spending stays strong despite inflation - CNBC",
             "source": "Slashdot.org",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T18:10:48Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "OpenAI struggles to close $20B funding round as investors fear AI trade: report",
-            "source": "New York Post",
-            "publishedAt": "2026-12-01T18:09:24Z",
-            "sentiment": "Negative",
-            "compound": -0.691
-          },
-          {
-            "title": "Nvidia Rallies, Bloom Energy Soars 17%: Stock Market Today",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T18:08:38Z",
-            "sentiment": "Positive",
-            "compound": 0.273
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 38.96,
-  "trade_probability": 43.38,
+  "confirmation_score": 32.43,
+  "trade_probability": 39.46,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
