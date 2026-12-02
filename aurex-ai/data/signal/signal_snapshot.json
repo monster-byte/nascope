@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:16:02.672212+00:00",
+  "generated_at": "2026-12-02T08:31:14.900923+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2286,
+          "change_pct": -2.2245,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.16,
+      "score": 42.89,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.7,
-        "change_5d_pct": 0.854
+        "current_dxy": 104.73,
+        "change_5d_pct": 0.888
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.53,
+      "score": 50.21,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.029,
+        "avg_compound": 0.004,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "AI helped crack a 167 year-old math hypothesis—but it's unlikely to conquer economic forecasting. Here's why",
+            "source": "Livemint",
+            "publishedAt": "2026-12-01T08:30:37Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Irish manufacturing growth stays strong, AIB PMI",
+            "source": "RTE",
+            "publishedAt": "2026-12-01T08:20:14Z",
+            "sentiment": "Positive",
+            "compound": 0.71
+          },
           {
             "title": "ECB holds rates as inflation climbs to 4%, Lagarde tells MEPs",
             "source": "ValueWalk",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T08:05:08Z",
             "sentiment": "Negative",
             "compound": -0.625
-          },
-          {
-            "title": "Michael Dell put $250 in 25 million kids’ Trump accounts. More than 90% of parents haven’t claimed it",
-            "source": "Fortune",
-            "publishedAt": "2026-12-01T08:03:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T08:02:33Z",
-            "sentiment": "Neutral",
-            "compound": 0.052
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.27,
-  "trade_probability": 47.76,
+  "confirmation_score": 46.39,
+  "trade_probability": 47.83,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
