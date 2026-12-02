@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:45:57.205888+00:00",
+  "generated_at": "2026-12-02T19:01:41.022446+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2172,
+          "change_pct": -0.2101,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.2754,
+          "change_pct": -0.2921,
           "up": false
         },
         "NVDA": {
-          "change_pct": -1.9218,
+          "change_pct": -2.1332,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.0726,
+          "change_pct": -0.1527,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27453.55,
-        "sma50": 28833.47,
-        "sma200": 28138.21
+        "last_price": 27439.59,
+        "sma50": 28833.19,
+        "sma200": 28138.14
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 22.92,
+      "score": 22.59,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.07,
-        "change_5d_pct": 3.385
+        "current_yield_pct": 5.072,
+        "change_5d_pct": 3.426
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.43,
+      "score": 42.09,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.79,
-        "change_5d_pct": 0.946
+        "current_dxy": 104.84,
+        "change_5d_pct": 0.989
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.67,
+      "score": 49.84,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.013,
+        "avg_compound": -0.003,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Looks like inflation is hitting Google Play Points, too",
+            "source": "9to5google.com",
+            "publishedAt": "2026-12-01T19:01:13Z",
+            "sentiment": "Positive",
+            "compound": 0.599
+          },
+          {
+            "title": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T18:55:05Z",
+            "sentiment": "Neutral",
+            "compound": -0.079
+          },
           {
             "title": "Bank of Greece governor signals possible ECB interest rate rise in December",
             "source": "Protothema.gr",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T18:32:49Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T18:25:34Z",
-            "sentiment": "Positive",
-            "compound": 0.527
-          },
-          {
-            "title": "Tuesday assorted links",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T18:18:25Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.22,
-  "trade_probability": 39.33,
+  "confirmation_score": 32.07,
+  "trade_probability": 39.24,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
