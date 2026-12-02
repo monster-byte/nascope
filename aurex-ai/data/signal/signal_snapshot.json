@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:31:21.186103+00:00",
+  "generated_at": "2026-12-02T18:45:57.205888+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2726,
+          "change_pct": -0.2172,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.4414,
+          "change_pct": -0.2754,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.2197,
+          "change_pct": -1.9218,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.1222,
+          "change_pct": -0.0726,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27427.83,
-        "sma50": 28832.95,
-        "sma200": 28138.08
+        "last_price": 27453.55,
+        "sma50": 28833.47,
+        "sma200": 28138.21
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.25,
+      "score": 22.92,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.068,
-        "change_5d_pct": 3.344
+        "current_yield_pct": 5.07,
+        "change_5d_pct": 3.385
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.24,
+      "score": 42.43,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.82,
-        "change_5d_pct": 0.97
+        "current_dxy": 104.79,
+        "change_5d_pct": 0.946
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.71,
+      "score": 50.67,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.054,
+        "avg_compound": 0.013,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Bank of Greece governor signals possible ECB interest rate rise in December",
+            "source": "Protothema.gr",
+            "publishedAt": "2026-12-01T18:45:00Z",
+            "sentiment": "Positive",
+            "compound": 0.459
+          },
+          {
+            "title": "Chipotle CEO says your chicken burrito still costs less than $10, and raising prices to match inflation is ‘the wrong approach’",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T18:35:10Z",
+            "sentiment": "Negative",
+            "compound": -0.477
+          },
+          {
+            "title": "Stock Market Today: Dow Up As Jensen Huang Says This; Rubrik Plunges, Defends Key Level",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T18:34:40Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Corruption and the Midterms",
+            "source": "Lawyersgunsmoneyblog.com",
+            "publishedAt": "2026-12-01T18:32:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500",
             "source": "Biztoc.com",
@@ -102,34 +130,6 @@
             "title": "Tuesday assorted links",
             "source": "Biztoc.com",
             "publishedAt": "2026-12-01T18:18:25Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Black Friday and Cyber Monday spending stays strong despite inflation - CNBC",
-            "source": "Slashdot.org",
-            "publishedAt": "2026-12-01T18:13:53Z",
-            "sentiment": "Positive",
-            "compound": 0.511
-          },
-          {
-            "title": "AI stocks rebound, yields rise ahead of jobs data - Reuters",
-            "source": "Slashdot.org",
-            "publishedAt": "2026-12-01T18:13:43Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "John Healey warns of pressure on UK public sector pay",
-            "source": "POLITICO.eu",
-            "publishedAt": "2026-12-01T18:10:53Z",
-            "sentiment": "Negative",
-            "compound": -0.459
-          },
-          {
-            "title": "Outremont borough councillor quits Ensemble Montréal over budget debacle",
-            "source": "CBC News",
-            "publishedAt": "2026-12-01T18:10:48Z",
             "sentiment": "Neutral",
             "compound": 0.0
           }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.43,
-  "trade_probability": 39.46,
+  "confirmation_score": 32.22,
+  "trade_probability": 39.33,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
