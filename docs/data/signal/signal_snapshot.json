@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:15:54.808679+00:00",
+  "generated_at": "2026-12-02T09:31:15.484407+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.78,
+      "score": 42.98,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.75,
-        "change_5d_pct": 0.903
+        "current_dxy": 104.72,
+        "change_5d_pct": 0.878
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.73,
+      "score": 47.37,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.045,
+        "avg_compound": -0.053,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Which Inflation Index Is Right?",
+            "source": "Realinvestmentadvice.com",
+            "publishedAt": "2026-12-01T09:30:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T09:21:53Z",
+            "sentiment": "Positive",
+            "compound": 0.44
+          },
+          {
+            "title": "RBA governor warns of more pain to bring inflation down",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-01T09:15:57Z",
+            "sentiment": "Negative",
+            "compound": -0.612
+          },
           {
             "title": "Treasury yields inch higher as investors await jobs data",
             "source": "CNBC",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T08:50:57Z",
             "sentiment": "Negative",
             "compound": -0.7
-          },
-          {
-            "title": "Rand Paul Warns Deficit Spending Is Making Everything More Expensive, Eroding Americans’ Purchasing Power:…",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:50:53Z",
-            "sentiment": "Negative",
-            "compound": -0.477
-          },
-          {
-            "title": "Stock Market Today: Stock Futures Edge Up",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:50:31Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-            "source": "Cointelegraph",
-            "publishedAt": "2026-12-01T08:49:40Z",
-            "sentiment": "Negative",
-            "compound": -0.625
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.66,
-  "trade_probability": 39.6,
+  "confirmation_score": 32.65,
+  "trade_probability": 39.59,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
