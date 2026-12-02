@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:31:17.573080+00:00",
+  "generated_at": "2026-12-02T14:45:57.629760+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.6673,
+          "change_pct": -0.5651,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.0841,
+          "change_pct": -0.6306,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.0564,
+          "change_pct": -3.4593,
           "up": false
         },
         "AMZN": {
-          "change_pct": 1.5351,
+          "change_pct": 0.9775,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27396.11,
-        "sma50": 28832.32,
-        "sma200": 28137.92
+        "last_price": 27320.99,
+        "sma50": 28830.82,
+        "sma200": 28137.55
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 22.59,
+      "score": 20.96,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.072,
-        "change_5d_pct": 3.426
+        "current_yield_pct": 5.082,
+        "change_5d_pct": 3.63
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.5,
+      "score": 42.7,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.78,
-        "change_5d_pct": 0.937
+        "current_dxy": 104.76,
+        "change_5d_pct": 0.912
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.27,
+      "score": 47.87,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.035,
+        "avg_compound": -0.043,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "QB Stock Market Week 13: It's A Thin (Clutch) Line Between Love And Williams",
+            "source": "Fox Sports",
+            "publishedAt": "2026-12-01T14:45:44Z",
+            "sentiment": "Positive",
+            "compound": 0.637
+          },
+          {
+            "title": "\"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T14:44:36Z",
+            "sentiment": "Negative",
+            "compound": -0.34
+          },
+          {
+            "title": "Michael Burry is shorting a who's who of stocks — including Warren Buffett favorites Apple and Coca-Cola",
+            "source": "Business Insider",
+            "publishedAt": "2026-12-01T14:33:59Z",
+            "sentiment": "Positive",
+            "compound": 0.421
+          },
           {
             "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
             "source": "Biztoc.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T14:30:00Z",
             "sentiment": "Positive",
             "compound": 0.691
-          },
-          {
-            "title": "RBI scales back special dollar window for oil companies as rupee recovers",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-01T14:23:52Z",
-            "sentiment": "Positive",
-            "compound": 0.402
-          },
-          {
-            "title": "Pure raises $13 million to build a modern market for precious metals | TechCrunch",
-            "source": "TechCrunch",
-            "publishedAt": "2026-12-01T14:21:59Z",
-            "sentiment": "Positive",
-            "compound": 0.572
-          },
-          {
-            "title": "Nomura raises India's FY27 GDP growth forecast by 50 bps to 7.5%",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-01T14:18:33Z",
-            "sentiment": "Positive",
-            "compound": 0.382
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 38.72,
-  "trade_probability": 43.23,
+  "confirmation_score": 38.48,
+  "trade_probability": 43.09,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
