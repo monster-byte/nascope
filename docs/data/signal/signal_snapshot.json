@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:31:18.689400+00:00",
+  "generated_at": "2026-12-02T21:45:56.994079+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.94,
+      "score": 42.02,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.86,
-        "change_5d_pct": 1.008
+        "current_dxy": 104.85,
+        "change_5d_pct": 0.998
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.2,
+      "score": 47.72,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.056,
+        "avg_compound": -0.046,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Tech, AI Stocks Claw Back More Losses",
+            "source": "Newser",
+            "publishedAt": "2026-12-01T21:39:00Z",
+            "sentiment": "Negative",
+            "compound": -0.458
+          },
+          {
+            "title": "China’s communists have too much faith in the stock market",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T21:36:40Z",
+            "sentiment": "Positive",
+            "compound": 0.421
+          },
+          {
+            "title": "bharatstock 0.1.16",
+            "source": "Pypi.org",
+            "publishedAt": "2026-12-01T21:35:15Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Why I'd buy Telstra and these ASX dividend stocks now",
+            "source": "Motley Fool Australia",
+            "publishedAt": "2026-12-01T21:34:44Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Toronto facing ‘perfect storm’ ahead of 2027 budget proposal: mayor",
             "source": "CBC News",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-12-01T21:28:32Z",
             "sentiment": "Negative",
             "compound": -0.296
-          },
-          {
-            "title": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has the guts to go higher",
-            "source": "Dailymail.com",
-            "publishedAt": "2026-12-01T21:21:17Z",
-            "sentiment": "Neutral",
-            "compound": -0.171
-          },
-          {
-            "title": "Job openings in October hit highest level in more than two years",
-            "source": "New York Post",
-            "publishedAt": "2026-12-01T21:16:05Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to Stabilize - WSJ",
-            "source": "Slashdot.org",
-            "publishedAt": "2026-12-01T21:12:42Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "S&P 500, Nasdaq hit two-week highs as Nvidia-led AI rebound extends",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T21:11:46Z",
-            "sentiment": "Neutral",
-            "compound": 0.128
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.23,
-  "trade_probability": 47.14,
+  "confirmation_score": 45.29,
+  "trade_probability": 47.17,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
