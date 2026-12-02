@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:15:58.892648+00:00",
+  "generated_at": "2026-12-02T14:31:17.573080+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
+      "score": 25.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.1127,
+          "change_pct": -0.6673,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.1314,
+          "change_pct": -0.0841,
           "up": false
         },
         "NVDA": {
-          "change_pct": -0.0763,
+          "change_pct": -2.0564,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.2375,
-          "up": false
+          "change_pct": 1.5351,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27523.77,
-        "sma50": 28899.05,
-        "sma200": 28124.45
+        "last_price": 27396.11,
+        "sma50": 28832.32,
+        "sma200": 28137.92
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.57,
+      "score": 22.59,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.066,
-        "change_5d_pct": 3.303
+        "current_yield_pct": 5.072,
+        "change_5d_pct": 3.426
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.01,
+      "score": 42.5,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.85,
-        "change_5d_pct": 0.999
+        "current_dxy": 104.78,
+        "change_5d_pct": 0.937
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 44.61,
+      "score": 48.27,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.108,
+        "avg_compound": -0.035,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Jim Cramer Says Take the Tax Loss on SoundHound AI Stock",
+            "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T14:15:50Z",
+            "publishedAt": "2026-12-01T14:31:00Z",
             "sentiment": "Negative",
-            "compound": -0.318
+            "compound": -0.625
           },
           {
-            "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T14:14:21Z",
-            "sentiment": "Positive",
-            "compound": 0.202
-          },
-          {
-            "title": "AI demand fires up factories in most of Europe and Asia in November",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T14:11:20Z",
+            "title": "Bitcoin falls back below $61,000 after a morning rebound",
+            "source": "CryptoSlate",
+            "publishedAt": "2026-12-01T14:30:12Z",
             "sentiment": "Neutral",
-            "compound": -0.128
+            "compound": 0.0
           },
           {
-            "title": "Senator’s Social Security legislation could ‘trigger fiscal crisis,’ groups warn",
-            "source": "Wnd.com",
-            "publishedAt": "2026-12-01T14:08:58Z",
+            "title": "Grammy Award Nominee Chloe Bailey, Alice Hewkin, Alexander Hodge, Anthony Lee Medina and Carmela Zumbado Join Starz's Highly Anticipated Drama, \"Power: Legacy,\" in Series Regular Roles",
+            "source": "Thefutoncritic.com",
+            "publishedAt": "2026-12-01T14:30:00Z",
             "sentiment": "Positive",
-            "compound": 0.25
+            "compound": 0.691
           },
           {
-            "title": "GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-01T14:06:24Z",
-            "sentiment": "Negative",
-            "compound": -0.893
+            "title": "RBI scales back special dollar window for oil companies as rupee recovers",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-01T14:23:52Z",
+            "sentiment": "Positive",
+            "compound": 0.402
           },
           {
-            "title": "OpenAI struggles to close $20 billion funding round after Anthropic's record IPO; investor says: They do not deserve to be...",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-01T14:06:16Z",
-            "sentiment": "Negative",
-            "compound": -0.361
+            "title": "Pure raises $13 million to build a modern market for precious metals | TechCrunch",
+            "source": "TechCrunch",
+            "publishedAt": "2026-12-01T14:21:59Z",
+            "sentiment": "Positive",
+            "compound": 0.572
+          },
+          {
+            "title": "Nomura raises India's FY27 GDP growth forecast by 50 bps to 7.5%",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-01T14:18:33Z",
+            "sentiment": "Positive",
+            "compound": 0.382
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 31.73,
-  "trade_probability": 39.04,
+  "confirmation_score": 38.72,
+  "trade_probability": 43.23,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
