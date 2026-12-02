@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:15:55.861490+00:00",
+  "generated_at": "2026-12-02T04:31:11.053412+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.8,
+      "score": 46.89,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.74,
-        "change_5d_pct": 0.4
+        "current_dxy": 104.72,
+        "change_5d_pct": 0.388
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 58.19,
+      "score": 57.31,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.164,
+        "avg_compound": 0.146,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Looking for steady compounders? 14 largecap stocks clocked 50% profit growth for two straight quarters",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-01T04:25:45Z",
+            "sentiment": "Positive",
+            "compound": 0.751
+          },
+          {
+            "title": "Nifty, Sensex open lower as profit-booking follows November rally",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-01T04:17:23Z",
+            "sentiment": "Neutral",
+            "compound": 0.128
+          },
           {
             "title": "Tata Group stocks rise on reports of Tata Sons moving ahead with listing plan",
             "source": "BusinessLine",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T03:49:49Z",
             "sentiment": "Negative",
             "compound": -0.296
-          },
-          {
-            "title": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others",
-            "source": "Livemint",
-            "publishedAt": "2026-12-01T03:49:44Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Is Making Double-Digit Gains Look Easy",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T03:49:26Z",
-            "sentiment": "Positive",
-            "compound": 0.649
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 47.46,
-  "trade_probability": 48.48,
+  "confirmation_score": 47.39,
+  "trade_probability": 48.43,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
