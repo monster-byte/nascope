@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:45:56.613844+00:00",
+  "generated_at": "2026-12-02T23:01:29.717930+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.16,
+      "score": 42.17,
       "status": "yellow",
       "details": {
         "current_dxy": 104.83,
-        "change_5d_pct": 0.98
+        "change_5d_pct": 0.979
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.13,
+      "score": 51.17,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.017,
+        "avg_compound": 0.023,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Sangoma Technologies Corporation Files Management Information Circular Supplement",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T22:52:46Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Stock Market Today: Dow logs six-session win streak, S&P 500 and Nasdaq end higher as upbeat economic data boosts yields; Jensen Huang faces D.C. grilling -",
+            "source": "Slashdot.org",
+            "publishedAt": "2026-12-01T22:52:46Z",
+            "sentiment": "Positive",
+            "compound": 0.727
+          },
           {
             "title": "Steve Bannon Insists Americans Deserve Answers Amid JFK Assassination Cover-Up Claims: 'People Need to Know the Truth — No Matter How Ugly'",
             "source": "Radaronline.com",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T22:41:19Z",
             "sentiment": "Negative",
             "compound": -0.296
-          },
-          {
-            "title": "Lawmakers Grill Bank Regulators Over United Fidelity Failure",
-            "source": "pymnts.com",
-            "publishedAt": "2026-12-01T22:38:34Z",
-            "sentiment": "Neutral",
-            "compound": -0.128
-          },
-          {
-            "title": "Vance calls on GOP unity to tackle wealth inequality, healthcare ‘crisis’ and AI in speech decrying DC swamp politics",
-            "source": "New York Post",
-            "publishedAt": "2026-12-01T22:26:12Z",
-            "sentiment": "Positive",
-            "compound": 0.494
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.43,
-  "trade_probability": 47.26,
+  "confirmation_score": 45.61,
+  "trade_probability": 47.37,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
