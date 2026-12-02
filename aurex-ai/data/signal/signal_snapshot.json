@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:01:28.035800+00:00",
+  "generated_at": "2026-12-02T20:15:56.151993+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.0284,
+          "change_pct": -0.0256,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.0483,
+          "change_pct": 0.2207,
           "up": true
         },
         "NVDA": {
-          "change_pct": -2.1397,
+          "change_pct": -2.2838,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.2119,
+          "change_pct": -0.0267,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27476.83,
-        "sma50": 28833.93,
-        "sma200": 28138.32
+        "last_price": 27478.87,
+        "sma50": 28833.97,
+        "sma200": 28138.33
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 22.27,
+      "score": 21.94,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.074,
-        "change_5d_pct": 3.467
+        "current_yield_pct": 5.076,
+        "change_5d_pct": 3.507
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.95,
+      "score": 42.03,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.86,
-        "change_5d_pct": 1.007
+        "current_dxy": 104.84,
+        "change_5d_pct": 0.996
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 47.56,
+      "score": 45.4,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.049,
+        "avg_compound": -0.092,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Live: Wall Street higher as tech rally rolls on, oil jumps, ASX flat",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-01T20:15:14Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "OpenAI’s sprawling Ohio data center could fill in 417 streams. Why are we building out, not up?",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T20:10:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T20:09:38Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Labor Dept. Retweets Breitbart News Report on H-1B Visa Reforms",
+            "source": "Breitbart News",
+            "publishedAt": "2026-12-01T20:03:25Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Hawaii kills its golden goose as tourists visiting Aloha State are taking shorter vacations amid soaring prices",
             "source": "Dailymail.com",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-12-01T19:55:17Z",
             "sentiment": "Neutral",
             "compound": -0.178
-          },
-          {
-            "title": "Airlines charged 39% more for Thanksgiving. Greyhound held off on a fare hike—and Amtrak just had its first $4 billion year",
-            "source": "Fortune",
-            "publishedAt": "2026-12-01T19:47:07Z",
-            "sentiment": "Negative",
-            "compound": -0.202
-          },
-          {
-            "title": "3 Workforce Stocks Investors May Be Missing As Hiring Stays Firm",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T19:39:35Z",
-            "sentiment": "Negative",
-            "compound": -0.296
-          },
-          {
-            "title": "Netlist Stock Pops: What's Going On? - NETLIST INC by Netlist, Inc. (OTC:NLST)",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T19:36:33Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg",
-            "source": "Slashdot.org",
-            "publishedAt": "2026-12-01T19:33:13Z",
-            "sentiment": "Negative",
-            "compound": -0.402
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 38.56,
-  "trade_probability": 43.14,
+  "confirmation_score": 38.33,
+  "trade_probability": 43.0,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
