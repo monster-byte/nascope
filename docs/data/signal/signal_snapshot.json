@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:46:01.245920+00:00",
+  "generated_at": "2026-12-02T09:01:25.013303+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 0.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.7881,
+          "change_pct": -0.1127,
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2286,
+          "change_pct": -0.1272,
           "up": false
         },
         "NVDA": {
-          "change_pct": 2.6442,
-          "up": true
+          "change_pct": -0.0763,
+          "up": false
         },
         "AMZN": {
-          "change_pct": 0.7,
-          "up": true
+          "change_pct": -0.2375,
+          "up": false
         }
       }
     },
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.13,
+      "score": 43.07,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.7,
-        "change_5d_pct": 0.859
+        "current_dxy": 104.71,
+        "change_5d_pct": 0.866
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.8,
+      "score": 48.87,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.016,
+        "avg_compound": -0.023,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "2027 Payroll Calendar: Bank Holidays and Pay Dates",
-            "source": "Leadchangegroup.com",
-            "publishedAt": "2026-12-01T08:38:42Z",
+            "title": "Treasury yields inch higher as investors await jobs data",
+            "source": "CNBC",
+            "publishedAt": "2026-12-01T08:56:44Z",
             "sentiment": "Positive",
             "compound": 0.296
           },
           {
-            "title": "AI helped crack a 167 year-old math hypothesis—but it's unlikely to conquer economic forecasting. Here's why",
-            "source": "Livemint",
-            "publishedAt": "2026-12-01T08:30:37Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Irish manufacturing growth stays strong, AIB PMI",
-            "source": "RTE",
-            "publishedAt": "2026-12-01T08:20:14Z",
-            "sentiment": "Positive",
-            "compound": 0.71
-          },
-          {
-            "title": "ECB holds rates as inflation climbs to 4%, Lagarde tells MEPs",
-            "source": "ValueWalk",
-            "publishedAt": "2026-12-01T08:10:17Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Galaxy-led investor group to buy ~3.2 billion SKY tokens for $103 million",
-            "source": "ValueWalk",
-            "publishedAt": "2026-12-01T08:09:14Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Tradeweb Expands Local Currency Cash Coverage with Indian Government Bonds",
+            "title": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:05:36Z",
+            "publishedAt": "2026-12-01T08:52:31Z",
             "sentiment": "Neutral",
-            "compound": 0.103
+            "compound": 0.0
+          },
+          {
+            "title": "Nasdaq Gains Over 1% But Records Monthly Loss: Greed Index In ‘Fear’ Zone",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T08:50:57Z",
+            "sentiment": "Negative",
+            "compound": -0.7
+          },
+          {
+            "title": "Rand Paul Warns Deficit Spending Is Making Everything More Expensive, Eroding Americans’ Purchasing Power:…",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T08:50:53Z",
+            "sentiment": "Negative",
+            "compound": -0.477
+          },
+          {
+            "title": "Stock Market Today: Stock Futures Edge Up",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T08:50:31Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+            "source": "Cointelegraph",
+            "publishedAt": "2026-12-01T08:49:40Z",
+            "sentiment": "Negative",
+            "compound": -0.625
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.47,
-  "trade_probability": 47.88,
+  "confirmation_score": 32.79,
+  "trade_probability": 39.67,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
