@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:01:41.022446+00:00",
+  "generated_at": "2026-12-02T19:16:00.080725+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2101,
+          "change_pct": -0.0539,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.2921,
+          "change_pct": -0.248,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.1332,
+          "change_pct": -1.8001,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.1527,
+          "change_pct": -0.1795,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27439.59,
-        "sma50": 28833.19,
-        "sma200": 28138.14
+        "last_price": 27458.68,
+        "sma50": 28833.57,
+        "sma200": 28138.23
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 22.59,
+      "score": 21.94,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.072,
-        "change_5d_pct": 3.426
+        "current_yield_pct": 5.076,
+        "change_5d_pct": 3.507
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.09,
+      "score": 41.97,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.84,
-        "change_5d_pct": 0.989
+        "current_dxy": 104.85,
+        "change_5d_pct": 1.004
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.84,
+      "score": 48.57,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.003,
+        "avg_compound": -0.029,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Dangote becomes world’s 27th richest after refinery IPO",
+            "source": "The Punch",
+            "publishedAt": "2026-12-01T19:09:11Z",
+            "sentiment": "Positive",
+            "compound": 0.527
+          },
+          {
+            "title": "Delimitation a threat to democracy: Rai",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-01T19:06:50Z",
+            "sentiment": "Negative",
+            "compound": -0.527
+          },
+          {
+            "title": "Shares rise as AI fears abate",
+            "source": "The Irish Times",
+            "publishedAt": "2026-12-01T19:05:27Z",
+            "sentiment": "Neutral",
+            "compound": -0.153
+          },
+          {
+            "title": "Chipotle CEO says your chicken burrito still costs less than $10, and raising prices to match inflation is ‘the wrong approach’",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T19:04:19Z",
+            "sentiment": "Negative",
+            "compound": -0.477
+          },
           {
             "title": "Looks like inflation is hitting Google Play Points, too",
             "source": "9to5google.com",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-12-01T18:55:05Z",
             "sentiment": "Neutral",
             "compound": -0.079
-          },
-          {
-            "title": "Bank of Greece governor signals possible ECB interest rate rise in December",
-            "source": "Protothema.gr",
-            "publishedAt": "2026-12-01T18:45:00Z",
-            "sentiment": "Positive",
-            "compound": 0.459
-          },
-          {
-            "title": "Chipotle CEO says your chicken burrito still costs less than $10, and raising prices to match inflation is ‘the wrong approach’",
-            "source": "Fortune",
-            "publishedAt": "2026-12-01T18:35:10Z",
-            "sentiment": "Negative",
-            "compound": -0.477
-          },
-          {
-            "title": "Stock Market Today: Dow Up As Jensen Huang Says This; Rubrik Plunges, Defends Key Level",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T18:34:40Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Corruption and the Midterms",
-            "source": "Lawyersgunsmoneyblog.com",
-            "publishedAt": "2026-12-01T18:32:49Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.07,
-  "trade_probability": 39.24,
+  "confirmation_score": 31.86,
+  "trade_probability": 39.12,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
