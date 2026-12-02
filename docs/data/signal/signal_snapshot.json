@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:45:58.049793+00:00",
+  "generated_at": "2026-12-02T18:01:30.420629+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
+      "score": 0.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2172,
+          "change_pct": -0.2783,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.1881,
+          "change_pct": -0.1608,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.5497,
+          "change_pct": -2.46,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.2605,
-          "up": true
+          "change_pct": -0.0397,
+          "up": false
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27457.67,
-        "sma50": 28833.55,
-        "sma200": 28138.23
+        "last_price": 27450.25,
+        "sma50": 28833.4,
+        "sma200": 28138.19
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.25,
+      "score": 22.92,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.068,
-        "change_5d_pct": 3.344
+        "current_yield_pct": 5.07,
+        "change_5d_pct": 3.385
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.98,
+      "score": 42.15,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.85,
-        "change_5d_pct": 1.003
+        "current_dxy": 104.83,
+        "change_5d_pct": 0.982
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.65,
+      "score": 49.63,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.033,
+        "avg_compound": -0.007,
         "articles_analyzed": 24,
         "top_headlines": [
           {
-            "title": "Silver Outlook 2026 for Pakistan: Industrial Use and Investment Case Explained",
-            "source": "Bitcoinfoundation.org",
-            "publishedAt": "2026-12-01T17:44:00Z",
+            "title": "Trump Accused of 'Killing' MAGA: Alex Jones Brands 'Rotting' Prez 'Politically Dead' After Devastating Midterm Losses",
+            "source": "Radaronline.com",
+            "publishedAt": "2026-12-01T18:01:08Z",
+            "sentiment": "Negative",
+            "compound": -0.958
+          },
+          {
+            "title": "I, a Member of the Trump Administration, Am Here to Remind You, Yet Again, That Nothing Is Our Fault",
+            "source": "Mcsweeneys.net",
+            "publishedAt": "2026-12-01T18:00:00Z",
+            "sentiment": "Positive",
+            "compound": 0.309
+          },
+          {
+            "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+            "source": "OilPrice.com",
+            "publishedAt": "2026-12-01T18:00:00Z",
+            "sentiment": "Negative",
+            "compound": -0.25
+          },
+          {
+            "title": "Heads Up",
+            "source": "Dailyreckoning.com",
+            "publishedAt": "2026-12-01T18:00:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "CPI protests in Trichy against BJP-led Union govt",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-01T17:32:50Z",
-            "sentiment": "Negative",
-            "compound": -0.226
-          },
-          {
-            "title": "Al Jazeera visits Tehran market as currency hits record low",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-12-01T17:30:11Z",
-            "sentiment": "Negative",
-            "compound": -0.273
-          },
-          {
-            "title": "India's micro entrepreneurs hold key to growth and jobs",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-01T17:29:49Z",
-            "sentiment": "Positive",
-            "compound": 0.382
-          },
-          {
-            "title": "Employee Benefits Guide 2027: What to Offer, What It Costs and What Employees Want",
-            "source": "Theundercoverrecruiter.com",
-            "publishedAt": "2026-12-01T17:24:51Z",
-            "sentiment": "Positive",
-            "compound": 0.44
-          },
-          {
-            "title": "Anthropic Stock Is Trending Today: What's Going On?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T17:21:36Z",
+            "title": "Prices are falling fast, but is a cheaper home actually more affordable?",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-01T18:00:00Z",
             "sentiment": "Neutral",
-            "compound": 0.0
+            "compound": -0.077
+          },
+          {
+            "title": "Americans expect to be better off financially in 2027. They're also overwhelmed.",
+            "source": "Yahoo Entertainment",
+            "publishedAt": "2026-12-01T17:58:42Z",
+            "sentiment": "Positive",
+            "compound": 0.477
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.07,
-  "trade_probability": 43.44,
+  "confirmation_score": 32.1,
+  "trade_probability": 39.26,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
