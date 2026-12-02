@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:45:58.754409+00:00",
+  "generated_at": "2026-12-02T08:01:26.683456+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2286,
+          "change_pct": -2.2245,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.57,
+      "score": 43.26,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.64,
-        "change_5d_pct": 0.803
+        "current_dxy": 104.68,
+        "change_5d_pct": 0.842
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.97,
+      "score": 52.55,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.079,
+        "avg_compound": 0.051,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Questions and Answers: Volume 48",
+            "source": "Everything-everywhere.com",
+            "publishedAt": "2026-12-01T07:54:59Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Death of the pound shop? Now Poundstretcher is put up for sale as 3,000 staff are told chain faces 'significant pressures'",
+            "source": "Dailymail.com",
+            "publishedAt": "2026-12-01T07:47:34Z",
+            "sentiment": "Negative",
+            "compound": -0.66
+          },
           {
             "title": "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view?",
             "source": "Business Standard",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-01T07:30:41Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Jon Stewart Critiques Jensen Huang and His Fellow ‘Lunatic’ Billionaire Tech CEOs",
-            "source": "Rolling Stone",
-            "publishedAt": "2026-12-01T07:29:15Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-01T07:28:06Z",
-            "sentiment": "Positive",
-            "compound": 0.527
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.79,
-  "trade_probability": 48.07,
+  "confirmation_score": 46.64,
+  "trade_probability": 47.98,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
