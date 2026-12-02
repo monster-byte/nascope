@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:31:15.679595+00:00",
+  "generated_at": "2026-12-02T10:45:58.377068+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.49,
+      "score": 42.85,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.78,
-        "change_5d_pct": 0.938
+        "current_dxy": 104.74,
+        "change_5d_pct": 0.894
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.46,
+      "score": 49.84,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.009,
+        "avg_compound": -0.003,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "The CEO running Ben & Jerry’s while its cofounder campaigns against the owner",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T10:40:51Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+            "source": "Cointelegraph",
+            "publishedAt": "2026-12-01T10:40:06Z",
+            "sentiment": "Negative",
+            "compound": -0.751
+          },
+          {
+            "title": "Even with aid, community college now costs $16K a year. A $15M MacKenzie Scott gift is changing the math for one school’s students",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T10:34:41Z",
+            "sentiment": "Positive",
+            "compound": 0.44
+          },
           {
             "title": "Dabur names ex-Reckitt executive Sachin Budhraja to lead international business",
             "source": "Livemint",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T10:21:12Z",
             "sentiment": "Neutral",
             "compound": -0.064
-          },
-          {
-            "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T10:20:37Z",
-            "sentiment": "Negative",
-            "compound": -0.68
-          },
-          {
-            "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T10:20:25Z",
-            "sentiment": "Neutral",
-            "compound": -0.064
-          },
-          {
-            "title": "Stronger-than-expected growth momentum points to a front-loaded 50bps rate hike",
-            "source": "Livemint",
-            "publishedAt": "2026-12-01T10:19:52Z",
-            "sentiment": "Positive",
-            "compound": 0.382
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 32.88,
-  "trade_probability": 39.73,
+  "confirmation_score": 32.86,
+  "trade_probability": 39.72,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
