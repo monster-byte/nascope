@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:31:13.398939+00:00",
+  "generated_at": "2026-12-02T06:45:54.106898+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.08,
+      "score": 43.13,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.71,
-        "change_5d_pct": 0.865
+        "current_dxy": 104.7,
+        "change_5d_pct": 0.859
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.71,
+      "score": 49.7,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.034,
+        "avg_compound": -0.006,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Manufacturing PMI rises to 9-mth high as output grows, cost pressures ease",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-01T06:43:51Z",
+            "sentiment": "Neutral",
+            "compound": 0.052
+          },
+          {
+            "title": "ZEC Crypto Holders Back 20-Second Blocks at 98.5%, but Miner Ballots Say No",
+            "source": "Dcforecasts.com",
+            "publishedAt": "2026-12-01T06:42:47Z",
+            "sentiment": "Negative",
+            "compound": -0.502
+          },
+          {
+            "title": "As SpaceX and Tesla merger nears, deal faces not only 'China-Europe problem'; but also Elon Musk's very own Texas, as after 20 years for the first time...",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-01T06:41:50Z",
+            "sentiment": "Neutral",
+            "compound": 0.16
+          },
           {
             "title": "Property slump's butterfly effect will be felt across the economy",
             "source": "ABC News (AU)",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-01T06:18:47Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Nomura pegs India 2027 GDP growth at 6.8%; warns of inflation risk",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-01T06:16:11Z",
-            "sentiment": "Neutral",
-            "compound": 0.026
-          },
-          {
-            "title": "AM Best Maintains Stable Outlook for US Commercial Lines Despite Concerns",
-            "source": "Insurance Journal",
-            "publishedAt": "2026-12-01T06:13:09Z",
-            "sentiment": "Positive",
-            "compound": 0.751
-          },
-          {
-            "title": "Trump Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
-            "source": "newsBTC",
-            "publishedAt": "2026-12-01T06:10:49Z",
-            "sentiment": "Negative",
-            "compound": -0.612
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.54,
-  "trade_probability": 47.92,
+  "confirmation_score": 46.37,
+  "trade_probability": 47.82,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
