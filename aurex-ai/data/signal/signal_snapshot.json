@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:31:14.900923+00:00",
+  "generated_at": "2026-12-02T08:46:01.245920+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.2245,
+          "change_pct": -2.2286,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.89,
+      "score": 43.13,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.73,
-        "change_5d_pct": 0.888
+        "current_dxy": 104.7,
+        "change_5d_pct": 0.859
       }
     },
     "macro": {
@@ -84,13 +84,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.21,
+      "score": 50.8,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.004,
+        "avg_compound": 0.016,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "2027 Payroll Calendar: Bank Holidays and Pay Dates",
+            "source": "Leadchangegroup.com",
+            "publishedAt": "2026-12-01T08:38:42Z",
+            "sentiment": "Positive",
+            "compound": 0.296
+          },
           {
             "title": "AI helped crack a 167 year-old math hypothesis—but it's unlikely to conquer economic forecasting. Here's why",
             "source": "Livemint",
@@ -125,13 +132,6 @@
             "publishedAt": "2026-12-01T08:05:36Z",
             "sentiment": "Neutral",
             "compound": 0.103
-          },
-          {
-            "title": "The S&P 500 Just Flashed a Rare Signal for the 7th Time This Century. Could the Worst Be Behind Us?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T08:05:08Z",
-            "sentiment": "Negative",
-            "compound": -0.625
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.39,
-  "trade_probability": 47.83,
+  "confirmation_score": 46.47,
+  "trade_probability": 47.88,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
