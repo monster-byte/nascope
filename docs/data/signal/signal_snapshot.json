@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:16:00.080725+00:00",
+  "generated_at": "2026-12-02T19:31:17.343090+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.0539,
+          "change_pct": -0.0525,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.248,
+          "change_pct": -0.0736,
           "up": false
         },
         "NVDA": {
-          "change_pct": -1.8001,
+          "change_pct": -2.0372,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.1795,
+          "change_pct": -0.273,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27458.68,
-        "sma50": 28833.57,
-        "sma200": 28138.23
+        "last_price": 27441.01,
+        "sma50": 28833.22,
+        "sma200": 28138.15
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.97,
+      "score": 42.09,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.85,
-        "change_5d_pct": 1.004
+        "current_dxy": 104.84,
+        "change_5d_pct": 0.988
       }
     },
     "macro": {
@@ -84,13 +84,41 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.57,
+      "score": 49.16,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.029,
+        "avg_compound": -0.017,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T19:29:18Z",
+            "sentiment": "Negative",
+            "compound": -0.758
+          },
+          {
+            "title": "Disney shares are nearing a once-improbable milestone",
+            "source": "CNBC",
+            "publishedAt": "2026-12-01T19:27:27Z",
+            "sentiment": "Positive",
+            "compound": 0.296
+          },
+          {
+            "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+            "source": "Cointelegraph",
+            "publishedAt": "2026-12-01T19:26:48Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "MassDOT Removed A Lane From A State Highway, and Traffic Evaporated — Along With Crashes",
+            "source": "Streetsblog.org",
+            "publishedAt": "2026-12-01T19:20:48Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Dangote becomes world’s 27th richest after refinery IPO",
             "source": "The Punch",
@@ -104,34 +132,6 @@
             "publishedAt": "2026-12-01T19:06:50Z",
             "sentiment": "Negative",
             "compound": -0.527
-          },
-          {
-            "title": "Shares rise as AI fears abate",
-            "source": "The Irish Times",
-            "publishedAt": "2026-12-01T19:05:27Z",
-            "sentiment": "Neutral",
-            "compound": -0.153
-          },
-          {
-            "title": "Chipotle CEO says your chicken burrito still costs less than $10, and raising prices to match inflation is ‘the wrong approach’",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T19:04:19Z",
-            "sentiment": "Negative",
-            "compound": -0.477
-          },
-          {
-            "title": "Looks like inflation is hitting Google Play Points, too",
-            "source": "9to5google.com",
-            "publishedAt": "2026-12-01T19:01:13Z",
-            "sentiment": "Positive",
-            "compound": 0.599
-          },
-          {
-            "title": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T18:55:05Z",
-            "sentiment": "Neutral",
-            "compound": -0.079
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 31.86,
-  "trade_probability": 39.12,
+  "confirmation_score": 31.92,
+  "trade_probability": 39.15,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
