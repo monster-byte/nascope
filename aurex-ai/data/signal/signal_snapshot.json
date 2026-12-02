@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:01:34.355859+00:00",
+  "generated_at": "2026-12-02T16:15:57.927269+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2939,
+          "change_pct": -0.088,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.6285,
+          "change_pct": -0.6852,
           "up": false
         },
         "NVDA": {
-          "change_pct": -3.1132,
+          "change_pct": -2.4472,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.2959,
+          "change_pct": 0.464,
           "up": true
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27337.21,
-        "sma50": 28831.14,
-        "sma200": 28137.63
+        "last_price": 27386.26,
+        "sma50": 28832.12,
+        "sma200": 28137.87
       }
     },
     "vxn": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.87,
+      "score": 42.58,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.74,
-        "change_5d_pct": 0.891
+        "current_dxy": 104.77,
+        "change_5d_pct": 0.928
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.0,
+      "score": 52.4,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.04,
+        "avg_compound": 0.048,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:15:50Z",
+            "sentiment": "Positive",
+            "compound": 0.511
+          },
+          {
+            "title": "MS NOW Host Accuses Dem Lawmaker Of Saying 'Exact Same Thing Trump Says'",
+            "source": "HuffPost",
+            "publishedAt": "2026-12-01T16:07:54Z",
+            "sentiment": "Negative",
+            "compound": -0.34
+          },
+          {
+            "title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:05:14Z",
+            "sentiment": "Positive",
+            "compound": 0.318
+          },
+          {
+            "title": "Webull Stock Rises Tuesday: What's Happening?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:04:16Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+            "source": "CNBC",
+            "publishedAt": "2026-12-01T16:04:12Z",
+            "sentiment": "Positive",
+            "compound": 0.511
+          },
           {
             "title": "What Trump Knows About Gold & Why It Matters Now",
             "source": "Thegatewaypundit.com",
             "publishedAt": "2026-12-01T16:00:30Z",
             "sentiment": "Neutral",
             "compound": 0.026
-          },
-          {
-            "title": "Why is pop culture dying?",
-            "source": "Worksinprogress.co",
-            "publishedAt": "2026-12-01T16:00:01Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Election eruptions and political volatility – Editorial",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-01T16:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Election 2026: Nicola Willis on tax cut regrets, leadership and whether she talked to Bishop about Luxon coup",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-01T16:00:00Z",
-            "sentiment": "Negative",
-            "compound": -0.557
-          },
-          {
-            "title": "Insurance premiums rise twice as fast as wages in five years",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-01T16:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "How the New Zealand dream could cost close to $5m over a lifetime – Greg Smith",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-01T16:00:00Z",
-            "sentiment": "Positive",
-            "compound": 0.25
           }
         ]
       }
@@ -145,7 +145,7 @@
       }
     }
   },
-  "confirmation_score": 39.18,
+  "confirmation_score": 39.19,
   "trade_probability": 43.51,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
