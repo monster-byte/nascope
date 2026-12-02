@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:01:23.659238+00:00",
+  "generated_at": "2026-12-02T12:16:00.753229+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -21,7 +21,7 @@
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.1314,
+          "change_pct": -0.1272,
           "up": false
         },
         "NVDA": {
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.13,
+      "score": 43.18,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.7,
-        "change_5d_pct": 0.858
+        "current_dxy": 104.69,
+        "change_5d_pct": 0.853
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.33,
+      "score": 51.03,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.027,
+        "avg_compound": 0.021,
         "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "How herd behaviour and market narratives influence stock prices",
+            "source": "Livemint",
+            "publishedAt": "2026-12-01T12:14:33Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T12:14:03Z",
+            "sentiment": "Negative",
+            "compound": -0.402
+          },
+          {
+            "title": "Anthropic, OpenAI Propose Guardrails To Preserve Human Control Over AI",
+            "source": "Inc42 Media",
+            "publishedAt": "2026-12-01T12:14:01Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
+            "source": "Adweek",
+            "publishedAt": "2026-12-01T12:07:19Z",
+            "sentiment": "Neutral",
+            "compound": -0.052
+          },
+          {
+            "title": "Euro zone inflation eases but December rate hike still likely",
+            "source": "The Irish Times",
+            "publishedAt": "2026-12-01T12:03:55Z",
+            "sentiment": "Neutral",
+            "compound": 0.166
+          },
           {
             "title": "Giving Tuesday should start with your own people",
             "source": "Fortune",
             "publishedAt": "2026-12-01T12:00:00Z",
             "sentiment": "Positive",
             "compound": 0.34
-          },
-          {
-            "title": "The Sky-High Cost of Meat: Inside the Corrupt Family That Controls the U.S. Beef Industry",
-            "source": "esquire.com",
-            "publishedAt": "2026-12-01T12:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "How the Law Broke America",
-            "source": "The Atlantic",
-            "publishedAt": "2026-12-01T12:00:00Z",
-            "sentiment": "Negative",
-            "compound": -0.421
-          },
-          {
-            "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-            "source": "Decrypt",
-            "publishedAt": "2026-12-01T11:50:50Z",
-            "sentiment": "Positive",
-            "compound": 0.361
-          },
-          {
-            "title": "Tata Sons’ Board Rejects Noel Tata’s Plan to Keep Company Private, Backs Plan for Listing",
-            "source": "Thewire.in",
-            "publishedAt": "2026-12-01T11:50:24Z",
-            "sentiment": "Negative",
-            "compound": -0.527
-          },
-          {
-            "title": "Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T11:36:36Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 33.02,
-  "trade_probability": 39.81,
+  "confirmation_score": 32.99,
+  "trade_probability": 39.79,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
