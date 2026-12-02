@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:46:04.348259+00:00",
+  "generated_at": "2026-12-02T17:01:37.326075+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.2726,
+          "change_pct": -0.23,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.9585,
+          "change_pct": -0.8282,
           "up": false
         },
         "NVDA": {
-          "change_pct": -2.87,
+          "change_pct": -2.9693,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.2215,
+          "change_pct": 0.4239,
           "up": true
         }
       }
@@ -40,7 +40,7 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27351.37,
+        "last_price": 27351.33,
         "sma50": 28831.42,
         "sma200": 28137.7
       }
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 23.9,
+      "score": 22.59,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.064,
-        "change_5d_pct": 3.263
+        "current_yield_pct": 5.072,
+        "change_5d_pct": 3.426
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 42.4,
+      "score": 41.94,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.8,
-        "change_5d_pct": 0.95
+        "current_dxy": 104.86,
+        "change_5d_pct": 1.008
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.62,
+      "score": 54.05,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.072,
-        "articles_analyzed": 25,
+        "avg_compound": 0.081,
+        "articles_analyzed": 24,
         "top_headlines": [
+          {
+            "title": "Why 2026 has been a brutal year for private-equity stocks",
+            "source": "Business Insider",
+            "publishedAt": "2026-12-01T17:01:15Z",
+            "sentiment": "Negative",
+            "compound": -0.625
+          },
+          {
+            "title": "Inside Economics: Why the RBNZ will hike rates next week, plus confidence on a roll",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-01T17:00:00Z",
+            "sentiment": "Positive",
+            "compound": 0.511
+          },
+          {
+            "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
+            "source": "Fortune",
+            "publishedAt": "2026-12-01T16:59:30Z",
+            "sentiment": "Negative",
+            "compound": -0.421
+          },
+          {
+            "title": "Unite threatens industrial action at Gas Networks Ireland",
+            "source": "RTE",
+            "publishedAt": "2026-12-01T16:57:15Z",
+            "sentiment": "Negative",
+            "compound": -0.382
+          },
+          {
+            "title": "Why Is TeraWulf Stock Surging on Tuesday?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-01T16:51:29Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "New SVB Report Says Finance Risks Can’t Be Handled at Meetings Speed",
             "source": "pymnts.com",
             "publishedAt": "2026-12-01T16:43:56Z",
             "sentiment": "Negative",
             "compound": -0.273
-          },
-          {
-            "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:36:51Z",
-            "sentiment": "Positive",
-            "compound": 0.202
-          },
-          {
-            "title": "Rising coffee bean prices pushes Insomnia's profits down",
-            "source": "RTE",
-            "publishedAt": "2026-12-01T16:36:17Z",
-            "sentiment": "Positive",
-            "compound": 0.44
-          },
-          {
-            "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
-            "source": "Livemint",
-            "publishedAt": "2026-12-01T16:31:03Z",
-            "sentiment": "Positive",
-            "compound": 0.649
-          },
-          {
-            "title": "Gas Stations Put a Price on Pay by Bank",
-            "source": "pymnts.com",
-            "publishedAt": "2026-12-01T16:28:30Z",
-            "sentiment": "Neutral",
-            "compound": -0.103
-          },
-          {
-            "title": "Market Framework Launches Live Tool Showing Whether Profitable Prop Traders Are Long or Short Nasdaq Futures",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-01T16:22:25Z",
-            "sentiment": "Positive",
-            "compound": 0.44
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 39.37,
-  "trade_probability": 43.62,
+  "confirmation_score": 39.19,
+  "trade_probability": 43.51,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
