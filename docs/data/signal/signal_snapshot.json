@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:01:28.885149+00:00",
+  "generated_at": "2026-12-03T07:15:54.429026+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 39.6,
+      "score": 39.79,
       "status": "red",
       "details": {
-        "current_dxy": 105.02,
-        "change_5d_pct": 1.3
+        "current_dxy": 104.99,
+        "change_5d_pct": 1.276
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 53.98,
+      "score": 53.24,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.08,
+        "avg_compound": 0.065,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Europe set to open mixed with data, NATO in focus",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-02T07:13:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Congress reacts with bipartisan fury over Jensen Huang's closed-door testimony on the Hill",
+            "source": "Business Insider",
+            "publishedAt": "2026-12-02T07:10:10Z",
+            "sentiment": "Negative",
+            "compound": -0.572
+          },
+          {
+            "title": "‘One of the best men I’ve ever met’ – LeBron James reacts to Warren Buffett’s passing",
+            "source": "HITC - Football, Gaming, Movies, TV, Music",
+            "publishedAt": "2026-12-02T07:04:36Z",
+            "sentiment": "Positive",
+            "compound": 0.637
+          },
           {
             "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
             "source": "Biztoc.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-02T06:58:07Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "From childhood investor to billionaire: 10 things to know about Warren Buffett",
-            "source": "The Punch",
-            "publishedAt": "2026-12-02T06:50:45Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "8th Pay Commission dictionary: From fitment factor to arrears, 15 key terms explained in simple language",
-            "source": "Livemint",
-            "publishedAt": "2026-12-02T06:45:38Z",
-            "sentiment": "Neutral",
-            "compound": -0.103
-          },
-          {
-            "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-02T06:44:56Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.63,
-  "trade_probability": 47.38,
+  "confirmation_score": 45.58,
+  "trade_probability": 47.35,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
