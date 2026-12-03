@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:16:03.628024+00:00",
+  "generated_at": "2026-12-03T09:03:02.315713+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,23 +13,23 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 75.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.3209,
+          "change_pct": -0.005,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.206,
+          "change_pct": 0.7034,
           "up": true
         },
         "NVDA": {
-          "change_pct": -2.7354,
-          "up": false
+          "change_pct": 0.9374,
+          "up": true
         },
         "AMZN": {
-          "change_pct": 0.2597,
+          "change_pct": 0.4054,
           "up": true
         }
       }
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 39.09,
+      "score": 39.74,
       "status": "red",
       "details": {
-        "current_dxy": 105.08,
-        "change_5d_pct": 1.364
+        "current_dxy": 105.0,
+        "change_5d_pct": 1.282
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.02,
+      "score": 46.76,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.0,
+        "avg_compound": -0.065,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-12-02T08:10:37Z",
+            "title": "tradingmcp added to PyPI",
+            "source": "Pypi.org",
+            "publishedAt": "2026-12-02T08:46:42Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Vogue boss says a good handshake still matters for landing a job in her team—she’s judging ‘the eye contact they meet and their body language’",
-            "source": "Fortune",
-            "publishedAt": "2026-12-02T08:02:00Z",
-            "sentiment": "Positive",
-            "compound": 0.459
+            "title": "Fed rate decision and lending protocol delay could trigger XRP’s next big move",
+            "source": "Coinjournal.net",
+            "publishedAt": "2026-12-02T08:43:53Z",
+            "sentiment": "Negative",
+            "compound": -0.318
           },
           {
-            "title": "How the nuts and bolts of the AI boom helped put corporate Japan back on top",
-            "source": "Fortune",
-            "publishedAt": "2026-12-02T08:00:00Z",
-            "sentiment": "Neutral",
-            "compound": -0.128
-          },
-          {
-            "title": "Swiss inflation down from 1.5% to 1.4% in November",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-02T07:58:56Z",
+            "title": "Jharkhand HC orders Rs 40 lakh alimony for wife and son, questions husband’s Rs 4,000 income claim while he pays Rs 36,130 in vehicle EMIs a month",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-02T08:41:20Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Zara owner Inditex reports strong start to fourth quarter",
-            "source": "RTE",
-            "publishedAt": "2026-12-02T07:49:08Z",
-            "sentiment": "Positive",
-            "compound": 0.511
+            "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+            "source": "Europa.eu",
+            "publishedAt": "2026-12-02T08:40:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.026
           },
           {
-            "title": "Nasdaq Surges Over 300 Points Amid AI Strength: Investor Sentiment Improves, But Greed Index Remains In…",
+            "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates",
+            "source": "Livemint",
+            "publishedAt": "2026-12-02T08:34:53Z",
+            "sentiment": "Negative",
+            "compound": -0.402
+          },
+          {
+            "title": "Europe opens mostly higher as more data pours in",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-02T07:43:57Z",
+            "publishedAt": "2026-12-02T08:29:16Z",
             "sentiment": "Neutral",
-            "compound": -0.141
+            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.23,
-  "trade_probability": 47.14,
+  "confirmation_score": 51.75,
+  "trade_probability": 51.05,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
