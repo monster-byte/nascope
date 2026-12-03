@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:16:01.658373+00:00",
+  "generated_at": "2026-12-03T01:31:14.153360+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.58,
+      "score": 41.45,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.9,
-        "change_5d_pct": 1.052
+        "current_dxy": 104.92,
+        "change_5d_pct": 1.068
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.14,
+      "score": 50.62,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.023,
+        "avg_compound": 0.012,
         "articles_analyzed": 23,
         "top_headlines": [
+          {
+            "title": "Federal Reserve Unlocks FedNow for Instant Cross-Border Payments",
+            "source": "pymnts.com",
+            "publishedAt": "2026-12-02T01:26:58Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Global Market Today: Asian equities advance on AI rally, yen weakens",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-02T01:20:59Z",
+            "sentiment": "Negative",
+            "compound": -0.318
+          },
           {
             "title": "Doctors’ OPD consultation fees revised, new rates effective from Dec 16",
             "source": "Khabarhub.com",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-02T01:02:50Z",
             "sentiment": "Negative",
             "compound": -0.273
-          },
-          {
-            "title": "31-Years-Owned, 33k-Mile 1986 Porsche 911 Turbo Coupe",
-            "source": "Bringatrailer.com",
-            "publishedAt": "2026-12-02T01:00:12Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Shashi Tharoor calls Delimitation Bill a 'defeat for parliamentary democracy', accuses BJP of seeking free hand to govern",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-02T01:00:05Z",
-            "sentiment": "Positive",
-            "compound": 0.273
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.56,
-  "trade_probability": 47.34,
+  "confirmation_score": 45.5,
+  "trade_probability": 47.3,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
