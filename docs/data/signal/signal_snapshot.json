@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:01:27.340175+00:00",
+  "generated_at": "2026-12-03T08:16:03.628024+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 39.51,
+      "score": 39.09,
       "status": "red",
       "details": {
-        "current_dxy": 105.03,
-        "change_5d_pct": 1.311
+        "current_dxy": 105.08,
+        "change_5d_pct": 1.364
       }
     },
     "macro": {
@@ -84,13 +84,27 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.09,
+      "score": 50.02,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.002,
+        "avg_compound": 0.0,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+            "source": "Al Jazeera English",
+            "publishedAt": "2026-12-02T08:10:37Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Vogue boss says a good handshake still matters for landing a job in her team—she’s judging ‘the eye contact they meet and their body language’",
+            "source": "Fortune",
+            "publishedAt": "2026-12-02T08:02:00Z",
+            "sentiment": "Positive",
+            "compound": 0.459
+          },
           {
             "title": "How the nuts and bolts of the AI boom helped put corporate Japan back on top",
             "source": "Fortune",
@@ -118,20 +132,6 @@
             "publishedAt": "2026-12-02T07:43:57Z",
             "sentiment": "Neutral",
             "compound": -0.141
-          },
-          {
-            "title": "Warren Buffett’s death has Chinese investors asking some tough questions about their own stock market",
-            "source": "Business Insider",
-            "publishedAt": "2026-12-02T07:43:37Z",
-            "sentiment": "Negative",
-            "compound": -0.66
-          },
-          {
-            "title": "美股變「全天候」！23小時交易制12月上路一次看",
-            "source": "Yahoo Entertainment",
-            "publishedAt": "2026-12-02T07:40:40Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.28,
-  "trade_probability": 47.17,
+  "confirmation_score": 45.23,
+  "trade_probability": 47.14,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
