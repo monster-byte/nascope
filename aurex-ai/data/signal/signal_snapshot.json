@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:15:59.086969+00:00",
+  "generated_at": "2026-12-03T03:31:16.655270+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 41.22,
+      "score": 40.65,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.95,
-        "change_5d_pct": 1.097
+        "current_dxy": 105.02,
+        "change_5d_pct": 1.168
       }
     },
     "macro": {
@@ -84,13 +84,20 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 58.57,
+      "score": 57.05,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.171,
+        "avg_compound": 0.141,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "Warren Buffett: The Oracle of Omaha's Enduring Investment Philosophy and Legacy in Global Finance",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-02T03:21:36Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
           {
             "title": "Warren Buffett's foresight, big wins and rare flops built his legacy",
             "source": "Business Standard",
@@ -125,13 +132,6 @@
             "publishedAt": "2026-12-02T02:59:07Z",
             "sentiment": "Positive",
             "compound": 0.402
-          },
-          {
-            "title": "Federal Reserve Unlocks FedNow for Instant Cross-Border Payments",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-02T02:56:26Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 46.19,
-  "trade_probability": 47.71,
+  "confirmation_score": 46.0,
+  "trade_probability": 47.6,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
