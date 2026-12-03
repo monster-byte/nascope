@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:01:27.566768+00:00",
+  "generated_at": "2026-12-03T04:15:57.991709+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 40.59,
+      "score": 40.61,
       "status": "yellow",
       "details": {
         "current_dxy": 105.03,
-        "change_5d_pct": 1.176
+        "change_5d_pct": 1.173
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 54.67,
+      "score": 55.01,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.093,
+        "avg_compound": 0.1,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "China-North Korea trade tops $2.5 billion as border bridge traffic gathers pace",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-02T04:10:10Z",
+            "sentiment": "Positive",
+            "compound": 0.511
+          },
+          {
+            "title": "Advia Credit Union Cuts Call Abandonment by 74% and Frees Up Agents for High-Value Member Interactions with Five9",
+            "source": "Customer Think",
+            "publishedAt": "2026-12-02T04:09:47Z",
+            "sentiment": "Negative",
+            "compound": -0.202
+          },
+          {
+            "title": "Double blow coming for Nifty bulls? Why RBI rate call and Fed signals put December rally at risk",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-02T04:04:42Z",
+            "sentiment": "Neutral",
+            "compound": 0.153
+          },
           {
             "title": "Was COVID a USAID-Funded Disaster?",
             "source": "Lewrockwell.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-02T03:59:50Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "count-ts-window-selector added to PyPI",
-            "source": "Pypi.org",
-            "publishedAt": "2026-12-02T03:58:30Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Indonesia moves to curb food inflation through regional cooperation",
-            "source": "Antaranews.com",
-            "publishedAt": "2026-12-02T03:52:11Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Gold or silver? Tata MF suggests 70:30 split for precious metals allocation",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-02T03:51:27Z",
-            "sentiment": "Positive",
-            "compound": 0.572
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.79,
-  "trade_probability": 47.47,
+  "confirmation_score": 45.82,
+  "trade_probability": 47.49,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
