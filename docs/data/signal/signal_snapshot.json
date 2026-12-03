@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:45:57.486423+00:00",
+  "generated_at": "2026-12-03T08:01:27.340175+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -64,11 +64,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 39.96,
+      "score": 39.51,
       "status": "red",
       "details": {
-        "current_dxy": 104.97,
-        "change_5d_pct": 1.255
+        "current_dxy": 105.03,
+        "change_5d_pct": 1.311
       }
     },
     "macro": {
@@ -84,13 +84,34 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.43,
+      "score": 50.09,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.011,
+        "avg_compound": 0.002,
         "articles_analyzed": 25,
         "top_headlines": [
+          {
+            "title": "How the nuts and bolts of the AI boom helped put corporate Japan back on top",
+            "source": "Fortune",
+            "publishedAt": "2026-12-02T08:00:00Z",
+            "sentiment": "Neutral",
+            "compound": -0.128
+          },
+          {
+            "title": "Swiss inflation down from 1.5% to 1.4% in November",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-02T07:58:56Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Zara owner Inditex reports strong start to fourth quarter",
+            "source": "RTE",
+            "publishedAt": "2026-12-02T07:49:08Z",
+            "sentiment": "Positive",
+            "compound": 0.511
+          },
           {
             "title": "Nasdaq Surges Over 300 Points Amid AI Strength: Investor Sentiment Improves, But Greed Index Remains In…",
             "source": "Biztoc.com",
@@ -111,27 +132,6 @@
             "publishedAt": "2026-12-02T07:40:40Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Air NZ: No profit until at least 2028, despite progress, analysts predict",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-02T07:32:41Z",
-            "sentiment": "Negative",
-            "compound": -0.577
-          },
-          {
-            "title": "Warren Buffett ate McDonald's almost every morning but his order had a surprising rule which depended on the stock market",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-02T07:32:35Z",
-            "sentiment": "Positive",
-            "compound": 0.392
-          },
-          {
-            "title": "Prada parent company renames itself '1913 Group' after Versace acquisition",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-02T07:32:15Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 45.26,
-  "trade_probability": 47.16,
+  "confirmation_score": 45.28,
+  "trade_probability": 47.17,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
