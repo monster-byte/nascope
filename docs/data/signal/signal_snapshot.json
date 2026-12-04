@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:48:35.923008+00:00",
+  "generated_at": "2026-12-04T23:01:25.198296+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,23 +13,23 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
+      "score": 0.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": 0.2513,
-          "up": true
+          "change_pct": -0.1502,
+          "up": false
         },
         "MSFT": {
-          "change_pct": -3.3246,
+          "change_pct": -3.6671,
           "up": false
         },
         "NVDA": {
-          "change_pct": -8.5945,
+          "change_pct": -7.4731,
           "up": false
         },
         "AMZN": {
-          "change_pct": -2.236,
+          "change_pct": -1.66,
           "up": false
         }
       }
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26905.06,
-        "sma50": 28703.09,
-        "sma200": 28161.88
+        "last_price": 26895.39,
+        "sma50": 28702.89,
+        "sma200": 28161.83
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 39.63,
+      "score": 36.06,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.0,
-        "change_5d_pct": 1.297
+        "current_yield_pct": 5.022,
+        "change_5d_pct": 1.742
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.48,
+      "score": 42.81,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.86,
-        "change_5d_pct": 0.815
+        "current_dxy": 104.94,
+        "change_5d_pct": 0.899
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 43.19,
+      "score": 54.83,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.136,
+        "avg_compound": 0.097,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "'Big Short' Investor Sees a Market Correction Coming in 2027, Says Nvidia's Financing Worries Him More Than Data Center Bans",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-03T15:45:15Z",
-            "sentiment": "Negative",
-            "compound": -0.421
-          },
-          {
-            "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-03T15:41:46Z",
-            "sentiment": "Negative",
-            "compound": -0.34
-          },
-          {
-            "title": "A Wall Street bull says the collapse in the stock market’s fear gauge points to a major rally ahead",
-            "source": "Business Insider",
-            "publishedAt": "2026-12-03T15:40:53Z",
-            "sentiment": "Negative",
-            "compound": -0.751
-          },
-          {
-            "title": "Trump wants US government to buy a stake in Nvidia after he personally stepped in to save CEO Jensen Huang",
-            "source": "Dailymail.com",
-            "publishedAt": "2026-12-03T15:34:03Z",
+            "title": "Sen. Rick Scott On Putin: “The Best Day Will Be The Day He Dies And He Stops All This.”",
+            "source": "Fox News",
+            "publishedAt": "2026-12-03T23:00:28Z",
             "sentiment": "Positive",
-            "compound": 0.494
+            "compound": 0.557
           },
           {
-            "title": "Nvidia CEO acknowledges chip smuggling in public grilling at US Senate",
-            "source": "CNA",
-            "publishedAt": "2026-12-03T15:34:00Z",
+            "title": "The real reasons AI companies are claiming they are going to kill us all",
+            "source": "New York Post",
+            "publishedAt": "2026-12-03T22:57:58Z",
             "sentiment": "Negative",
-            "compound": -0.477
+            "compound": -0.691
           },
           {
-            "title": "Amazon Stock Falls Despite Wall Street Cheering Trainium Chips and Ergo AI Model After re:Invent Push",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-03T15:33:33Z",
+            "title": "Is the CSL share price good value after its 8% drop?",
+            "source": "Motley Fool Australia",
+            "publishedAt": "2026-12-03T22:53:37Z",
+            "sentiment": "Positive",
+            "compound": 0.66
+          },
+          {
+            "title": "The 3.6% Social Security COLA Adds $75 a Month to the Average Check. It’s That Big Only Because Inflation Is",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-03T22:45:10Z",
+            "sentiment": "Positive",
+            "compound": 0.34
+          },
+          {
+            "title": "Even Trump is getting nervous about Jensen Huang",
+            "source": "Vox",
+            "publishedAt": "2026-12-03T22:42:06Z",
             "sentiment": "Negative",
-            "compound": -0.251
+            "compound": -0.273
+          },
+          {
+            "title": "It’s Okay! Jensen Huang Says He Learned a Lot.",
+            "source": "The Atlantic",
+            "publishedAt": "2026-12-03T22:37:00Z",
+            "sentiment": "Positive",
+            "compound": 0.294
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 40.65,
-  "trade_probability": 44.39,
+  "confirmation_score": 34.41,
+  "trade_probability": 40.65,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
