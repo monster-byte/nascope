@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:03:02.315713+00:00",
+  "generated_at": "2026-12-04T06:58:16.517863+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 75.0,
-      "status": "green",
+      "score": 25.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.005,
+          "change_pct": -1.0824,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.7034,
-          "up": true
+          "change_pct": -1.0779,
+          "up": false
         },
         "NVDA": {
-          "change_pct": 0.9374,
+          "change_pct": 0.3792,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.4054,
-          "up": true
+          "change_pct": -0.7252,
+          "up": false
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27367.56,
-        "sma50": 28831.75,
-        "sma200": 28137.78
+        "last_price": 27610.99,
+        "sma50": 28774.56,
+        "sma200": 28151.34
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 21.94,
+      "score": 12.38,
       "status": "red",
       "details": {
         "current_yield_pct": 5.076,
-        "change_5d_pct": 3.507
+        "change_5d_pct": 4.703
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 39.74,
-      "status": "red",
+      "score": 41.47,
+      "status": "yellow",
       "details": {
-        "current_dxy": 105.0,
-        "change_5d_pct": 1.282
+        "current_dxy": 105.12,
+        "change_5d_pct": 1.066
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.76,
+      "score": 53.84,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.065,
+        "avg_compound": 0.077,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "tradingmcp added to PyPI",
-            "source": "Pypi.org",
-            "publishedAt": "2026-12-02T08:46:42Z",
+            "title": "Lenders seek RBI relief as gold price slump strains borrowers",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-03T06:53:23Z",
+            "sentiment": "Positive",
+            "compound": 0.226
+          },
+          {
+            "title": "Repo Market Rates Topped the Fed’s 4% Ceiling for the First Time in 11 Months",
+            "source": "Dcforecasts.com",
+            "publishedAt": "2026-12-03T06:46:04Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Fed rate decision and lending protocol delay could trigger XRP’s next big move",
-            "source": "Coinjournal.net",
-            "publishedAt": "2026-12-02T08:43:53Z",
-            "sentiment": "Negative",
-            "compound": -0.318
+            "title": "Taiwan motorcycle sales cool in November as Gogoro gains ground",
+            "source": "Digitimes",
+            "publishedAt": "2026-12-03T06:43:55Z",
+            "sentiment": "Positive",
+            "compound": 0.572
           },
           {
-            "title": "Jharkhand HC orders Rs 40 lakh alimony for wife and son, questions husband’s Rs 4,000 income claim while he pays Rs 36,130 in vehicle EMIs a month",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-02T08:41:20Z",
+            "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
+            "source": "The Conversation Africa",
+            "publishedAt": "2026-12-03T06:39:33Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-            "source": "Europa.eu",
-            "publishedAt": "2026-12-02T08:40:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.026
-          },
-          {
-            "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates",
-            "source": "Livemint",
-            "publishedAt": "2026-12-02T08:34:53Z",
-            "sentiment": "Negative",
-            "compound": -0.402
-          },
-          {
-            "title": "Europe opens mostly higher as more data pours in",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-02T08:29:16Z",
+            "title": "Thermax soars 11% in subdued market; what's driving stock price?",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-03T06:34:56Z",
             "sentiment": "Neutral",
             "compound": 0.0
+          },
+          {
+            "title": "Asian stocks mixed as Nvidia inquiry widens; Japan's Nikkei gains 1.6%",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-03T06:34:05Z",
+            "sentiment": "Positive",
+            "compound": 0.34
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 51.75,
-  "trade_probability": 51.05,
+  "confirmation_score": 37.75,
+  "trade_probability": 42.65,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
