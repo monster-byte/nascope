@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:50:10.035531+00:00",
+  "generated_at": "2026-12-07T20:34:51.206224+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
-      "status": "red",
+      "score": 75.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.1502,
-          "up": false
+          "change_pct": 0.7903,
+          "up": true
         },
         "MSFT": {
-          "change_pct": -3.6671,
-          "up": false
+          "change_pct": 1.6353,
+          "up": true
         },
         "NVDA": {
-          "change_pct": -7.4731,
+          "change_pct": -3.0604,
           "up": false
         },
         "AMZN": {
-          "change_pct": -1.66,
-          "up": false
+          "change_pct": 0.738,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26895.39,
-        "sma50": 28702.89,
-        "sma200": 28161.83
+        "last_price": 26396.94,
+        "sma50": 28618.67,
+        "sma200": 28168.75
       }
     },
     "vxn": {
@@ -55,20 +55,20 @@
     },
     "us10y": {
       "factor": "us10y",
-      "score": 36.06,
+      "score": 36.84,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.022,
-        "change_5d_pct": 1.742
+        "current_yield_pct": 5.004,
+        "change_5d_pct": 1.645
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.72,
+      "score": 48.13,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.95,
-        "change_5d_pct": 0.535
+        "current_dxy": 104.63,
+        "change_5d_pct": 0.234
       }
     },
     "macro": {
@@ -84,54 +84,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 48.88,
+      "score": 48.66,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.022,
+        "avg_compound": -0.027,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Seven IPOs to hit primary market next week to raise ₹6,000 crore",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-06T06:21:29Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Less sex, fewer children: How technology is changing our sexuality",
-            "source": "DW (English)",
-            "publishedAt": "2026-12-06T06:19:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Chris Minns grilled over his brutal Anthony Albanese roast suggesting PM spend NSW election campaign 'overseas'",
-            "source": "Dailymail.com",
-            "publishedAt": "2026-12-06T06:07:03Z",
-            "sentiment": "Negative",
-            "compound": -0.625
-          },
-          {
-            "title": "Wall Street prepares to pull an all-nighter on stock trading",
+            "title": "Live Blog: Retail, restaurant, tech, and stock market news (Dec. 6)",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-06T06:01:59Z",
+            "publishedAt": "2026-12-06T20:24:57Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "U.S. Thanksgiving Online Spending Hit Record $7.1 Billion, Topping Forecasts",
-            "source": "Naturalnews.com",
-            "publishedAt": "2026-12-06T06:00:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
+            "title": "US 10-Year Treasury Yield Flashes Bullish Pattern Ahead of Fed Decision and Inflation Data",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-06T20:23:38Z",
+            "sentiment": "Positive",
+            "compound": 0.202
           },
           {
-            "title": "Shein to Pay $100 Million, Revamp Customer Service to Settle FTC Complaint",
-            "source": "Naturalnews.com",
-            "publishedAt": "2026-12-06T06:00:00Z",
-            "sentiment": "Negative",
-            "compound": -0.382
+            "title": "BSP says timely action shields growth, prices",
+            "source": "The Manila Times",
+            "publishedAt": "2026-12-06T20:13:05Z",
+            "sentiment": "Positive",
+            "compound": 0.382
+          },
+          {
+            "title": "49% Of U.S. Adults Have Cut Back On Necessities Such As Gas And Groceries To Pay For Medical Care Or Medicine",
+            "source": "Theeconomiccollapseblog.com",
+            "publishedAt": "2026-12-06T20:12:05Z",
+            "sentiment": "Neutral",
+            "compound": 0.178
+          },
+          {
+            "title": "Vigilance unearths ₹7.81cr assets linked to Ghaziabad civic body ex-chief",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-06T20:09:32Z",
+            "sentiment": "Neutral",
+            "compound": 0.178
+          },
+          {
+            "title": "Live: Wall Street falls on AI rout and US job losses, ASX set to gain",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-06T20:00:50Z",
+            "sentiment": "Neutral",
+            "compound": 0.178
           }
         ]
       }
@@ -145,8 +145,8 @@
       }
     }
   },
-  "confirmation_score": 34.13,
-  "trade_probability": 40.48,
+  "confirmation_score": 54.68,
+  "trade_probability": 52.81,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
