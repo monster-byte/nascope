@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:50:09.604822+00:00",
+  "generated_at": "2026-12-11T01:13:40.676208+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,23 +13,23 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
+      "score": 0.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.0624,
+          "change_pct": -2.4265,
           "up": false
         },
         "MSFT": {
-          "change_pct": -2.6576,
+          "change_pct": -3.7872,
           "up": false
         },
         "NVDA": {
-          "change_pct": 2.4121,
-          "up": true
+          "change_pct": -8.3749,
+          "up": false
         },
         "AMZN": {
-          "change_pct": -0.1821,
+          "change_pct": -3.1771,
           "up": false
         }
       }
@@ -40,35 +40,36 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 26852.44,
-        "sma50": 28478.37,
-        "sma200": 28188.33
+        "last_price": 25980.12,
+        "sma50": 28389.8,
+        "sma200": 28191.58
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.0,
+      "status": "red",
       "details": {
-        "error": "no_data"
+        "current_vxn": 34.45,
+        "percentile_vs_20d": 75.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 71.91,
+      "score": 73.17,
       "status": "green",
       "details": {
-        "current_yield_pct": 4.937,
-        "change_5d_pct": -2.738
+        "current_yield_pct": 4.929,
+        "change_5d_pct": -2.896
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 52.41,
+      "score": 45.61,
       "status": "yellow",
       "details": {
-        "current_dxy": 104.72,
-        "change_5d_pct": -0.301
+        "current_dxy": 105.62,
+        "change_5d_pct": 0.549
       }
     },
     "macro": {
@@ -84,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 56.44,
+      "score": 46.39,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.129,
+        "avg_compound": -0.072,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Liverpool remain interested in star with £50m release clause",
-            "source": "Anfieldindex.com",
-            "publishedAt": "2026-12-09T07:50:00Z",
-            "sentiment": "Positive",
-            "compound": 0.402
-          },
-          {
-            "title": "Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-09T07:49:19Z",
-            "sentiment": "Positive",
-            "compound": 0.625
-          },
-          {
-            "title": "Fresh boost to India's growth outlook: ADB raises FY27 GDP forecast to 7.1%; here's why",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-09T07:45:37Z",
-            "sentiment": "Positive",
-            "compound": 0.765
-          },
-          {
-            "title": "Jane Street Market Manipulation Case: SAT Directs SEBI To Share Additional Documents With US Trading Firm",
-            "source": "Free Press Journal",
-            "publishedAt": "2026-12-09T07:43:31Z",
+            "title": "When Red Tape Pulls the Plug on EV Charging",
+            "source": "CleanTechnica",
+            "publishedAt": "2026-12-10T01:10:48Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "S&P sees Turkish bank margins improving in 2027",
-            "source": "Hurriyet Daily News",
-            "publishedAt": "2026-12-09T07:39:18Z",
+            "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+            "source": "Google News",
+            "publishedAt": "2026-12-10T01:10:26Z",
             "sentiment": "Positive",
-            "compound": 0.421
+            "compound": 0.842
           },
           {
-            "title": "Global debt hits $372 trillion as funding pressures grow",
-            "source": "Hurriyet Daily News",
-            "publishedAt": "2026-12-09T07:38:16Z",
+            "title": "Trump’s ‘high hopes’ crushed by one group he can’t push around: analysis",
+            "source": "Raw Story",
+            "publishedAt": "2026-12-10T01:07:28Z",
             "sentiment": "Negative",
-            "compound": -0.586
+            "compound": -0.421
+          },
+          {
+            "title": "Fed raises rates and sees more hikes coming; Warsh says inflation too high",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-10T01:04:32Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "The first AI crisis is here, quicker than you thought and worse than you feared",
+            "source": "Crikey",
+            "publishedAt": "2026-12-10T01:03:28Z",
+            "sentiment": "Negative",
+            "compound": -0.886
+          },
+          {
+            "title": "lconrg-uk added to PyPI",
+            "source": "Pypi.org",
+            "publishedAt": "2026-12-10T01:01:58Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           }
         ]
       }
@@ -145,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 47.0,
-  "trade_probability": 48.2,
+  "confirmation_score": 36.66,
+  "trade_probability": 42.0,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
