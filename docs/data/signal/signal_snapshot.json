@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:13:40.676208+00:00",
+  "generated_at": "2026-12-11T16:29:26.532209+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
-      "status": "red",
+      "score": 75.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -2.4265,
+          "change_pct": -0.0323,
           "up": false
         },
         "MSFT": {
-          "change_pct": -3.7872,
-          "up": false
+          "change_pct": 0.7492,
+          "up": true
         },
         "NVDA": {
-          "change_pct": -8.3749,
-          "up": false
+          "change_pct": 1.8276,
+          "up": true
         },
         "AMZN": {
-          "change_pct": -3.1771,
-          "up": false
+          "change_pct": 2.4353,
+          "up": true
         }
       }
     },
@@ -40,36 +40,36 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 25980.12,
-        "sma50": 28389.8,
-        "sma200": 28191.58
+        "last_price": 26425.67,
+        "sma50": 28308.28,
+        "sma200": 28198.54
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 25.0,
-      "status": "red",
+      "score": 60.0,
+      "status": "yellow",
       "details": {
-        "current_vxn": 34.45,
-        "percentile_vs_20d": 75.0
+        "current_vxn": 31.59,
+        "percentile_vs_20d": 40.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 73.17,
+      "score": 75.33,
       "status": "green",
       "details": {
-        "current_yield_pct": 4.929,
-        "change_5d_pct": -2.896
+        "current_yield_pct": 4.863,
+        "change_5d_pct": -3.166
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.61,
+      "score": 45.73,
       "status": "yellow",
       "details": {
-        "current_dxy": 105.62,
-        "change_5d_pct": 0.549
+        "current_dxy": 105.46,
+        "change_5d_pct": 0.534
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.39,
+      "score": 48.91,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.072,
+        "avg_compound": -0.022,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "When Red Tape Pulls the Plug on EV Charging",
-            "source": "CleanTechnica",
-            "publishedAt": "2026-12-10T01:10:48Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-            "source": "Google News",
-            "publishedAt": "2026-12-10T01:10:26Z",
-            "sentiment": "Positive",
-            "compound": 0.842
-          },
-          {
-            "title": "Trump’s ‘high hopes’ crushed by one group he can’t push around: analysis",
-            "source": "Raw Story",
-            "publishedAt": "2026-12-10T01:07:28Z",
-            "sentiment": "Negative",
-            "compound": -0.421
-          },
-          {
-            "title": "Fed raises rates and sees more hikes coming; Warsh says inflation too high",
+            "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-10T01:04:32Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
+            "publishedAt": "2026-12-10T16:23:45Z",
+            "sentiment": "Positive",
+            "compound": 0.527
           },
           {
-            "title": "The first AI crisis is here, quicker than you thought and worse than you feared",
-            "source": "Crikey",
-            "publishedAt": "2026-12-10T01:03:28Z",
+            "title": "8.5% and a discount: what AI data center debt really costs",
+            "source": "ValueWalk",
+            "publishedAt": "2026-12-10T16:20:04Z",
             "sentiment": "Negative",
-            "compound": -0.886
+            "compound": -0.361
           },
           {
-            "title": "lconrg-uk added to PyPI",
-            "source": "Pypi.org",
-            "publishedAt": "2026-12-10T01:01:58Z",
+            "title": "U.S. stocks slide after inflation report as Nvidia falls ahead of Huang's hearing",
+            "source": "Yahoo Entertainment",
+            "publishedAt": "2026-12-10T16:18:19Z",
             "sentiment": "Neutral",
             "compound": 0.0
+          },
+          {
+            "title": "Fed rate hikes could tighten markets and unsettle India's capital flows",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-10T16:18:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Nvidia’s Accounting Contains Flashing-Red Warnings",
+            "source": "The American Prospect",
+            "publishedAt": "2026-12-10T16:16:03Z",
+            "sentiment": "Negative",
+            "compound": -0.296
+          },
+          {
+            "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
+            "source": "Abcnews.com",
+            "publishedAt": "2026-12-10T16:11:37Z",
+            "sentiment": "Negative",
+            "compound": -0.477
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 36.66,
-  "trade_probability": 42.0,
+  "confirmation_score": 60.59,
+  "trade_probability": 56.35,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
