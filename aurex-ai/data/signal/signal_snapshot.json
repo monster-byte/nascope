@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:22:56.393295+00:00",
+  "generated_at": "2026-12-14T12:58:06.890358+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 75.0,
-      "status": "green",
+      "score": 0.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.6779,
+          "change_pct": -0.298,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.0819,
-          "up": true
+          "change_pct": -0.3941,
+          "up": false
         },
         "NVDA": {
-          "change_pct": 2.1805,
-          "up": true
+          "change_pct": -0.6771,
+          "up": false
         },
         "AMZN": {
-          "change_pct": 1.2728,
-          "up": true
+          "change_pct": -0.3865,
+          "up": false
         }
       }
     },
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.35,
+      "score": 41.24,
       "status": "yellow",
       "details": {
-        "current_dxy": 105.51,
-        "change_5d_pct": 0.582
+        "current_dxy": 105.79,
+        "change_5d_pct": 1.095
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 45.94,
+      "score": 49.31,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.081,
-        "articles_analyzed": 25,
+        "avg_compound": -0.014,
+        "articles_analyzed": 24,
         "top_headlines": [
           {
-            "title": "UK economy unexpectedly stalled in November",
-            "source": "RTE",
-            "publishedAt": "2026-12-11T08:09:23Z",
-            "sentiment": "Negative",
-            "compound": -0.202
-          },
-          {
-            "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
-            "source": "Abcnews.com",
-            "publishedAt": "2026-12-11T08:09:01Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "France's November inflation revised down to 2.8%",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-11T08:08:52Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Asian shares sink after inflation report sends US stocks tumbling",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-11T08:08:41Z",
+            "title": "Gold price forecast: Is $3,400 the bottom? Key signal investors must watch before buying the precious metal in 2027",
+            "source": "Livemint",
+            "publishedAt": "2026-12-13T12:47:38Z",
             "sentiment": "Positive",
-            "compound": 0.296
+            "compound": 0.572
           },
           {
-            "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-12-11T07:59:56Z",
+            "title": "Food prices may push November retail inflation to 6.3% or higher",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-13T12:39:34Z",
             "sentiment": "Neutral",
-            "compound": 0.052
+            "compound": 0.0
           },
           {
-            "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-            "source": "Cointelegraph",
-            "publishedAt": "2026-12-11T07:58:36Z",
+            "title": "How war is reshaping business, trade and the economy in Sudan",
+            "source": "Al Jazeera English",
+            "publishedAt": "2026-12-13T12:37:55Z",
             "sentiment": "Negative",
-            "compound": -0.612
+            "compound": -0.599
+          },
+          {
+            "title": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-13T12:36:39Z",
+            "sentiment": "Negative",
+            "compound": -0.572
+          },
+          {
+            "title": "For Sale: A 1973 Pontiac Trans Am “Super Duty” 455",
+            "source": "Silodrome.com",
+            "publishedAt": "2026-12-13T12:30:32Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Pakistan's Tharparkar battles deepening food crisis as flour prices surge",
+            "source": "The Times of India",
+            "publishedAt": "2026-12-13T12:17:43Z",
+            "sentiment": "Negative",
+            "compound": -0.772
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 59.85,
-  "trade_probability": 55.91,
+  "confirmation_score": 39.54,
+  "trade_probability": 43.72,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
