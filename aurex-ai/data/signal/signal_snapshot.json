@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:52:30.073997+00:00",
+  "generated_at": "2026-12-16T15:50:53.039966+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,36 +13,36 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
+      "score": 25.0,
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -1.8455,
+          "change_pct": -0.799,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.7407,
+          "change_pct": -0.2592,
           "up": false
         },
         "NVDA": {
-          "change_pct": -3.7658,
-          "up": false
+          "change_pct": 1.5,
+          "up": true
         },
         "AMZN": {
-          "change_pct": -1.4109,
+          "change_pct": -1.2254,
           "up": false
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 4.66,
+      "score": 8.37,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 25728.48,
-        "sma50": 28101.94,
-        "sma200": 28206.61
+        "last_price": 25978.61,
+        "sma50": 27997.02,
+        "sma200": 28212.9
       }
     },
     "vxn": {
@@ -50,26 +50,26 @@
       "score": 50.0,
       "status": "yellow",
       "details": {
-        "current_vxn": 32.05,
+        "current_vxn": 32.08,
         "percentile_vs_20d": 50.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 76.38,
-      "status": "green",
+      "score": 61.02,
+      "status": "yellow",
       "details": {
-        "current_yield_pct": 4.839,
-        "change_5d_pct": -3.297
+        "current_yield_pct": 4.869,
+        "change_5d_pct": -1.377
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 40.28,
-      "status": "yellow",
+      "score": 36.66,
+      "status": "red",
       "details": {
-        "current_dxy": 106.01,
-        "change_5d_pct": 1.215
+        "current_dxy": 106.39,
+        "change_5d_pct": 1.667
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 56.46,
+      "score": 50.05,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.129,
+        "avg_compound": 0.001,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Govt benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-15T04:46:52Z",
-            "sentiment": "Neutral",
-            "compound": 0.178
-          },
-          {
-            "title": "ixigo to acquire up to 62.66% stake in Yatra in ₹1,081 crore deal",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-15T04:45:38Z",
+            "title": "Anthropic Nasdaq 100 Debut Faces Lock-Up Test",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-15T15:38:35Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "How hard can puffer fish bite?",
-            "source": "Lifesciencesworld.com",
-            "publishedAt": "2026-12-15T04:24:57Z",
+            "title": "Skyrocketing market price",
+            "source": "Peoplesreview.com.np",
+            "publishedAt": "2026-12-15T15:37:00Z",
             "sentiment": "Neutral",
-            "compound": -0.103
+            "compound": 0.0
           },
           {
-            "title": "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-15T04:17:45Z",
-            "sentiment": "Positive",
-            "compound": 0.273
+            "title": "Show HN: WorldStats Live – live statistics for 217 countries, official sources",
+            "source": "Worldstatslive.com",
+            "publishedAt": "2026-12-15T15:36:33Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "PLS Group and 2 other ASX shares tipped by brokers to climb by up to 102%",
-            "source": "Motley Fool Australia",
-            "publishedAt": "2026-12-15T04:10:58Z",
-            "sentiment": "Positive",
-            "compound": 0.499
+            "title": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
+            "source": "Federalreserve.gov",
+            "publishedAt": "2026-12-15T15:35:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-15T04:07:18Z",
-            "sentiment": "Positive",
-            "compound": 0.402
+            "title": "Aussie Dollar Sinks Below 65 US Cents To 13-Month Low As China Data Flops And Fed Rate Hike Sparks Safety Rush",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-15T15:34:59Z",
+            "sentiment": "Neutral",
+            "compound": -0.178
+          },
+          {
+            "title": "Why Did The Nikkei 225 Fall Today? Tokyo Stocks Slide 0.83% As AI Bubble Fears And Fed Hikes Hit SoftBank",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-15T15:33:04Z",
+            "sentiment": "Negative",
+            "compound": -0.421
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 33.65,
-  "trade_probability": 40.19,
+  "confirmation_score": 37.92,
+  "trade_probability": 42.75,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
