@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:50:53.039966+00:00",
+  "generated_at": "2026-12-16T22:56:00.314993+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 25.0,
-      "status": "red",
+      "score": 75.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.799,
+          "change_pct": -0.2475,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.2592,
-          "up": false
+          "change_pct": 0.2899,
+          "up": true
         },
         "NVDA": {
-          "change_pct": 1.5,
+          "change_pct": 3.9973,
           "up": true
         },
         "AMZN": {
-          "change_pct": -1.2254,
-          "up": false
+          "change_pct": 0.0265,
+          "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 8.37,
+      "score": 11.25,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 25978.61,
-        "sma50": 27997.02,
-        "sma200": 28212.9
+        "last_price": 26252.68,
+        "sma50": 28002.51,
+        "sma200": 28214.27
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 50.0,
+      "score": 60.0,
       "status": "yellow",
       "details": {
-        "current_vxn": 32.08,
-        "percentile_vs_20d": 50.0
+        "current_vxn": 30.62,
+        "percentile_vs_20d": 40.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 61.02,
+      "score": 56.81,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.869,
-        "change_5d_pct": -1.377
+        "current_yield_pct": 4.895,
+        "change_5d_pct": -0.851
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 36.66,
+      "score": 35.31,
       "status": "red",
       "details": {
-        "current_dxy": 106.39,
-        "change_5d_pct": 1.667
+        "current_dxy": 106.57,
+        "change_5d_pct": 1.836
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.05,
+      "score": 53.21,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.001,
+        "avg_compound": 0.064,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Anthropic Nasdaq 100 Debut Faces Lock-Up Test",
+            "title": "Trump says economy would be better if Fed cut rates",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-15T15:38:35Z",
+            "publishedAt": "2026-12-15T22:53:53Z",
+            "sentiment": "Positive",
+            "compound": 0.202
+          },
+          {
+            "title": "Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings - MarketWatch",
+            "source": "Google News",
+            "publishedAt": "2026-12-15T22:53:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.103
+          },
+          {
+            "title": "precut added to PyPI",
+            "source": "Pypi.org",
+            "publishedAt": "2026-12-15T22:47:47Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Skyrocketing market price",
-            "source": "Peoplesreview.com.np",
-            "publishedAt": "2026-12-15T15:37:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Show HN: WorldStats Live – live statistics for 217 countries, official sources",
-            "source": "Worldstatslive.com",
-            "publishedAt": "2026-12-15T15:36:33Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
-            "source": "Federalreserve.gov",
-            "publishedAt": "2026-12-15T15:35:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Aussie Dollar Sinks Below 65 US Cents To 13-Month Low As China Data Flops And Fed Rate Hike Sparks Safety Rush",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-15T15:34:59Z",
-            "sentiment": "Neutral",
-            "compound": -0.178
-          },
-          {
-            "title": "Why Did The Nikkei 225 Fall Today? Tokyo Stocks Slide 0.83% As AI Bubble Fears And Fed Hikes Hit SoftBank",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-15T15:33:04Z",
+            "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-15T22:37:58Z",
             "sentiment": "Negative",
-            "compound": -0.421
+            "compound": -0.572
+          },
+          {
+            "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
+            "source": "New York Post",
+            "publishedAt": "2026-12-15T22:30:58Z",
+            "sentiment": "Neutral",
+            "compound": -0.153
+          },
+          {
+            "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-15T22:22:03Z",
+            "sentiment": "Positive",
+            "compound": 0.494
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 37.92,
-  "trade_probability": 42.75,
+  "confirmation_score": 52.3,
+  "trade_probability": 51.38,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
