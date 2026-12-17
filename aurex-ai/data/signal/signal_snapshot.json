@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:52:18.855454+00:00",
+  "generated_at": "2026-12-17T16:19:11.991856+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
-      "status": "red",
+      "score": 100.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.1285,
-          "up": false
+          "change_pct": 0.3335,
+          "up": true
         },
         "MSFT": {
-          "change_pct": -0.6196,
-          "up": false
+          "change_pct": 3.606,
+          "up": true
         },
         "NVDA": {
-          "change_pct": -1.3787,
-          "up": false
+          "change_pct": 8.0827,
+          "up": true
         },
         "AMZN": {
-          "change_pct": -0.1092,
-          "up": false
+          "change_pct": 2.9846,
+          "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 11.25,
+      "score": 21.68,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 26252.68,
-        "sma50": 28002.51,
-        "sma200": 28214.27
+        "last_price": 27148.11,
+        "sma50": 27922.27,
+        "sma200": 28224.55
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 60.0,
-      "status": "yellow",
+      "score": 80.0,
+      "status": "green",
       "details": {
-        "current_vxn": 30.62,
-        "percentile_vs_20d": 40.0
+        "current_vxn": 27.91,
+        "percentile_vs_20d": 20.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 56.81,
+      "score": 43.18,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 4.895,
-        "change_5d_pct": -0.851
+        "current_yield_pct": 4.971,
+        "change_5d_pct": 0.852
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.74,
+      "score": 45.53,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.23,
-        "change_5d_pct": 0.533
+        "current_dxy": 106.26,
+        "change_5d_pct": 0.558
       }
     },
     "macro": {
@@ -85,52 +85,52 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.47,
+      "score": 55.54,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.049,
-        "articles_analyzed": 24,
+        "avg_compound": 0.111,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "It's time to destroy the status quo and rescue the American Dream",
-            "source": "Fox News",
-            "publishedAt": "2026-12-16T09:50:18Z",
+            "title": "Top Business & Market Headlines Today — BL Morning Report, December 17, 2026",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-16T16:18:49Z",
             "sentiment": "Positive",
-            "compound": 0.202
+            "compound": 0.703
           },
           {
-            "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-12-16T09:44:09Z",
-            "sentiment": "Negative",
-            "compound": -0.273
-          },
-          {
-            "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-            "source": "CNA",
-            "publishedAt": "2026-12-16T09:36:34Z",
+            "title": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-16T16:17:24Z",
             "sentiment": "Positive",
-            "compound": 0.318
+            "compound": 0.296
           },
           {
-            "title": "Over $250M in Bitcoin Bids Target $38K–$41K After Leverage Reset",
-            "source": "Bitcoinfoundation.org",
-            "publishedAt": "2026-12-16T09:36:27Z",
+            "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
+            "source": "Abcnews.com",
+            "publishedAt": "2026-12-16T16:16:38Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Easing US-Iran tensions to support global credit conditions in 2027: Fitch",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-16T09:34:12Z",
-            "sentiment": "Positive",
-            "compound": 0.557
+            "title": "UK Plans Universal BBC Fee, Even for Those Who Don’t Watch",
+            "source": "TheWrap",
+            "publishedAt": "2026-12-16T16:16:23Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "Italian inflation down from 5.5% to 5.4% in November",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-16T09:33:09Z",
+            "title": "How TikTok psychics got Gen Z hooked — and why they’re draining their bank accounts to see the future",
+            "source": "New York Post",
+            "publishedAt": "2026-12-16T16:15:53Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "新股掛牌》饗賓預計2027年1月5日上市！12月17日起競拍、底價150元，申購價暫定192元",
+            "source": "Yahoo Entertainment",
+            "publishedAt": "2026-12-16T16:15:21Z",
             "sentiment": "Neutral",
             "compound": 0.0
           }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 32.93,
-  "trade_probability": 39.76,
+  "confirmation_score": 61.55,
+  "trade_probability": 56.93,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
