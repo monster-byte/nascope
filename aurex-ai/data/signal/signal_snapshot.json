@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:43:53.359810+00:00",
+  "generated_at": "2026-12-18T16:30:34.643744+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 75.0,
+      "score": 100.0,
       "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.2983,
-          "up": false
+          "change_pct": 2.5434,
+          "up": true
         },
         "MSFT": {
-          "change_pct": 0.044,
+          "change_pct": 2.0871,
           "up": true
         },
         "NVDA": {
-          "change_pct": 2.1542,
+          "change_pct": 2.508,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.3019,
+          "change_pct": 2.8199,
           "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 24.4,
+      "score": 28.04,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 27406.29,
-        "sma50": 27927.43,
-        "sma200": 28225.84
+        "last_price": 27684.46,
+        "sma50": 27866.6,
+        "sma200": 28239.16
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 85.0,
+      "score": 100.0,
       "status": "green",
       "details": {
-        "current_vxn": 27.21,
-        "percentile_vs_20d": 15.0
+        "current_vxn": 24.54,
+        "percentile_vs_20d": 0.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 43.18,
-      "status": "yellow",
+      "score": 34.27,
+      "status": "red",
       "details": {
-        "current_yield_pct": 4.971,
-        "change_5d_pct": 0.852
+        "current_yield_pct": 4.979,
+        "change_5d_pct": 1.966
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.56,
+      "score": 43.76,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.1,
-        "change_5d_pct": 0.554
+        "current_dxy": 106.33,
+        "change_5d_pct": 0.78
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 54.17,
+      "score": 47.36,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.083,
-        "articles_analyzed": 24,
+        "avg_compound": -0.053,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "CEOs are saying ‘SI’ in Washington and ‘AI’ everywhere else",
+            "title": "Anthropic May Throw Nvidia a $17 Billion Lifeline. Trump Could Toss It Another. There’s Still a Big Problem",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-17T10:43:09Z",
+            "publishedAt": "2026-12-17T16:26:57Z",
+            "sentiment": "Negative",
+            "compound": -0.402
+          },
+          {
+            "title": "Show HN: Monaa-Guard – Rust MCP proxy that cuts AI input token bloat by 78.3%",
+            "source": "Github.com",
+            "publishedAt": "2026-12-17T16:22:11Z",
+            "sentiment": "Negative",
+            "compound": -0.296
+          },
+          {
+            "title": "AI stock crash could expose hidden debt risks across global finance",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-17T16:17:34Z",
+            "sentiment": "Negative",
+            "compound": -0.784
+          },
+          {
+            "title": "Why Is the Whopper So Expensive? Burger King's Icon Now Costs Up to $8 as Fast Food Burgers Outrun Inflation",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-17T16:16:52Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "UK's Andy Burnham unveils 10-year 'Hope for Britain' plan",
-            "source": "DW (English)",
-            "publishedAt": "2026-12-17T10:37:00Z",
+            "title": "I Bonds Offer Their Highest Fixed Rate in 20 Years but Dividend Stocks Have a Different Advantage",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-17T16:11:33Z",
             "sentiment": "Positive",
-            "compound": 0.44
+            "compound": 0.361
           },
           {
-            "title": "Late signs of a Santa Rally? What history says about a ‘death cross’ in stocks during a rate-hiking cycle and a yield curve inversion",
-            "source": "Fortune",
-            "publishedAt": "2026-12-17T10:34:39Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Why Asia's resilience warrants caution for India",
-            "source": "Livemint",
-            "publishedAt": "2026-12-17T10:31:12Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "The Revenge of Dividend Growth Investing: My Portfolio Gained 5% While the S&P 500 Fell",
-            "source": "Thedividendguyblog.com",
-            "publishedAt": "2026-12-17T10:30:32Z",
-            "sentiment": "Positive",
-            "compound": 0.202
-          },
-          {
-            "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-            "source": "CNBC",
-            "publishedAt": "2026-12-17T10:30:01Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
+            "title": "Trump is losing Republicans on inflation, but not on immigration",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-17T16:09:58Z",
+            "sentiment": "Negative",
+            "compound": -0.202
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 55.5,
-  "trade_probability": 53.3,
+  "confirmation_score": 62.11,
+  "trade_probability": 57.27,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
