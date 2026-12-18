@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:24:28.316965+00:00",
+  "generated_at": "2026-12-18T10:43:53.359810+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,23 +13,23 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 100.0,
+      "score": 75.0,
       "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": 0.4711,
-          "up": true
+          "change_pct": -0.2983,
+          "up": false
         },
         "MSFT": {
-          "change_pct": 3.6531,
+          "change_pct": 0.044,
           "up": true
         },
         "NVDA": {
-          "change_pct": 10.4648,
+          "change_pct": 2.1542,
           "up": true
         },
         "AMZN": {
-          "change_pct": 3.5811,
+          "change_pct": 0.3019,
           "up": true
         }
       }
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.71,
+      "score": 45.56,
       "status": "yellow",
       "details": {
-        "current_dxy": 105.97,
-        "change_5d_pct": 0.287
+        "current_dxy": 106.1,
+        "change_5d_pct": 0.554
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.36,
+      "score": 54.17,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.007,
-        "articles_analyzed": 25,
+        "avg_compound": 0.083,
+        "articles_analyzed": 24,
         "top_headlines": [
           {
-            "title": "Dow, S&P 500, Nasdaq Futures Edge Higher Overnight After Tech-Led Rebound — BB, LEN, JBL, SCHW, SNDK, LEN In Focus",
+            "title": "CEOs are saying ‘SI’ in Washington and ‘AI’ everywhere else",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-17T04:18:10Z",
+            "publishedAt": "2026-12-17T10:43:09Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "And Australia’s worst company this year is…",
-            "source": "Crikey",
-            "publishedAt": "2026-12-17T04:12:41Z",
-            "sentiment": "Negative",
-            "compound": -0.625
-          },
-          {
-            "title": "Sensex, Nifty open lower despite global tech rebound",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-17T04:10:21Z",
-            "sentiment": "Neutral",
-            "compound": 0.128
-          },
-          {
-            "title": "Who was this year’s most effective politician?",
-            "source": "Crikey",
-            "publishedAt": "2026-12-17T04:06:40Z",
+            "title": "UK's Andy Burnham unveils 10-year 'Hope for Britain' plan",
+            "source": "DW (English)",
+            "publishedAt": "2026-12-17T10:37:00Z",
             "sentiment": "Positive",
-            "compound": 0.526
+            "compound": 0.44
           },
           {
-            "title": "Iranian Students Protest Mass Dormitory Evictions Triggered By Emergency Power-Saving Measures",
-            "source": "Zerohedge.com",
-            "publishedAt": "2026-12-17T04:05:00Z",
-            "sentiment": "Negative",
-            "compound": -0.557
+            "title": "Late signs of a Santa Rally? What history says about a ‘death cross’ in stocks during a rate-hiking cycle and a yield curve inversion",
+            "source": "Fortune",
+            "publishedAt": "2026-12-17T10:34:39Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "The Price of a Broken Vow",
-            "source": "Lewrockwell.com",
-            "publishedAt": "2026-12-17T04:01:00Z",
-            "sentiment": "Negative",
-            "compound": -0.477
+            "title": "Why Asia's resilience warrants caution for India",
+            "source": "Livemint",
+            "publishedAt": "2026-12-17T10:31:12Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "The Revenge of Dividend Growth Investing: My Portfolio Gained 5% While the S&P 500 Fell",
+            "source": "Thedividendguyblog.com",
+            "publishedAt": "2026-12-17T10:30:32Z",
+            "sentiment": "Positive",
+            "compound": 0.202
+          },
+          {
+            "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+            "source": "CNBC",
+            "publishedAt": "2026-12-17T10:30:01Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.1,
-  "trade_probability": 57.26,
+  "confirmation_score": 55.5,
+  "trade_probability": 53.3,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
