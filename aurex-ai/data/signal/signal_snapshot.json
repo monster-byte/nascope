@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:49:19.610897+00:00",
+  "generated_at": "2026-12-19T00:09:06.659729+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,32 +17,32 @@
       "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": 2.2918,
+          "change_pct": 2.4767,
           "up": true
         },
         "MSFT": {
-          "change_pct": 2.7439,
+          "change_pct": 2.7087,
           "up": true
         },
         "NVDA": {
-          "change_pct": 4.1676,
+          "change_pct": 5.1053,
           "up": true
         },
         "AMZN": {
-          "change_pct": 2.5124,
+          "change_pct": 2.3789,
           "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 28.97,
+      "score": 29.54,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 27772.46,
-        "sma50": 27868.36,
-        "sma200": 28239.6
+        "last_price": 27826.76,
+        "sma50": 27869.45,
+        "sma200": 28239.87
       }
     },
     "vxn": {
@@ -50,7 +50,7 @@
       "score": 95.0,
       "status": "green",
       "details": {
-        "current_vxn": 23.62,
+        "current_vxn": 23.82,
         "percentile_vs_20d": 5.0
       }
     },
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.77,
+      "score": 42.94,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.33,
-        "change_5d_pct": 0.779
+        "current_dxy": 106.44,
+        "change_5d_pct": 0.882
       }
     },
     "macro": {
@@ -85,52 +85,52 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.55,
+      "score": 50.71,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.031,
-        "articles_analyzed": 24,
+        "avg_compound": 0.014,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "New Survey Reveals Stark Divide in Holiday Spending",
-            "source": "WWD",
-            "publishedAt": "2026-12-17T20:40:53Z",
+            "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+            "source": "CleanTechnica",
+            "publishedAt": "2026-12-18T00:07:20Z",
             "sentiment": "Positive",
-            "compound": 0.402
+            "compound": 0.586
           },
           {
-            "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-            "source": "Federalreserve.gov",
-            "publishedAt": "2026-12-17T20:30:00Z",
+            "title": "Japan’s core inflation accelerated to 2.6% in November",
+            "source": "Free Malaysia Today",
+            "publishedAt": "2026-12-18T00:04:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
-            "source": "Theeconomiccollapseblog.com",
-            "publishedAt": "2026-12-17T20:25:10Z",
+            "title": "A context-aware single-cell proteomics analysis pipeline",
+            "source": "Nature.com",
+            "publishedAt": "2026-12-18T00:00:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Live: US markets soar on last day of trading, Aussie dollar recovers",
-            "source": "ABC News (AU)",
-            "publishedAt": "2026-12-17T20:20:21Z",
+            "title": "The First Step To Fixing A Stagnant Economy Is Admitting We Have One",
+            "source": "Zerohedge.com",
+            "publishedAt": "2026-12-18T00:00:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "The Irish Times view on the ECB rate increase: squeeze tightens for borrowers",
-            "source": "The Irish Times",
-            "publishedAt": "2026-12-17T20:20:00Z",
-            "sentiment": "Positive",
-            "compound": 0.318
+            "title": "Japan's core consumer inflation jumps in November",
+            "source": "CNA",
+            "publishedAt": "2026-12-17T23:45:11Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist",
-            "source": "pymnts.com",
-            "publishedAt": "2026-12-17T20:19:27Z",
+            "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+            "source": "CNBC",
+            "publishedAt": "2026-12-17T23:38:20Z",
             "sentiment": "Neutral",
             "compound": 0.0
           }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.17,
-  "trade_probability": 57.3,
+  "confirmation_score": 62.09,
+  "trade_probability": 57.25,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
