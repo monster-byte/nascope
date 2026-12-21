@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:22:49.127114+00:00",
+  "generated_at": "2026-12-21T21:14:54.923959+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
-      "status": "red",
+      "score": 100.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.1757,
-          "up": false
+          "change_pct": 1.1269,
+          "up": true
         },
         "MSFT": {
-          "change_pct": -0.3694,
-          "up": false
+          "change_pct": 1.1731,
+          "up": true
         },
         "NVDA": {
-          "change_pct": -0.3809,
-          "up": false
+          "change_pct": 0.1374,
+          "up": true
         },
         "AMZN": {
-          "change_pct": -0.5635,
-          "up": false
+          "change_pct": 1.3235,
+          "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 29.54,
-      "status": "red",
+      "score": 50.0,
+      "status": "yellow",
       "details": {
-        "regime": "BEARISH",
-        "last_price": 27826.76,
-        "sma50": 27869.45,
-        "sma200": 28239.87
+        "regime": "NEUTRAL / TRANSITIONAL",
+        "last_price": 27897.92,
+        "sma50": 27809.74,
+        "sma200": 28256.14
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 95.0,
+      "score": 100.0,
       "status": "green",
       "details": {
-        "current_vxn": 23.82,
-        "percentile_vs_20d": 5.0
+        "current_vxn": 22.69,
+        "percentile_vs_20d": 0.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 34.27,
+      "score": 25.14,
       "status": "red",
       "details": {
-        "current_yield_pct": 4.979,
-        "change_5d_pct": 1.966
+        "current_yield_pct": 5.01,
+        "change_5d_pct": 3.108
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 48.32,
+      "score": 47.85,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.14,
-        "change_5d_pct": 0.21
+        "current_dxy": 106.21,
+        "change_5d_pct": 0.269
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 50.34,
+      "score": 48.7,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.007,
-        "articles_analyzed": 24,
+        "avg_compound": -0.026,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "How severe is Iran’s energy crisis as winter sets in?",
-            "source": "Al Jazeera English",
-            "publishedAt": "2026-12-20T12:08:06Z",
-            "sentiment": "Negative",
-            "compound": -0.681
-          },
-          {
-            "title": "2026 年に読んでよかった本",
-            "source": "Azukiazusa.dev",
-            "publishedAt": "2026-12-20T12:06:34Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Links 12/20/2026",
-            "source": "Nakedcapitalism.com",
-            "publishedAt": "2026-12-20T11:58:01Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Export controls are the new hottest issue in AI: What to watch this week",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-20T11:23:41Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Best CD rates today, Sunday, December 20, 2026: Earn 4.70% APY with Marcus",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-20T11:23:28Z",
+            "title": "Energy, geopolitics and the transatlantic divergence",
+            "source": "Wnd.com",
+            "publishedAt": "2026-12-20T21:05:28Z",
             "sentiment": "Positive",
-            "compound": 0.637
+            "compound": 0.273
           },
           {
-            "title": "FD vs Debt Mutual Funds vs Gold vs Savings Account: Where would ₹1 lakh have earned the highest returns in 2026?",
-            "source": "Livemint",
-            "publishedAt": "2026-12-20T11:15:28Z",
+            "title": "Is artificial intelligence becoming a tool of psychological warfare?",
+            "source": "Wnd.com",
+            "publishedAt": "2026-12-20T21:00:33Z",
+            "sentiment": "Positive",
+            "compound": 0.226
+          },
+          {
+            "title": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle. ‘People are sick of living in their houses’",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-20T20:37:10Z",
             "sentiment": "Negative",
-            "compound": -0.361
+            "compound": -0.402
+          },
+          {
+            "title": "Double Bottom, Death Cross, And A 7,381 Line That Decides Everything",
+            "source": "Zerohedge.com",
+            "publishedAt": "2026-12-20T20:35:00Z",
+            "sentiment": "Negative",
+            "compound": -0.599
+          },
+          {
+            "title": "How Does Your Retirement Savings Compare? The Median Family Nearing Retirement Has $239K",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-20T20:22:18Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "2027: Oyo APM candidate promises cheaper food with five-point farm plan",
+            "source": "The Punch",
+            "publishedAt": "2026-12-20T20:09:03Z",
+            "sentiment": "Positive",
+            "compound": 0.382
           }
         ]
       }
@@ -146,9 +146,9 @@
       }
     }
   },
-  "confirmation_score": 35.54,
-  "trade_probability": 41.32,
-  "market_regime": "BEARISH",
+  "confirmation_score": 64.33,
+  "trade_probability": 58.6,
+  "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
     "directional_bias": "NEUTRAL"
