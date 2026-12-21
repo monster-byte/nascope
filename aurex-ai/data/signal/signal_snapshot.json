@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:31:57.422942+00:00",
+  "generated_at": "2026-12-21T12:22:49.127114+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 100.0,
-      "status": "green",
+      "score": 0.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": 2.4767,
-          "up": true
+          "change_pct": -0.1757,
+          "up": false
         },
         "MSFT": {
-          "change_pct": 2.7087,
-          "up": true
+          "change_pct": -0.3694,
+          "up": false
         },
         "NVDA": {
-          "change_pct": 5.1053,
-          "up": true
+          "change_pct": -0.3809,
+          "up": false
         },
         "AMZN": {
-          "change_pct": 2.3789,
-          "up": true
+          "change_pct": -0.5635,
+          "up": false
         }
       }
     },
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.9,
+      "score": 48.32,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.33,
-        "change_5d_pct": 0.387
+        "current_dxy": 106.14,
+        "change_5d_pct": 0.21
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.14,
+      "score": 50.34,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.077,
-        "articles_analyzed": 25,
+        "avg_compound": 0.007,
+        "articles_analyzed": 24,
         "top_headlines": [
           {
-            "title": "Wall Street eyes US inflation data, hopes for a year-end Santa rally",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-20T04:29:41Z",
-            "sentiment": "Positive",
-            "compound": 0.421
-          },
-          {
-            "title": "Avengers: Doomsday Smashes Opening Day Record With $180 Million, Topping Spider-Man As Dunesday Weekend Erupts",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-20T04:20:44Z",
+            "title": "How severe is Iran’s energy crisis as winter sets in?",
+            "source": "Al Jazeera English",
+            "publishedAt": "2026-12-20T12:08:06Z",
             "sentiment": "Negative",
-            "compound": -0.586
+            "compound": -0.681
           },
           {
-            "title": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-20T04:14:40Z",
-            "sentiment": "Positive",
-            "compound": 0.402
-          },
-          {
-            "title": "Two-Thirds Of Households Own Homes, Which Is Why Affordability Never Gets Fixed",
-            "source": "Zerohedge.com",
-            "publishedAt": "2026-12-20T04:00:00Z",
+            "title": "2026 年に読んでよかった本",
+            "source": "Azukiazusa.dev",
+            "publishedAt": "2026-12-20T12:06:34Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "US stocks close higher for third day but Micron weighs on chip rally",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-20T03:58:13Z",
+            "title": "Links 12/20/2026",
+            "source": "Nakedcapitalism.com",
+            "publishedAt": "2026-12-20T11:58:01Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Graham Stephan Says Investors Aren't Prepared for Prolonged Market Decline: 'It's Going to Wipe a Lot of People Out'",
+            "title": "Export controls are the new hottest issue in AI: What to watch this week",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-20T03:40:49Z",
+            "publishedAt": "2026-12-20T11:23:41Z",
             "sentiment": "Neutral",
-            "compound": -0.17
+            "compound": 0.0
+          },
+          {
+            "title": "Best CD rates today, Sunday, December 20, 2026: Earn 4.70% APY with Marcus",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-20T11:23:28Z",
+            "sentiment": "Positive",
+            "compound": 0.637
+          },
+          {
+            "title": "FD vs Debt Mutual Funds vs Gold vs Savings Account: Where would ₹1 lakh have earned the highest returns in 2026?",
+            "source": "Livemint",
+            "publishedAt": "2026-12-20T11:15:28Z",
+            "sentiment": "Negative",
+            "compound": -0.361
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 62.04,
-  "trade_probability": 57.22,
+  "confirmation_score": 35.54,
+  "trade_probability": 41.32,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
