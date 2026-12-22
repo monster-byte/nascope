@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:15:38.118780+00:00",
+  "generated_at": "2026-12-22T22:18:25.826988+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,32 +17,32 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.3145,
+          "change_pct": -0.2824,
           "up": false
         },
         "MSFT": {
-          "change_pct": -1.1459,
+          "change_pct": -0.4987,
           "up": false
         },
         "NVDA": {
-          "change_pct": -5.1916,
+          "change_pct": -5.1177,
           "up": false
         },
         "AMZN": {
-          "change_pct": 0.3149,
+          "change_pct": 1.0819,
           "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 25.81,
+      "score": 27.63,
       "status": "red",
       "details": {
         "regime": "BEARISH",
-        "last_price": 27356.34,
-        "sma50": 27743.58,
-        "sma200": 28268.09
+        "last_price": 27528.26,
+        "sma50": 27747.01,
+        "sma200": 28268.95
       }
     },
     "vxn": {
@@ -50,17 +50,17 @@
       "score": 85.0,
       "status": "green",
       "details": {
-        "current_vxn": 24.14,
+        "current_vxn": 23.83,
         "percentile_vs_20d": 15.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 20.41,
+      "score": 21.56,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.018,
-        "change_5d_pct": 3.699
+        "current_yield_pct": 5.011,
+        "change_5d_pct": 3.554
       }
     },
     "dxy": {
@@ -69,7 +69,7 @@
       "status": "yellow",
       "details": {
         "current_dxy": 106.13,
-        "change_5d_pct": 0.391
+        "change_5d_pct": 0.392
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.88,
+      "score": 48.85,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.002,
+        "avg_compound": -0.023,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Super Saturday Lives Up to Expectations",
-            "source": "WWD",
-            "publishedAt": "2026-12-21T17:11:18Z",
-            "sentiment": "Positive",
-            "compound": 0.599
-          },
-          {
-            "title": "Anthropic Stock Has Worst Day Since IPO On First Day In Nasdaq 100",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-21T17:10:01Z",
+            "title": "Terrifying moment California pro surfer is caught in massive 30ft wipeout: ‘Grateful to be alive’",
+            "source": "New York Post",
+            "publishedAt": "2026-12-21T22:18:15Z",
             "sentiment": "Negative",
-            "compound": -0.625
+            "compound": -0.572
           },
           {
-            "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-            "source": "CNA",
-            "publishedAt": "2026-12-21T17:08:59Z",
+            "title": "Is a recession looming? Maybe. But fortune-telling isn’t journalism’s job",
+            "source": "Crikey",
+            "publishedAt": "2026-12-21T22:17:55Z",
+            "sentiment": "Negative",
+            "compound": -0.285
+          },
+          {
+            "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths",
+            "source": "Tenable.com",
+            "publishedAt": "2026-12-21T22:06:00Z",
+            "sentiment": "Negative",
+            "compound": -0.66
+          },
+          {
+            "title": "Dear Santa: Please Make 2027 Boring",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-21T22:04:36Z",
             "sentiment": "Positive",
-            "compound": 0.402
+            "compound": 0.382
           },
           {
-            "title": "ASTS Stock Jumps On Partnership With Wireless D2D Joint Venture",
-            "source": "Investor's Business Daily",
-            "publishedAt": "2026-12-21T17:02:49Z",
+            "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
+            "source": "Fox News",
+            "publishedAt": "2026-12-21T22:03:14Z",
+            "sentiment": "Negative",
+            "compound": -0.34
+          },
+          {
+            "title": "Bank of Japan's rate-hike push faces political test in 2027",
+            "source": "CNA",
+            "publishedAt": "2026-12-21T22:02:19Z",
             "sentiment": "Neutral",
             "compound": 0.0
-          },
-          {
-            "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-            "source": "Decrypt",
-            "publishedAt": "2026-12-21T17:01:03Z",
-            "sentiment": "Negative",
-            "compound": -0.402
-          },
-          {
-            "title": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-21T16:55:20Z",
-            "sentiment": "Positive",
-            "compound": 0.557
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 38.85,
-  "trade_probability": 43.31,
+  "confirmation_score": 39.16,
+  "trade_probability": 43.5,
   "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
