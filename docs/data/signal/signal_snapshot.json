@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:36:28.440488+00:00",
+  "generated_at": "2026-12-22T17:15:38.118780+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.1723,
+          "change_pct": -0.3145,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.3432,
+          "change_pct": -1.1459,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.3134,
-          "up": true
+          "change_pct": -5.1916,
+          "up": false
         },
         "AMZN": {
-          "change_pct": 0.1448,
+          "change_pct": 0.3149,
           "up": true
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.81,
+      "status": "red",
       "details": {
-        "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27897.92,
-        "sma50": 27809.74,
-        "sma200": 28256.14
+        "regime": "BEARISH",
+        "last_price": 27356.34,
+        "sma50": 27743.58,
+        "sma200": 28268.09
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 95.0,
+      "score": 85.0,
       "status": "green",
       "details": {
-        "current_vxn": 22.72,
-        "percentile_vs_20d": 5.0
+        "current_vxn": 24.14,
+        "percentile_vs_20d": 15.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 25.14,
+      "score": 20.41,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.01,
-        "change_5d_pct": 3.108
+        "current_yield_pct": 5.018,
+        "change_5d_pct": 3.699
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.22,
+      "score": 46.87,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.09,
-        "change_5d_pct": 0.348
+        "current_dxy": 106.13,
+        "change_5d_pct": 0.391
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 57.93,
+      "score": 49.88,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.159,
-        "articles_analyzed": 23,
+        "avg_compound": -0.002,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-21T09:27:32Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-21T09:27:22Z",
-            "sentiment": "Neutral",
-            "compound": -0.128
-          },
-          {
-            "title": "Wall Street strategist sees signs a Santa Claus rally 'might have started'",
-            "source": "Yahoo Entertainment",
-            "publishedAt": "2026-12-21T09:23:54Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says",
-            "source": "CNA",
-            "publishedAt": "2026-12-21T09:13:46Z",
+            "title": "Super Saturday Lives Up to Expectations",
+            "source": "WWD",
+            "publishedAt": "2026-12-21T17:11:18Z",
             "sentiment": "Positive",
-            "compound": 0.318
+            "compound": 0.599
           },
           {
-            "title": "Inside the rough and tumble world of the Supreme Court bar | CNN Politics",
-            "source": "CNN",
-            "publishedAt": "2026-12-21T09:00:22Z",
+            "title": "Anthropic Stock Has Worst Day Since IPO On First Day In Nasdaq 100",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-21T17:10:01Z",
+            "sentiment": "Negative",
+            "compound": -0.625
+          },
+          {
+            "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+            "source": "CNA",
+            "publishedAt": "2026-12-21T17:08:59Z",
+            "sentiment": "Positive",
+            "compound": 0.402
+          },
+          {
+            "title": "ASTS Stock Jumps On Partnership With Wireless D2D Joint Venture",
+            "source": "Investor's Business Daily",
+            "publishedAt": "2026-12-21T17:02:49Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+            "source": "Decrypt",
+            "publishedAt": "2026-12-21T17:01:03Z",
+            "sentiment": "Negative",
+            "compound": -0.402
+          },
+          {
+            "title": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-21T16:55:20Z",
             "sentiment": "Positive",
             "compound": 0.557
-          },
-          {
-            "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks | CNN Business",
-            "source": "CNN",
-            "publishedAt": "2026-12-21T09:00:21Z",
-            "sentiment": "Positive",
-            "compound": 0.44
           }
         ]
       }
@@ -146,9 +146,9 @@
       }
     }
   },
-  "confirmation_score": 51.16,
-  "trade_probability": 50.7,
-  "market_regime": "NEUTRAL / TRANSITIONAL",
+  "confirmation_score": 38.85,
+  "trade_probability": 43.31,
+  "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
     "directional_bias": "NEUTRAL"
