@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:12:12.927848+00:00",
+  "generated_at": "2026-12-23T16:40:31.587161+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 0.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": 0.1583,
-          "up": true
+          "change_pct": -0.0483,
+          "up": false
         },
         "MSFT": {
-          "change_pct": 0.1096,
-          "up": true
+          "change_pct": -0.1483,
+          "up": false
         },
         "NVDA": {
-          "change_pct": -0.7163,
+          "change_pct": -0.0,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.1647,
+          "change_pct": -0.8163,
           "up": false
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 29.05,
+      "status": "red",
       "details": {
-        "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": NaN,
-        "sma50": NaN,
-        "sma200": NaN
+        "regime": "BEARISH",
+        "last_price": 27661.45,
+        "sma50": 27749.68,
+        "sma200": 28269.61
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 90.0,
+      "score": 100.0,
       "status": "green",
       "details": {
-        "current_vxn": 23.83,
-        "percentile_vs_20d": 10.0
+        "current_vxn": 22.44,
+        "percentile_vs_20d": 0.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 25.14,
+      "score": 17.43,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.01,
-        "change_5d_pct": 3.108
+        "current_yield_pct": 5.036,
+        "change_5d_pct": 4.071
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 46.23,
+      "score": 45.02,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.22,
-        "change_5d_pct": 0.471
+        "current_dxy": 106.38,
+        "change_5d_pct": 0.622
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.13,
+      "score": 58.22,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.077,
+        "avg_compound": 0.164,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Understanding how to build financial resources for retirement",
-            "source": "Economictimes.com",
-            "publishedAt": "2026-12-22T09:05:50Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump",
-            "source": "ZyCrypto",
-            "publishedAt": "2026-12-22T09:05:09Z",
-            "sentiment": "Negative",
-            "compound": -0.402
-          },
-          {
-            "title": "Whose Affordability Crisis Matters?",
-            "source": "Nakedcapitalism.com",
-            "publishedAt": "2026-12-22T09:00:10Z",
-            "sentiment": "Negative",
-            "compound": -0.612
-          },
-          {
-            "title": "Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now",
-            "source": "Livemint",
-            "publishedAt": "2026-12-22T08:57:44Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+            "title": "Why Is Applied Digital Stock Falling on Tuesday?",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-22T08:55:03Z",
+            "publishedAt": "2026-12-22T16:39:12Z",
+            "sentiment": "Neutral",
+            "compound": -0.153
+          },
+          {
+            "title": "Brent Surges to $94 in Pre-Christmas Rally",
+            "source": "OilPrice.com",
+            "publishedAt": "2026-12-22T16:39:00Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "MSP hikes, buffer stocks cushion rabi supply risks amid El Niño threat",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-22T08:49:18Z",
+            "title": "What's Going On With ExxonMobil Stock Tuesday?",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-22T16:38:52Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-22T16:38:22Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "US recession risk rises in 2027, though economic fundamentals remain sound",
+            "source": "Business Standard",
+            "publishedAt": "2026-12-22T16:38:03Z",
             "sentiment": "Negative",
-            "compound": -0.67
+            "compound": -0.599
+          },
+          {
+            "title": "UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM Sitharaman",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-22T16:35:02Z",
+            "sentiment": "Positive",
+            "compound": 0.66
           }
         ]
       }
@@ -146,9 +146,9 @@
       }
     }
   },
-  "confirmation_score": 49.56,
-  "trade_probability": 49.74,
-  "market_regime": "NEUTRAL / TRANSITIONAL",
+  "confirmation_score": 34.07,
+  "trade_probability": 40.44,
+  "market_regime": "BEARISH",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
     "directional_bias": "NEUTRAL"
