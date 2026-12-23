@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:40:31.587161+00:00",
+  "generated_at": "2026-12-23T21:36:38.520470+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 0.0,
-      "status": "red",
+      "score": 75.0,
+      "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": -0.0483,
-          "up": false
+          "change_pct": 0.2695,
+          "up": true
         },
         "MSFT": {
-          "change_pct": -0.1483,
-          "up": false
+          "change_pct": 0.3358,
+          "up": true
         },
         "NVDA": {
-          "change_pct": -0.0,
-          "up": false
+          "change_pct": 3.5467,
+          "up": true
         },
         "AMZN": {
-          "change_pct": -0.8163,
+          "change_pct": 0.0,
           "up": false
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 29.05,
-      "status": "red",
+      "score": 50.0,
+      "status": "yellow",
       "details": {
-        "regime": "BEARISH",
-        "last_price": 27661.45,
-        "sma50": 27749.68,
-        "sma200": 28269.61
+        "regime": "NEUTRAL / TRANSITIONAL",
+        "last_price": 27865.04,
+        "sma50": 27753.75,
+        "sma200": 28270.63
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 100.0,
+      "score": 95.0,
       "status": "green",
       "details": {
-        "current_vxn": 22.44,
-        "percentile_vs_20d": 0.0
+        "current_vxn": 21.29,
+        "percentile_vs_20d": 5.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 17.43,
+      "score": 18.75,
       "status": "red",
       "details": {
-        "current_yield_pct": 5.036,
-        "change_5d_pct": 4.071
+        "current_yield_pct": 5.028,
+        "change_5d_pct": 3.906
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 45.02,
+      "score": 45.37,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.38,
-        "change_5d_pct": 0.622
+        "current_dxy": 106.33,
+        "change_5d_pct": 0.579
       }
     },
     "macro": {
@@ -85,52 +85,52 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 58.22,
+      "score": 52.72,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.164,
+        "avg_compound": 0.054,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Why Is Applied Digital Stock Falling on Tuesday?",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-22T16:39:12Z",
-            "sentiment": "Neutral",
-            "compound": -0.153
-          },
-          {
-            "title": "Brent Surges to $94 in Pre-Christmas Rally",
-            "source": "OilPrice.com",
-            "publishedAt": "2026-12-22T16:39:00Z",
+            "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+            "source": "New York Post",
+            "publishedAt": "2026-12-22T21:32:04Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "What's Going On With ExxonMobil Stock Tuesday?",
+            "title": "2 Beaten-Down Stocks That Could Bounce Back in 2027",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-22T16:38:52Z",
+            "publishedAt": "2026-12-22T21:31:55Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-22T16:38:22Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "US recession risk rises in 2027, though economic fundamentals remain sound",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-22T16:38:03Z",
+            "title": "Wild amount of money Kevin McCallister's parents in Home Alone would have had to earn revealed",
+            "source": "Dailymail.com",
+            "publishedAt": "2026-12-22T21:24:37Z",
             "sentiment": "Negative",
-            "compound": -0.599
+            "compound": -0.25
           },
           {
-            "title": "UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM Sitharaman",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-22T16:35:02Z",
+            "title": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards",
+            "source": "Zerohedge.com",
+            "publishedAt": "2026-12-22T21:20:00Z",
+            "sentiment": "Negative",
+            "compound": -0.813
+          },
+          {
+            "title": "WA economy is sailing smoothly but global storms could rock the boat",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-22T21:18:11Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Skipping office holiday parties and family gatherings in 2026? Gen Z, millennials are leading the trend",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-22T21:16:05Z",
             "sentiment": "Positive",
             "compound": 0.66
           }
@@ -146,9 +146,9 @@
       }
     }
   },
-  "confirmation_score": 34.07,
-  "trade_probability": 40.44,
-  "market_regime": "BEARISH",
+  "confirmation_score": 56.41,
+  "trade_probability": 53.85,
+  "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
     "directional_bias": "NEUTRAL"
