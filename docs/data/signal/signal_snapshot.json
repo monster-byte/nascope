@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:56:31.888852+00:00",
+  "generated_at": "2026-12-24T21:10:37.633348+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": 0.7122,
+          "change_pct": 0.9195,
           "up": true
         },
         "MSFT": {
-          "change_pct": 0.5853,
+          "change_pct": 1.1944,
           "up": true
         },
         "NVDA": {
-          "change_pct": 1.1357,
+          "change_pct": 0.6743,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.1861,
+          "change_pct": 0.3306,
           "up": true
         }
       }
@@ -40,18 +40,18 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 28084.12,
-        "sma50": 27655.59,
-        "sma200": 28299.09
+        "last_price": 28003.51,
+        "sma50": 27653.98,
+        "sma200": 28298.68
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 95.0,
+      "score": 100.0,
       "status": "green",
       "details": {
-        "current_vxn": 20.31,
-        "percentile_vs_20d": 5.0
+        "current_vxn": 20.07,
+        "percentile_vs_20d": 0.0
       }
     },
     "us10y": {
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 50.0,
+      "score": 49.89,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.05,
-        "change_5d_pct": 0.0
+        "current_dxy": 106.06,
+        "change_5d_pct": 0.013
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.55,
+      "score": 55.92,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.031,
+        "avg_compound": 0.118,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Official Statistics: Private rent and house prices, UK: December 2028",
-            "source": "Www.gov.uk",
-            "publishedAt": "2026-12-23T15:54:30Z",
+            "title": "New Yorkers reveal what they're buying for Christmas as surprising report reveals Americans are spending more despite rising inflation",
+            "source": "Dailymail.com",
+            "publishedAt": "2026-12-23T21:10:13Z",
+            "sentiment": "Positive",
+            "compound": 0.273
+          },
+          {
+            "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+            "source": "Economictimes.com",
+            "publishedAt": "2026-12-23T21:06:28Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Top Business & Market Headlines Today — BL Morning Report, December 24, 2026",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-23T15:53:53Z",
+            "title": "Man Picks Up Steak At The Grocery Store. The Butcher Uses Trick To Help Him Save Money: ‘Tip Him A Few Dollars’",
+            "source": "BroBible",
+            "publishedAt": "2026-12-23T21:00:44Z",
             "sentiment": "Positive",
-            "compound": 0.703
+            "compound": 0.691
           },
           {
-            "title": "Almonty Industries Stock Jumps 10% as Sangdong Tungsten Mine Hits 24/7 Steady State and Tungsten Rally Builds",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-23T15:50:56Z",
+            "title": "What Victoria can learn from sewerage privatisation in the UK",
+            "source": "ABC News (AU)",
+            "publishedAt": "2026-12-23T20:53:07Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Official Statistics: Private rent and house prices, UK: August 2028",
-            "source": "Www.gov.uk",
-            "publishedAt": "2026-12-23T15:50:24Z",
+            "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
+            "source": "Futurism",
+            "publishedAt": "2026-12-23T20:50:47Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-            "source": "Abcnews.com",
-            "publishedAt": "2026-12-23T15:49:57Z",
-            "sentiment": "Positive",
-            "compound": 0.421
-          },
-          {
-            "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-23T15:49:35Z",
-            "sentiment": "Positive",
-            "compound": 0.421
+            "title": "5 things to watch on the ASX 200 on Thursday",
+            "source": "Motley Fool Australia",
+            "publishedAt": "2026-12-23T20:45:46Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 66.45,
-  "trade_probability": 59.87,
+  "confirmation_score": 67.28,
+  "trade_probability": 60.37,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
