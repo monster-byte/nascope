@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:32:53.505439+00:00",
+  "generated_at": "2026-12-24T15:56:31.888852+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 75.0,
+      "score": 100.0,
       "status": "green",
       "details": {
         "AAPL": {
-          "change_pct": 0.2695,
+          "change_pct": 0.7122,
           "up": true
         },
         "MSFT": {
-          "change_pct": 0.3358,
+          "change_pct": 0.5853,
           "up": true
         },
         "NVDA": {
-          "change_pct": 3.5467,
+          "change_pct": 1.1357,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.0,
-          "up": false
+          "change_pct": 0.1861,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27865.04,
-        "sma50": 27692.93,
-        "sma200": 28283.49
+        "last_price": 28084.12,
+        "sma50": 27655.59,
+        "sma200": 28299.09
       }
     },
     "vxn": {
@@ -50,26 +50,26 @@
       "score": 95.0,
       "status": "green",
       "details": {
-        "current_vxn": 21.29,
+        "current_vxn": 20.31,
         "percentile_vs_20d": 5.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 28.26,
-      "status": "red",
+      "score": 40.83,
+      "status": "yellow",
       "details": {
         "current_yield_pct": 5.028,
-        "change_5d_pct": 2.717
+        "change_5d_pct": 1.147
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 48.11,
+      "score": 50.0,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.3,
-        "change_5d_pct": 0.237
+        "current_dxy": 106.05,
+        "change_5d_pct": 0.0
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 51.09,
+      "score": 51.55,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.022,
+        "avg_compound": 0.031,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Svatantra Microfin Shares List at Nearly 2% Premium on NSE and BSE; Check IPO Details and Company Business",
-            "source": "Stackumbrella.com",
-            "publishedAt": "2026-12-23T08:29:29Z",
-            "sentiment": "Positive",
-            "compound": 0.296
-          },
-          {
-            "title": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-23T08:26:34Z",
+            "title": "Official Statistics: Private rent and house prices, UK: December 2028",
+            "source": "Www.gov.uk",
+            "publishedAt": "2026-12-23T15:54:30Z",
             "sentiment": "Neutral",
-            "compound": -0.178
+            "compound": 0.0
           },
           {
-            "title": "Zacks.com featured highlights include Slide, Alto, Remitly, and LandBridge",
+            "title": "Top Business & Market Headlines Today — BL Morning Report, December 24, 2026",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-23T15:53:53Z",
+            "sentiment": "Positive",
+            "compound": 0.703
+          },
+          {
+            "title": "Almonty Industries Stock Jumps 10% as Sangdong Tungsten Mine Hits 24/7 Steady State and Tungsten Rally Builds",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-23T15:50:56Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Official Statistics: Private rent and house prices, UK: August 2028",
+            "source": "Www.gov.uk",
+            "publishedAt": "2026-12-23T15:50:24Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+            "source": "Abcnews.com",
+            "publishedAt": "2026-12-23T15:49:57Z",
+            "sentiment": "Positive",
+            "compound": 0.421
+          },
+          {
+            "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-23T08:21:38Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Indonesia's truck curbs may raise food, logistics costs: INDEF",
-            "source": "Antaranews.com",
-            "publishedAt": "2026-12-23T08:17:32Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
-            "source": "CleanTechnica",
-            "publishedAt": "2026-12-23T08:15:40Z",
+            "publishedAt": "2026-12-23T15:49:35Z",
             "sentiment": "Positive",
-            "compound": 0.25
-          },
-          {
-            "title": "India’s Auto Loan Market Shows Resilience, Fitch Sees Stable Repayments Despite Rising Cost Pressures",
-            "source": "Free Press Journal",
-            "publishedAt": "2026-12-23T08:13:17Z",
-            "sentiment": "Positive",
-            "compound": 0.487
+            "compound": 0.421
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 57.79,
-  "trade_probability": 54.67,
+  "confirmation_score": 66.45,
+  "trade_probability": 59.87,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
