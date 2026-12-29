@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:18:16.533626+00:00",
+  "generated_at": "2026-12-29T15:19:49.281592+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,24 +13,24 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.5094,
+          "change_pct": -0.0087,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.3353,
+          "change_pct": -0.6168,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.717,
+          "change_pct": 0.0218,
           "up": true
         },
         "AMZN": {
-          "change_pct": 0.0553,
-          "up": true
+          "change_pct": -0.1661,
+          "up": false
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27924.63,
-        "sma50": 27613.76,
-        "sma200": 28315.64
+        "last_price": 27908.19,
+        "sma50": 27588.17,
+        "sma200": 28333.28
       }
     },
     "vxn": {
@@ -50,26 +50,26 @@
       "score": 85.0,
       "status": "green",
       "details": {
-        "current_vxn": 21.17,
+        "current_vxn": 21.26,
         "percentile_vs_20d": 15.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 40.84,
+      "score": 40.74,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 5.036,
-        "change_5d_pct": 1.145
+        "current_yield_pct": 5.068,
+        "change_5d_pct": 1.158
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.89,
+      "score": 47.87,
       "status": "yellow",
       "details": {
         "current_dxy": 106.44,
-        "change_5d_pct": 0.264
+        "change_5d_pct": 0.266
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 43.16,
+      "score": 46.87,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.137,
+        "avg_compound": -0.063,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-28T06:16:11Z",
+            "title": "A Just Climate Transition Starts With Indigenous Peoples",
+            "source": "Project Syndicate",
+            "publishedAt": "2026-12-28T15:19:12Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Donald Trump Named America's Most Dangerous Enemy. It Isn't a Country",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-28T06:16:02Z",
-            "sentiment": "Negative",
-            "compound": -0.8
-          },
-          {
-            "title": "Asia-Pacific mostly lower after latest batch of data",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-28T06:15:52Z",
-            "sentiment": "Negative",
-            "compound": -0.296
-          },
-          {
-            "title": "Gold Weakens Amid Fed Rate Hike Bets And Elevated US Bond Yields — Earth Daily Record",
-            "source": "Earthdailyrecord.com",
-            "publishedAt": "2026-12-28T06:08:59Z",
-            "sentiment": "Negative",
-            "compound": -0.318
-          },
-          {
-            "title": "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
-            "source": "Business Standard",
-            "publishedAt": "2026-12-28T06:03:41Z",
+            "title": "Boot Barn Stock Rebounds Nearly 4% After a Rough December as Investors Wait for Crucial Holiday Sales Results",
+            "source": "Ibtimes.com.au",
+            "publishedAt": "2026-12-28T15:16:46Z",
             "sentiment": "Positive",
-            "compound": 0.459
+            "compound": 0.402
           },
           {
-            "title": "Groceries, energy and insurance: How prices rose in 2026",
-            "source": "The Irish Times",
-            "publishedAt": "2026-12-28T06:00:00Z",
+            "title": "Trump condemns the Federal Reserve as the United States’ ‘most dangerous enemy’",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-28T15:14:25Z",
+            "sentiment": "Negative",
+            "compound": -0.557
+          },
+          {
+            "title": "Nasdaq Down Over 200 Points; US Goods Trade Deficit Widens In November",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-28T15:14:09Z",
+            "sentiment": "Negative",
+            "compound": -0.402
+          },
+          {
+            "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
+            "source": "CleanTechnica",
+            "publishedAt": "2026-12-28T15:07:05Z",
             "sentiment": "Positive",
-            "compound": 0.273
+            "compound": 0.44
+          },
+          {
+            "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+            "source": "Decrypt",
+            "publishedAt": "2026-12-28T15:01:03Z",
+            "sentiment": "Positive",
+            "compound": 0.494
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 51.11,
-  "trade_probability": 50.67,
+  "confirmation_score": 44.68,
+  "trade_probability": 46.81,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
