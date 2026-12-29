@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:19:49.281592+00:00",
+  "generated_at": "2026-12-29T21:54:02.084052+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,20 +17,20 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.0087,
+          "change_pct": -0.096,
           "up": false
         },
         "MSFT": {
-          "change_pct": -0.6168,
+          "change_pct": -0.6318,
           "up": false
         },
         "NVDA": {
-          "change_pct": 0.0218,
-          "up": true
+          "change_pct": -1.2748,
+          "up": false
         },
         "AMZN": {
-          "change_pct": -0.1661,
-          "up": false
+          "change_pct": 0.0292,
+          "up": true
         }
       }
     },
@@ -40,9 +40,9 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27908.19,
-        "sma50": 27588.17,
-        "sma200": 28333.28
+        "last_price": 27755.77,
+        "sma50": 27585.12,
+        "sma200": 28332.51
       }
     },
     "vxn": {
@@ -50,26 +50,26 @@
       "score": 85.0,
       "status": "green",
       "details": {
-        "current_vxn": 21.26,
+        "current_vxn": 21.62,
         "percentile_vs_20d": 15.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 40.74,
+      "score": 41.38,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 5.068,
-        "change_5d_pct": 1.158
+        "current_yield_pct": 5.064,
+        "change_5d_pct": 1.078
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 47.87,
+      "score": 45.21,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.44,
-        "change_5d_pct": 0.266
+        "current_dxy": 106.79,
+        "change_5d_pct": 0.598
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 46.87,
+      "score": 41.82,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.063,
+        "avg_compound": -0.164,
         "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "A Just Climate Transition Starts With Indigenous Peoples",
-            "source": "Project Syndicate",
-            "publishedAt": "2026-12-28T15:19:12Z",
+            "title": "Stocks Slip Following US Strikes on Cuba",
+            "source": "Newser",
+            "publishedAt": "2026-12-28T21:41:00Z",
+            "sentiment": "Negative",
+            "compound": -0.361
+          },
+          {
+            "title": "Justin Sun's Father Is Selling $223M in Tron Stock, With One Catch for Everyone Else",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-28T21:39:46Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Boot Barn Stock Rebounds Nearly 4% After a Rough December as Investors Wait for Crucial Holiday Sales Results",
-            "source": "Ibtimes.com.au",
-            "publishedAt": "2026-12-28T15:16:46Z",
-            "sentiment": "Positive",
-            "compound": 0.402
-          },
-          {
-            "title": "Trump condemns the Federal Reserve as the United States’ ‘most dangerous enemy’",
+            "title": "Xanadu to Participate in Rosenblatt’s Quantum Computing Series",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-28T15:14:25Z",
+            "publishedAt": "2026-12-28T21:39:31Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-28T21:38:41Z",
             "sentiment": "Negative",
-            "compound": -0.557
+            "compound": -0.807
           },
           {
-            "title": "Nasdaq Down Over 200 Points; US Goods Trade Deficit Widens In November",
-            "source": "Biztoc.com",
-            "publishedAt": "2026-12-28T15:14:09Z",
-            "sentiment": "Negative",
-            "compound": -0.402
+            "title": "Diesel falls below $5 a gallon for first time in five months",
+            "source": "New York Post",
+            "publishedAt": "2026-12-28T21:33:45Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
-            "source": "CleanTechnica",
-            "publishedAt": "2026-12-28T15:07:05Z",
-            "sentiment": "Positive",
-            "compound": 0.44
-          },
-          {
-            "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
-            "source": "Decrypt",
-            "publishedAt": "2026-12-28T15:01:03Z",
-            "sentiment": "Positive",
-            "compound": 0.494
+            "title": "Alinvest-Core 3.6.1",
+            "source": "Pypi.org",
+            "publishedAt": "2026-12-28T21:33:23Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 44.68,
-  "trade_probability": 46.81,
+  "confirmation_score": 44.07,
+  "trade_probability": 46.44,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
