@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:29:55.532492+00:00",
+  "generated_at": "2026-12-30T22:54:42.056387+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -17,19 +17,19 @@
       "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.7906,
+          "change_pct": -0.8607,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.4446,
+          "change_pct": 0.1864,
           "up": true
         },
         "NVDA": {
-          "change_pct": -1.955,
+          "change_pct": -2.2449,
           "up": false
         },
         "AMZN": {
-          "change_pct": -0.2446,
+          "change_pct": -0.7851,
           "up": false
         }
       }
@@ -40,18 +40,18 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27616.52,
-        "sma50": 27546.87,
-        "sma200": 28347.32
+        "last_price": 27555.18,
+        "sma50": 27545.64,
+        "sma200": 28347.01
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 80.0,
+      "score": 75.0,
       "status": "green",
       "details": {
-        "current_vxn": 22.17,
-        "percentile_vs_20d": 20.0
+        "current_vxn": 22.98,
+        "percentile_vs_20d": 25.0
       }
     },
     "us10y": {
@@ -65,11 +65,11 @@
     },
     "dxy": {
       "factor": "dxy",
-      "score": 43.42,
+      "score": 43.62,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.98,
-        "change_5d_pct": 0.823
+        "current_dxy": 106.96,
+        "change_5d_pct": 0.797
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 49.66,
+      "score": 45.45,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.007,
-        "articles_analyzed": 25,
+        "avg_compound": -0.091,
+        "articles_analyzed": 24,
         "top_headlines": [
           {
-            "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
+            "title": "Trump weighs resuming major military operations against Iran in coming weeks",
+            "source": "BusinessLine",
+            "publishedAt": "2026-12-29T22:41:55Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Companies plan 2027 price hikes as Americans keep paying",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-29T17:26:32Z",
-            "sentiment": "Positive",
-            "compound": 0.494
-          },
-          {
-            "title": "Bombshell Report Reveals How Trump Allies Are Plundering Venezuela",
-            "source": "The New Republic",
-            "publishedAt": "2026-12-29T17:22:47Z",
+            "publishedAt": "2026-12-29T22:34:52Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Shields Health to pay at least $500,000 over breach and missing MFA",
-            "source": "Strongthium.com",
-            "publishedAt": "2026-12-29T17:12:35Z",
-            "sentiment": "Negative",
-            "compound": -0.382
+            "title": "Michael Howell pitches XRP as US answer to China’s digital yuan",
+            "source": "ZyCrypto",
+            "publishedAt": "2026-12-29T22:24:14Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           },
           {
-            "title": "Seven Basic Money Questions, and Just 4% of Americans Got Every One Right. Adults 55 and Older Led on Inflation",
+            "title": "Bank Lending to Nonbanks Climbs by $344 Billion",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-29T17:11:09Z",
+            "publishedAt": "2026-12-29T22:04:22Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "The rise of the zero-beer market: Why young people not drinking is about more than just the economy",
-            "source": "New Zealand Herald",
-            "publishedAt": "2026-12-29T17:05:00Z",
+            "title": "Apple’s record $136 billion cash engine sets up a high-stakes capital return era",
+            "source": "Macdailynews.com",
+            "publishedAt": "2026-12-29T22:00:34Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "Rob Manfred thinks Tarik Skubal ‘more valuable’ with Tigers than Mets as lockout continues",
-            "source": "New York Post",
-            "publishedAt": "2026-12-29T17:00:32Z",
-            "sentiment": "Negative",
-            "compound": -0.557
+            "title": "Stream It Or Skip It: ‘Focker In-Law’ on VOD, the inevitable comic reunion of Ben Stiller and Robert De Niro",
+            "source": "Decider",
+            "publishedAt": "2026-12-29T22:00:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 44.36,
-  "trade_probability": 46.62,
+  "confirmation_score": 43.55,
+  "trade_probability": 46.13,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
