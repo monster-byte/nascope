@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:48:12.220223+00:00",
+  "generated_at": "2026-12-30T17:29:55.532492+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,23 +13,23 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": 0.0058,
-          "up": true
-        },
-        "MSFT": {
-          "change_pct": -0.0489,
+          "change_pct": -0.7906,
           "up": false
         },
-        "NVDA": {
-          "change_pct": 0.1859,
+        "MSFT": {
+          "change_pct": 0.4446,
           "up": true
         },
+        "NVDA": {
+          "change_pct": -1.955,
+          "up": false
+        },
         "AMZN": {
-          "change_pct": -0.0836,
+          "change_pct": -0.2446,
           "up": false
         }
       }
@@ -40,36 +40,36 @@
       "status": "yellow",
       "details": {
         "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27755.77,
-        "sma50": 27585.12,
-        "sma200": 28332.51
+        "last_price": 27616.52,
+        "sma50": 27546.87,
+        "sma200": 28347.32
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 85.0,
+      "score": 80.0,
       "status": "green",
       "details": {
-        "current_vxn": 21.62,
-        "percentile_vs_20d": 15.0
+        "current_vxn": 22.17,
+        "percentile_vs_20d": 20.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 41.38,
+      "score": 42.82,
       "status": "yellow",
       "details": {
-        "current_yield_pct": 5.064,
-        "change_5d_pct": 1.078
+        "current_yield_pct": 5.056,
+        "change_5d_pct": 0.898
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.16,
+      "score": 43.42,
       "status": "yellow",
       "details": {
-        "current_dxy": 106.89,
-        "change_5d_pct": 0.73
+        "current_dxy": 106.98,
+        "change_5d_pct": 0.823
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 52.8,
+      "score": 49.66,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": 0.056,
-        "articles_analyzed": 23,
+        "avg_compound": -0.007,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "International Petroleum Corporation Announces Results of Normal Course Issuer Bid",
+            "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-29T09:44:20Z",
+            "publishedAt": "2026-12-29T17:26:32Z",
+            "sentiment": "Positive",
+            "compound": 0.494
+          },
+          {
+            "title": "Bombshell Report Reveals How Trump Allies Are Plundering Venezuela",
+            "source": "The New Republic",
+            "publishedAt": "2026-12-29T17:22:47Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "US futures mostly lower with all eyes on Cuba",
+            "title": "Shields Health to pay at least $500,000 over breach and missing MFA",
+            "source": "Strongthium.com",
+            "publishedAt": "2026-12-29T17:12:35Z",
+            "sentiment": "Negative",
+            "compound": -0.382
+          },
+          {
+            "title": "Seven Basic Money Questions, and Just 4% of Americans Got Every One Right. Adults 55 and Older Led on Inflation",
             "source": "Biztoc.com",
-            "publishedAt": "2026-12-29T09:44:08Z",
+            "publishedAt": "2026-12-29T17:11:09Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "The rise of the zero-beer market: Why young people not drinking is about more than just the economy",
+            "source": "New Zealand Herald",
+            "publishedAt": "2026-12-29T17:05:00Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Rob Manfred thinks Tarik Skubal ‘more valuable’ with Tigers than Mets as lockout continues",
+            "source": "New York Post",
+            "publishedAt": "2026-12-29T17:00:32Z",
             "sentiment": "Negative",
-            "compound": -0.296
-          },
-          {
-            "title": "RBI’s rate reversal puts borrowers under pressure, while depositors may gain as 2027 approaches",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-29T09:38:13Z",
-            "sentiment": "Positive",
-            "compound": 0.296
-          },
-          {
-            "title": "Investors in Indian equity should keep these four risks in mind in 2027",
-            "source": "Livemint",
-            "publishedAt": "2026-12-29T09:30:01Z",
-            "sentiment": "Negative",
-            "compound": -0.273
-          },
-          {
-            "title": "Treasury yields rise as investors await Fed Minutes",
-            "source": "CNBC",
-            "publishedAt": "2026-12-29T09:23:15Z",
-            "sentiment": "Positive",
-            "compound": 0.296
-          },
-          {
-            "title": "Industrial growth to remain weak in coming months; India's FY27 GDP growth seen at 7.3%: Crisil",
-            "source": "BusinessLine",
-            "publishedAt": "2026-12-29T09:11:51Z",
-            "sentiment": "Positive",
-            "compound": 0.318
+            "compound": -0.557
           }
         ]
       }
@@ -146,8 +146,8 @@
       }
     }
   },
-  "confirmation_score": 51.71,
-  "trade_probability": 51.03,
+  "confirmation_score": 44.36,
+  "trade_probability": 46.62,
   "market_regime": "NEUTRAL / TRANSITIONAL",
   "final_decision": {
     "ai_status": "HOLD / MONITOR",
