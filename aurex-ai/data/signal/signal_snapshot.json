@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:28:55.369743+00:00",
+  "generated_at": "2026-12-31T18:57:54.968966+00:00",
   "weights": {
     "mega_cap_alignment": 0.27,
     "market_regime": 0.135,
@@ -13,63 +13,63 @@
   "factors": {
     "mega_cap_alignment": {
       "factor": "mega_cap_alignment",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 0.0,
+      "status": "red",
       "details": {
         "AAPL": {
-          "change_pct": -0.0088,
+          "change_pct": -1.015,
           "up": false
         },
         "MSFT": {
-          "change_pct": 0.0015,
-          "up": true
+          "change_pct": -1.3845,
+          "up": false
         },
         "NVDA": {
-          "change_pct": 0.4628,
-          "up": true
+          "change_pct": -1.298,
+          "up": false
         },
         "AMZN": {
-          "change_pct": -0.0221,
+          "change_pct": -1.2137,
           "up": false
         }
       }
     },
     "market_regime": {
       "factor": "market_regime",
-      "score": 50.0,
-      "status": "yellow",
+      "score": 25.88,
+      "status": "red",
       "details": {
-        "regime": "NEUTRAL / TRANSITIONAL",
-        "last_price": 27555.18,
-        "sma50": 27545.64,
-        "sma200": 28347.01
+        "regime": "BEARISH",
+        "last_price": 27120.92,
+        "sma50": 27498.25,
+        "sma200": 28358.72
       }
     },
     "vxn": {
       "factor": "vxn",
-      "score": 75.0,
-      "status": "green",
+      "score": 60.0,
+      "status": "yellow",
       "details": {
-        "current_vxn": 22.98,
-        "percentile_vs_20d": 25.0
+        "current_vxn": 24.35,
+        "percentile_vs_20d": 40.0
       }
     },
     "us10y": {
       "factor": "us10y",
-      "score": 42.82,
-      "status": "yellow",
+      "score": 22.0,
+      "status": "red",
       "details": {
-        "current_yield_pct": 5.056,
-        "change_5d_pct": 0.898
+        "current_yield_pct": 5.204,
+        "change_5d_pct": 3.5
       }
     },
     "dxy": {
       "factor": "dxy",
-      "score": 44.93,
+      "score": 42.07,
       "status": "yellow",
       "details": {
-        "current_dxy": 107.04,
-        "change_5d_pct": 0.634
+        "current_dxy": 107.42,
+        "change_5d_pct": 0.991
       }
     },
     "macro": {
@@ -85,54 +85,54 @@
     },
     "news_sentiment": {
       "factor": "news_sentiment",
-      "score": 45.98,
+      "score": 45.36,
       "status": "yellow",
       "details": {
         "overall_sentiment": "NEUTRAL",
-        "avg_compound": -0.08,
-        "articles_analyzed": 24,
+        "avg_compound": -0.093,
+        "articles_analyzed": 25,
         "top_headlines": [
           {
-            "title": "Flats vs. terrace homes: UK house prices end the year down, hitting 30-year low",
-            "source": "The Times of India",
-            "publishedAt": "2026-12-30T11:08:49Z",
+            "title": "FOMC Minutes Preview: Focus On Appetite For Another Hike",
+            "source": "Zerohedge.com",
+            "publishedAt": "2026-12-30T18:52:29Z",
+            "sentiment": "Neutral",
+            "compound": 0.0
+          },
+          {
+            "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-30T18:51:50Z",
             "sentiment": "Negative",
-            "compound": -0.273
+            "compound": -0.44
           },
           {
-            "title": "World stocks, dollar steady ahead of Fed minutes",
-            "source": "Free Malaysia Today",
-            "publishedAt": "2026-12-30T11:05:00Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "Indonesia ramps up policy coordination after rupiah hits record low",
-            "source": "Antaranews.com",
-            "publishedAt": "2026-12-30T11:02:08Z",
+            "title": "5 government benefit scams Canadians should watch for in 2027",
+            "source": "Daily Hive",
+            "publishedAt": "2026-12-30T18:51:15Z",
             "sentiment": "Negative",
-            "compound": -0.273
+            "compound": -0.202
           },
           {
-            "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-            "source": "Decrypt",
-            "publishedAt": "2026-12-30T11:01:03Z",
+            "title": "We Are Witnessing One Of The Worst Winter Storms In California History, And This Could Be Just The Beginning Of An Absolutely Epic Disaster",
+            "source": "Theeconomiccollapseblog.com",
+            "publishedAt": "2026-12-30T18:43:07Z",
+            "sentiment": "Negative",
+            "compound": -0.858
+          },
+          {
+            "title": "Longtime fund manager offers blunt market opinion for 2027",
+            "source": "Biztoc.com",
+            "publishedAt": "2026-12-30T18:36:19Z",
             "sentiment": "Neutral",
             "compound": 0.0
           },
           {
-            "title": "The Year in Review: 2026",
-            "source": "Patheos",
-            "publishedAt": "2026-12-30T11:00:48Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
-          },
-          {
-            "title": "What Comes After the Blue Wave?",
-            "source": "Foreign Policy",
-            "publishedAt": "2026-12-30T11:00:40Z",
-            "sentiment": "Neutral",
-            "compound": 0.0
+            "title": "US Markets Struggle Amid Geopolitical Tensions and Economic Uncertainty",
+            "source": "Asianetnews.com",
+            "publishedAt": "2026-12-30T18:25:03Z",
+            "sentiment": "Negative",
+            "compound": -0.751
           }
         ]
       }
@@ -146,11 +146,11 @@
       }
     }
   },
-  "confirmation_score": 50.46,
-  "trade_probability": 50.28,
-  "market_regime": "NEUTRAL / TRANSITIONAL",
+  "confirmation_score": 29.23,
+  "trade_probability": 37.54,
+  "market_regime": "BEARISH",
   "final_decision": {
-    "ai_status": "HOLD / MONITOR",
-    "directional_bias": "NEUTRAL"
+    "ai_status": "APPROVED",
+    "directional_bias": "SHORT"
   }
 }
